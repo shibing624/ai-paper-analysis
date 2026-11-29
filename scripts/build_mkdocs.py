@@ -91,15 +91,21 @@ def discover_month_dirs(root: Path) -> list[str]:
 
 # 主题展示顺序（与 classify_topics.py 的 TAXONOMY 一致；nav 里按这个顺序排）
 TOPIC_ORDER = [
-    "Agent 智能体",
-    "强化学习",
-    "RAG 检索增强",
-    "推理与思维链",
+    "RSI 与智能体自进化",
+    "Agent 技能与工具调用",
+    "智能体架构与控制",
+    "多智能体协同",
+    "搜索与深度研究 Agent",
+    "智能体环境与轨迹合成",
+    "GUI 与多模态智能体",
+    "工程实践与 Coding Agent",
     "记忆系统",
+    "强化学习",
+    "推理与思维链",
+    "RAG 检索增强",
     "评估与基准",
     "模型架构与训练",
     "AI 科研",
-    "工程实践与 Coding Agent",
     "其他",
 ]
 

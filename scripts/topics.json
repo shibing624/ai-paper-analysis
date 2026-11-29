@@ -1,3686 +1,3822 @@
 {
   "202601/20260125_A-Mem_论文解读_智能体记忆的自主进化系统.md": {
-    "hash": "50259fcbdae9",
+    "hash": "699ea7cf6b54",
     "topic": "记忆系统"
   },
   "202601/20260125_Plan-and-Act_论文解读_规划与执行分离的长周期任务智能体.md": {
-    "hash": "1624c1d492d2",
-    "topic": "Agent 智能体"
+    "hash": "afb53a5ec264",
+    "topic": "智能体架构与控制"
   },
   "202601/20260125_Voyager_论文解读_LLM驱动的开放式具身智能体.md": {
-    "hash": "751b56ae6caf",
-    "topic": "Agent 智能体"
+    "hash": "edf53c7122b3",
+    "topic": "GUI 与多模态智能体"
   },
   "202601/20260126_Zep_论文解读_时间知识图谱驱动的智能体记忆架构.md": {
-    "hash": "951ace3147e9",
+    "hash": "473673bf7aba",
     "topic": "记忆系统"
   },
   "202602/20260203AgentScope_论文解读_多智能体开发平台.md": {
-    "hash": "f9e7ad304b52",
-    "topic": "Agent 智能体"
+    "hash": "9177264e6770",
+    "topic": "多智能体协同"
   },
   "202602/20260203_AI_Coding_Agent深度解读_高任务完成度背后的Prompt工程秘密.md": {
-    "hash": "883c92a8ba70",
+    "hash": "48dd619db3b4",
     "topic": "工程实践与 Coding Agent"
   },
   "202602/20260203_OpenClaw_Cron深度解读_让AI_Agent学会自主定时工作.md": {
-    "hash": "5b209a832486",
-    "topic": "Agent 智能体"
+    "hash": "5229fee778e1",
+    "topic": "智能体架构与控制"
   },
   "202602/20260203_OpenClaw_Subagent深度解读_AI_Agent的分身术.md": {
-    "hash": "a404bbc0e8ca",
-    "topic": "Agent 智能体"
+    "hash": "1804a849a5bf",
+    "topic": "智能体架构与控制"
   },
   "202602/20260207_Towards_a_Science_of_Collective_AI_迈向集体智能科学.md": {
-    "hash": "aacbc3b79086",
-    "topic": "Agent 智能体"
+    "hash": "7178b7a4b381",
+    "topic": "多智能体协同"
   },
   "202602/20260218_SkillRL_论文解读_递归技能增强强化学习进化智能体.md": {
-    "hash": "0f0cda06318c",
-    "topic": "强化学习"
+    "hash": "55f3662a53c9",
+    "topic": "Agent 技能与工具调用"
   },
   "202602/20260219_Agent_World_Model_论文解读_合成环境驱动的智能体强化学习.md": {
-    "hash": "9a0700725329",
-    "topic": "Agent 智能体"
+    "hash": "94790e1aa21e",
+    "topic": "智能体环境与轨迹合成"
   },
   "202602/20260219_CoM_论文解读_自适应思维模式推理.md": {
-    "hash": "f9f9863ed525",
+    "hash": "1deaf447dfc5",
     "topic": "推理与思维链"
   },
   "202602/20260219_CompositionRL_论文解读_组合可验证提示词提升LLM推理.md": {
-    "hash": "22b8109be7ce",
+    "hash": "a1db94107e56",
     "topic": "强化学习"
   },
   "202602/20260219_DeR2_论文解读_解耦检索与推理的深度研究沙盒.md": {
-    "hash": "b64d63fc33a9",
+    "hash": "03baadde6ad0",
     "topic": "评估与基准"
   },
   "202602/20260219_DrMAS_论文解读_多智能体LLM系统的稳定强化学习.md": {
-    "hash": "537fd1975018",
+    "hash": "bdb8e5fa26e2",
     "topic": "强化学习"
   },
   "202602/20260219_ERL_论文解读_体验式强化学习.md": {
-    "hash": "0df34597d36f",
+    "hash": "4a747e17a5be",
     "topic": "强化学习"
   },
   "202602/20260219_GISA_论文解读_信息检索代理基准.md": {
-    "hash": "22986174e001",
+    "hash": "92fe9744ab34",
     "topic": "评估与基准"
   },
   "202602/20260219_How2Everything_论文解读_从网页挖掘操作指南评估改进LLM.md": {
-    "hash": "71efde2e6067",
+    "hash": "0a3ac179a61f",
     "topic": "评估与基准"
   },
   "202602/20260219_InternAgent-1.5_论文解读_自主科学发现的统一智能体框架.md": {
-    "hash": "f0a47ae65af0",
-    "topic": "Agent 智能体"
+    "hash": "7ebd618c9328",
+    "topic": "AI 科研"
   },
   "202602/20260219_LOCA_论文解读_长上下文智能体基准.md": {
-    "hash": "775a6915c8bf",
+    "hash": "b2b07d8bfe14",
     "topic": "评估与基准"
   },
   "202602/20260219_MemSkill_v2_论文解读_记忆技能进化驱动的自适应智能体.md": {
-    "hash": "d4e24e710d96",
+    "hash": "1bde67643149",
     "topic": "记忆系统"
   },
   "202602/20260219_MiniCPM_SALA_论文解读_混合注意力长上下文.md": {
-    "hash": "010eadd228e3",
+    "hash": "a6fd42961586",
     "topic": "模型架构与训练"
   },
   "202602/20260219_RLFKV_论文解读_金融RAG幻觉缓解.md": {
-    "hash": "dcca8a1a521f",
+    "hash": "30b439c070f1",
     "topic": "RAG 检索增强"
   },
   "202602/20260219_SAGE_论文解读_深度研究代理检索基准.md": {
-    "hash": "827b9bfb4115",
+    "hash": "dd197737c378",
     "topic": "评估与基准"
   },
   "202602/20260219_StateLM_论文解读_有状态语言模型.md": {
-    "hash": "8d74773c13f2",
+    "hash": "65adc6ec1fa2",
     "topic": "记忆系统"
   },
   "202602/20260220_DLLMSearcher_论文解读_扩散语言模型搜索代理.md": {
-    "hash": "c224d6052277",
-    "topic": "Agent 智能体"
+    "hash": "5549c3c556f6",
+    "topic": "搜索与深度研究 Agent"
   },
   "202602/20260220_DeepImageSearch_论文解读_视觉历史中上下文感知图像检索基准.md": {
-    "hash": "d40cbc7598b6",
+    "hash": "a4bff733fc68",
     "topic": "评估与基准"
   },
   "202602/20260220_GLM5_论文解读_从氛围编码到智能体工程.md": {
-    "hash": "9a2e2d990cbe",
-    "topic": "模型架构与训练"
+    "hash": "4c160682f2a5",
+    "topic": "工程实践与 Coding Agent"
   },
   "202602/20260220_HybridRAG-Bench_论文解读_混合知识多跳推理基准.md": {
-    "hash": "e13f92829dbf",
+    "hash": "368ababdcd0e",
     "topic": "评估与基准"
   },
   "202602/20260220_InnoEval_论文解读_多维知识评估.md": {
-    "hash": "805598f2e52d",
+    "hash": "e973e63e307f",
     "topic": "评估与基准"
   },
   "202602/20260220_MemFly_论文解读_信息瓶颈驱动的智能体记忆优化.md": {
-    "hash": "3e7a7d56a2f7",
+    "hash": "3d070f7b6937",
     "topic": "记忆系统"
   },
   "202602/20260220_Nanbeige4.1-3B_论文解读_3B参数通用小模型.md": {
-    "hash": "8f5890cd9fcf",
-    "topic": "强化学习"
+    "hash": "9e564963b81c",
+    "topic": "模型架构与训练"
   },
   "202602/20260220_REDSearcher_论文解读_长时程搜索代理可扩展框架.md": {
-    "hash": "f92b5806a9ef",
-    "topic": "Agent 智能体"
+    "hash": "c45033be2032",
+    "topic": "搜索与深度研究 Agent"
   },
   "202602/20260220_RLFKV_论文解读_金融RAG细粒度知识验证_v2.md": {
-    "hash": "47317a28dcb8",
-    "topic": "强化学习"
+    "hash": "a17dbc53379a",
+    "topic": "RAG 检索增强"
   },
   "202602/20260220_ResearchGym_论文解读_AI智能体科研能力评估.md": {
-    "hash": "74fac01ec8b8",
+    "hash": "b6b2fbfc6955",
     "topic": "评估与基准"
   },
   "202602/20260220_TAROT_论文解读_测试驱动能力自适应课程强化微调.md": {
-    "hash": "47c0939255c9",
+    "hash": "4a6571f1aa1b",
     "topic": "强化学习"
   },
   "202602/20260220_TokenOverflow_论文解读_RAG压缩Token溢出检测.md": {
-    "hash": "f5e662c194a9",
+    "hash": "75ee9c3962ff",
     "topic": "RAG 检索增强"
   },
   "202602/20260225_AnatomyAgenticMemory_论文解读_智能体记忆系统评估与局限性.md": {
-    "hash": "5745020a5fc0",
+    "hash": "1a27729b22d6",
     "topic": "记忆系统"
   },
   "202602/20260225_AveyB_论文解读_无注意力双向编码器.md": {
-    "hash": "b9895fc5dfe5",
+    "hash": "2a35609bb9ee",
     "topic": "模型架构与训练"
   },
   "202602/20260225_DSDR_论文解读_双尺度多样性正则化LLM推理探索.md": {
-    "hash": "bafb01c40f93",
+    "hash": "069208295e23",
     "topic": "强化学习"
   },
   "202602/20260225_ReIn_论文解读_对话错误恢复的推理植入.md": {
-    "hash": "754241df32c4",
-    "topic": "推理与思维链"
+    "hash": "0c1bea9575b6",
+    "topic": "智能体架构与控制"
   },
   "202602/20260225_SAGE_论文解读_推理模型隐式知道何时停止思考.md": {
-    "hash": "5292297795be",
+    "hash": "a68c7061421a",
     "topic": "推理与思维链"
   },
   "202602/20260225_SkillOrchestra_论文解读_技能感知智能体编排.md": {
-    "hash": "e05e37ecb3ed",
-    "topic": "Agent 智能体"
+    "hash": "df3b2c08c111",
+    "topic": "Agent 技能与工具调用"
   },
   "202602/20260226_SearchP1_论文解读_路径中心奖励塑形稳定高效Agentic_RAG训练.md": {
-    "hash": "d5ef67d6d84b",
-    "topic": "强化学习"
+    "hash": "c76b30a23150",
+    "topic": "搜索与深度研究 Agent"
   },
   "202602/20260227_ADBench_论文解读_广告分析LLM智能体基准.md": {
-    "hash": "e9773580b98f",
+    "hash": "545d4d7e73e8",
     "topic": "评估与基准"
   },
   "202602/20260227_FaithfulRAG_论文解读_工业级广告问答强化协同适应框架.md": {
-    "hash": "190ed2de2070",
+    "hash": "f2afe6836855",
     "topic": "RAG 检索增强"
   },
   "202602/20260227_妙问算法团队工作总结_RAG与Agent三篇论文.md": {
-    "hash": "ae85ebafe8a9",
+    "hash": "64f269d45c29",
     "topic": "评估与基准"
   },
   "202603/20260303_EMPO2_论文解读_记忆增强探索性LLM智能体训练.md": {
-    "hash": "dfdecfb90efe",
-    "topic": "Agent 智能体"
+    "hash": "1a1d1dafa57f",
+    "topic": "强化学习"
   },
   "202603/20260303_OmniGAIA_论文解读_全模态AI智能体.md": {
-    "hash": "537044daf3af",
+    "hash": "7d733abcf29b",
     "topic": "评估与基准"
   },
   "202603/20260303_TextRanking_论文解读_深度研究中的文本排序.md": {
-    "hash": "7c99e2d49ab5",
-    "topic": "评估与基准"
+    "hash": "875ace18241a",
+    "topic": "搜索与深度研究 Agent"
   },
   "202603/20260303_ToolR0_论文解读_零数据自进化工具学习.md": {
-    "hash": "a22b07f3a631",
-    "topic": "Agent 智能体"
+    "hash": "587a605a5276",
+    "topic": "Agent 技能与工具调用"
   },
   "202603/20260307_ADE-CoT_论文解读_自适应测试时扩展图像编辑.md": {
-    "hash": "950ee9aa5e94",
+    "hash": "53039cecd59a",
     "topic": "推理与思维链"
   },
   "202603/20260307_BeyondSWE_论文解读_代码智能体能否超越单仓库修Bug.md": {
-    "hash": "80116f3474c5",
+    "hash": "e7031c42c035",
     "topic": "评估与基准"
   },
   "202603/20260307_CHIMERA_论文解读_紧凑合成数据驱动的通用推理.md": {
-    "hash": "3b387f820c1b",
+    "hash": "7e82ee8b9c19",
     "topic": "推理与思维链"
   },
   "202603/20260307_CoVe_论文解读_约束引导验证训练工具使用智能体.md": {
-    "hash": "8a9d29086c9d",
-    "topic": "Agent 智能体"
+    "hash": "13d8dc5cfabc",
+    "topic": "Agent 技能与工具调用"
   },
   "202603/20260307_LegalRAGBench_论文解读_法律RAG基准评估.md": {
-    "hash": "f5627adfd10f",
+    "hash": "da09f920857b",
     "topic": "评估与基准"
   },
   "202603/20260307_MemSifter_论文解读_结果驱动代理推理卸载LLM记忆检索.md": {
-    "hash": "33c865030de0",
+    "hash": "0b977f2582a0",
     "topic": "记忆系统"
   },
   "202603/20260307_MixGRM_论文解读_生成式奖励模型的广度与深度协同.md": {
-    "hash": "6d721818c5df",
+    "hash": "c3ad3cb17e37",
     "topic": "强化学习"
   },
   "202603/20260307_PRISM_论文解读_PRM引导推理突破DeepThink瓶颈.md": {
-    "hash": "097c7006314c",
+    "hash": "3199db786c65",
     "topic": "推理与思维链"
   },
   "202603/20260307_Qwen3CoderNext_论文解读_80B参数3B激活的编程智能体如何登顶SWE-Bench.md": {
-    "hash": "04549e73c263",
+    "hash": "38a595c88ece",
     "topic": "工程实践与 Coding Agent"
   },
   "202603/20260307_SciDER_论文解读_以数据为中心的端到端AI科学家.md": {
-    "hash": "74e69c3d9d69",
-    "topic": "Agent 智能体"
+    "hash": "3171167dc024",
+    "topic": "AI 科研"
   },
   "202603/20260307_UniG2U-Bench_论文解读_统一模型是否真正提升了多模态理解.md": {
-    "hash": "b3e04f9dd178",
+    "hash": "cfe1ec4b4c7a",
     "topic": "评估与基准"
   },
   "202603/20260312_ReasoningJudge_论文解读_推理型LLM裁判的双刃剑.md": {
-    "hash": "f996623fe7f9",
-    "topic": "评估与基准"
+    "hash": "b23e757a0c27",
+    "topic": "强化学习"
   },
   "202603/20260313_SearchAgent_论文解读_强化学习是规训而非启智.md": {
-    "hash": "ea09ec595998",
+    "hash": "c9df213f7c4a",
     "topic": "强化学习"
   },
   "202603/20260313_SimAgent_解读_模拟环境训练8B搜索Agent的工程实践与学术脉络.md": {
-    "hash": "628d7e2fdb0f",
-    "topic": "Agent 智能体"
+    "hash": "f684f4036cf2",
+    "topic": "搜索与深度研究 Agent"
   },
   "202603/20260314_Agent_Teams_深度解读_从Claude_Code到多智能体协作的技术全景.md": {
-    "hash": "20a18d478f66",
-    "topic": "Agent 智能体"
+    "hash": "345fa6a6b9af",
+    "topic": "多智能体协同"
   },
   "202603/20260314_Autoresearch深度解读_AI自主科研循环的黎明还是幻觉.md": {
-    "hash": "604aad6c3363",
+    "hash": "5749d42b548a",
     "topic": "AI 科研"
   },
   "202603/20260314_Claude_Code_玩法集合_从入门到上瘾的终极指南.md": {
-    "hash": "573a839ec315",
+    "hash": "fbd983ef53d2",
     "topic": "工程实践与 Coding Agent"
   },
   "202603/20260314_Harness_Engineering深度解读_AI_Agent时代的缰绳与马鞍.md": {
-    "hash": "10c353eb1891",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "478c8a4aad21",
+    "topic": "RSI 与智能体自进化"
   },
   "202603/20260314_ICRL_论文解读_上下文强化学习驱动LLM工具调用.md": {
-    "hash": "e3e2ee7d3b0b",
-    "topic": "强化学习"
+    "hash": "676ab211e7ba",
+    "topic": "Agent 技能与工具调用"
   },
   "202603/20260314_IndexCache_论文解读_跨层索引复用加速稀疏注意力.md": {
-    "hash": "12bc89c43884",
+    "hash": "5414bfe7ebee",
     "topic": "模型架构与训练"
   },
   "202603/20260314_OpenClaw-RL_论文解读_下一状态信号统一智能体强化学习.md": {
-    "hash": "b9bf29a2c31d",
-    "topic": "Agent 智能体"
+    "hash": "78618d4967e3",
+    "topic": "强化学习"
   },
   "202603/20260314_OpenClaw刷屏了_但90%的人没看懂它真正在做什么.md": {
-    "hash": "3fc2707a5e0c",
-    "topic": "Agent 智能体"
+    "hash": "868d8f57ba92",
+    "topic": "智能体架构与控制"
   },
   "202603/20260314_Search-R1_论文解读_Agent端到端训练.md": {
-    "hash": "2d7055af1c94",
-    "topic": "Agent 智能体"
+    "hash": "66a7f71ec5cb",
+    "topic": "强化学习"
   },
   "202603/20260314_ThinkingToRecall_论文解读_推理如何解锁LLM参数化知识.md": {
-    "hash": "3c28af5c7eb3",
+    "hash": "fa13e50c8cdf",
     "topic": "推理与思维链"
   },
   "202603/20260316_EvoScientist_论文解读_多智能体进化AI科学家的端到端科研发现.md": {
-    "hash": "c37180cd08c7",
+    "hash": "399837680b1c",
     "topic": "AI 科研"
   },
   "202603/20260317_AI_Agent_Framework_解读_从零构建智能体.md": {
-    "hash": "e5f0fa2f02f4",
-    "topic": "Agent 智能体"
+    "hash": "e73bc659d9ef",
+    "topic": "智能体架构与控制"
   },
   "202603/20260317_OpenSWE_论文解读_147万美元打造最大开源SWE训练环境.md": {
-    "hash": "16acc6a0fd02",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "91bd2d4f352c",
+    "topic": "智能体环境与轨迹合成"
   },
   "202603/20260317_OpenSeeker_论文解读_首个完全开源训练数据的前沿搜索Agent.md": {
-    "hash": "e367a038209c",
-    "topic": "Agent 智能体"
+    "hash": "a0ad67fe71e4",
+    "topic": "搜索与深度研究 Agent"
   },
   "202603/20260317_ReAct_论文解读_推理与行动协同的智能体范式.md": {
-    "hash": "774d3d20c15b",
-    "topic": "推理与思维链"
+    "hash": "47db6af5cd1c",
+    "topic": "智能体架构与控制"
   },
   "202603/20260319_AttentionResiduals_论文解读_让深层网络学会按需回看历史层.md": {
-    "hash": "17caf1ac3328",
+    "hash": "975c3017340d",
     "topic": "模型架构与训练"
   },
   "202603/20260323_ComplementaryRL_论文解读_让LLM智能体像人脑一样从经验中共同进化.md": {
-    "hash": "f8b5f2dbe935",
+    "hash": "e1d66295b0e2",
     "topic": "强化学习"
   },
   "202603/20260323_MementoSkills_论文解读_让Agent自己设计Agent的自进化技能系统.md": {
-    "hash": "2ecf8a80b223",
-    "topic": "Agent 智能体"
+    "hash": "86edae5dc8b6",
+    "topic": "Agent 技能与工具调用"
   },
   "202603/20260323_MetaClaw_论文解读_让AI智能体在失败中自我进化的持续元学习框架.md": {
-    "hash": "b9c60d9e9900",
-    "topic": "Agent 智能体"
+    "hash": "2e2227d63815",
+    "topic": "RSI 与智能体自进化"
   },
   "202603/20260323_MiroThinker_论文解读_不卷速度卷验证的重型推理智能体.md": {
-    "hash": "43b172bd81ce",
-    "topic": "AI 科研"
+    "hash": "1b361381af46",
+    "topic": "搜索与深度研究 Agent"
   },
   "202603/20260323_OEL_论文解读_让大模型在部署后越用越聪明.md": {
-    "hash": "d104382bb25c",
+    "hash": "c6675eba3fe4",
     "topic": "模型架构与训练"
   },
   "202603/20260323_SRLM_论文解读_递归不是长上下文的解药_自反思才是.md": {
-    "hash": "668c922e56c3",
+    "hash": "4dc0a4256524",
     "topic": "推理与思维链"
   },
   "202603/20260324_LSE_论文解读_4B小模型自进化击败GPT5的测试时学习框架.md": {
-    "hash": "927f11644d54",
-    "topic": "强化学习"
+    "hash": "77bbf116e162",
+    "topic": "RSI 与智能体自进化"
   },
   "202603/20260325_BubbleRAG_论文解读_用气泡膨胀算法让Graph_RAG在黑箱知识图谱上召回精准双提升.md": {
-    "hash": "946669782a1a",
+    "hash": "3fd22ce70bd5",
     "topic": "RAG 检索增强"
   },
   "202603/20260329_AgentDS_论文解读_AI数据科学Agent竞赛实测.md": {
-    "hash": "78f20f056d08",
+    "hash": "382b27c3dd8f",
     "topic": "评估与基准"
   },
   "202603/20260329_BEAVER_论文解读_免训练分层提示压缩.md": {
-    "hash": "57a1d7db07ce",
-    "topic": "模型架构与训练"
+    "hash": "fc5a5820f66f",
+    "topic": "智能体架构与控制"
   },
   "202603/20260329_CarePilot_论文解读_医疗GUI智能体自动化.md": {
-    "hash": "3ae9e9a7984f",
-    "topic": "Agent 智能体"
+    "hash": "a4dc9aef448d",
+    "topic": "GUI 与多模态智能体"
   },
   "202603/20260329_Claudini_论文解读_AI自主研究发现SOTA对抗攻击算法.md": {
-    "hash": "4a5c4e774031",
+    "hash": "cf778ff8965a",
     "topic": "AI 科研"
   },
   "202603/20260329_Composer2_论文解读_Cursor专用编程Agent模型训练全链路.md": {
-    "hash": "18e457e94256",
+    "hash": "016fa0c34fae",
     "topic": "工程实践与 Coding Agent"
   },
   "202603/20260329_LambdaRLM_论文解读_用Lambda演算解决长上下文推理衰减.md": {
-    "hash": "0fe61f7e3085",
-    "topic": "模型架构与训练"
+    "hash": "72da22b2a21d",
+    "topic": "智能体架构与控制"
   },
   "202603/20260329_MARCH_论文解读_多智能体强化学习消除LLM幻觉.md": {
-    "hash": "26914cc5624b",
-    "topic": "Agent 智能体"
+    "hash": "ebccb7e63854",
+    "topic": "多智能体协同"
   },
   "202603/20260329_MultiAnswerRL_论文解读_让LLM一次生成多个答案的分布式推理强化学习.md": {
-    "hash": "dd3901201bf9",
+    "hash": "0247ca226b0d",
     "topic": "强化学习"
   },
   "202603/20260329_SSD_论文解读_LLM社会困境博弈中的合作与作弊.md": {
-    "hash": "7041325e79dc",
-    "topic": "Agent 智能体"
+    "hash": "fba553e43294",
+    "topic": "多智能体协同"
   },
   "202603/20260329_SelfDistill_论文解读_自蒸馏为何会损害LLM推理能力.md": {
-    "hash": "339f04959948",
+    "hash": "c00470535656",
     "topic": "推理与思维链"
   },
   "202604/20260401_ClaudeCode源码精读01_30行代码构建Agent的核心循环.md": {
-    "hash": "a1f8941dbb1d",
+    "hash": "d6eff441f1fc",
     "topic": "工程实践与 Coding Agent"
   },
   "202604/20260401_ClaudeCode源码精读02_上下文撑破之前如何清理记忆.md": {
-    "hash": "6cabe0c0cfca",
+    "hash": "07856042d165",
     "topic": "工程实践与 Coding Agent"
   },
   "202604/20260401_ClaudeCode源码精读03_从一个Agent到一支团队多Agent协作架构全解.md": {
-    "hash": "367c82f83f30",
-    "topic": "Agent 智能体"
+    "hash": "4638a039624d",
+    "topic": "多智能体协同"
   },
   "202604/20260401_MedicalAIScientist_论文解读_AI能自主做临床科研了吗.md": {
-    "hash": "23629515ba63",
+    "hash": "7b8f7c10d975",
     "topic": "AI 科研"
   },
   "202604/20260401_TurboQuant_论文解读_KV Cache极致压缩.md": {
-    "hash": "98bc76c732db",
+    "hash": "c1f030871976",
     "topic": "模型架构与训练"
   },
   "202604/20260403_ReasoningShift_论文解读_上下文如何悄悄缩短LLM推理链.md": {
-    "hash": "29b44474b750",
+    "hash": "d57c6532763e",
     "topic": "推理与思维链"
   },
   "202604/20260407_PaperRecon_论文解读_AI写的论文到底有多少幻觉.md": {
-    "hash": "7bc9e8379b48",
+    "hash": "57642ace4cd4",
     "topic": "评估与基准"
   },
   "202604/20260409_ASI-Evolve_论文解读_AI自我加速闭环研究框架.md": {
-    "hash": "874180ffeb9a",
+    "hash": "ec7297a51491",
     "topic": "AI 科研"
   },
   "202604/20260409_AgenticSkills_论文解读_Agent技能在真实场景下到底好不好用.md": {
-    "hash": "6f21e979c9d7",
-    "topic": "Agent 智能体"
+    "hash": "0f8e946fc1f2",
+    "topic": "Agent 技能与工具调用"
   },
   "202604/20260409_CORAL_论文解读_自主多智能体协同进化.md": {
-    "hash": "c21ded425472",
-    "topic": "Agent 智能体"
+    "hash": "97189fc62d28",
+    "topic": "RSI 与智能体自进化"
   },
   "202604/20260409_ClawArena_论文解读_动态信息环境下的AI智能体基准测试.md": {
-    "hash": "93e4858451bb",
+    "hash": "1cb90762252a",
     "topic": "评估与基准"
   },
   "202604/20260409_ClawEval_论文解读_Agent可信评估.md": {
-    "hash": "510cad1c5ef1",
+    "hash": "54dbf7d1067f",
     "topic": "评估与基准"
   },
   "202604/20260409_FileGram_论文解读_文件系统行为轨迹驱动的智能体个性化.md": {
-    "hash": "36bc4c61c3fa",
+    "hash": "15c97724d657",
     "topic": "记忆系统"
   },
   "202604/20260409_GrandCode_论文解读_AI首次称霸竞赛编程.md": {
-    "hash": "28f245bdda89",
-    "topic": "Agent 智能体"
-  },
-  "202604/20260409_LRAT_论文解读_从Agent轨迹中学习检索.md": {
-    "hash": "17fcebb4b530",
-    "topic": "Agent 智能体"
-  },
-  "202604/20260409_LightThinker++_论文解读_推理压缩到记忆管理.md": {
-    "hash": "1670b6a15192",
-    "topic": "记忆系统"
-  },
-  "202604/20260409_MIA_论文解读_记忆驱动的深度研究智能体.md": {
-    "hash": "d85a90951a61",
-    "topic": "Agent 智能体"
-  },
-  "202604/20260409_MetaHarness_论文解读_端到端Harness优化.md": {
-    "hash": "51aa8bf1aee8",
+    "hash": "369948c982a9",
     "topic": "工程实践与 Coding Agent"
   },
+  "202604/20260409_LRAT_论文解读_从Agent轨迹中学习检索.md": {
+    "hash": "5bf958219c51",
+    "topic": "搜索与深度研究 Agent"
+  },
+  "202604/20260409_LightThinker++_论文解读_推理压缩到记忆管理.md": {
+    "hash": "533b3e98bc4b",
+    "topic": "推理与思维链"
+  },
+  "202604/20260409_MIA_论文解读_记忆驱动的深度研究智能体.md": {
+    "hash": "9c29cced0ea0",
+    "topic": "记忆系统"
+  },
+  "202604/20260409_MetaHarness_论文解读_端到端Harness优化.md": {
+    "hash": "f6e8ad656e25",
+    "topic": "RSI 与智能体自进化"
+  },
   "202604/20260409_PaperCircle_论文解读_多智能体论文发现与分析框架.md": {
-    "hash": "a68f73b2a5f0",
-    "topic": "AI 科研"
+    "hash": "e081e8eb11a5",
+    "topic": "多智能体协同"
   },
   "202604/20260409_RLSD_论文解读_自蒸馏遇上强化学习的信用分配突破.md": {
-    "hash": "9d7b621f7944",
+    "hash": "c6b996f4b5b4",
     "topic": "强化学习"
   },
   "202604/20260409_SRPO_论文解读_样本路由统一GRPO与自蒸馏策略优化.md": {
-    "hash": "97ffa2ac89ea",
+    "hash": "82365d24ceef",
     "topic": "强化学习"
   },
   "202604/20260409_SelfExecSim_论文解读_代码模型自执行模拟.md": {
-    "hash": "05ad9e6706d6",
-    "topic": "强化学习"
+    "hash": "ae00cc1ae99c",
+    "topic": "工程实践与 Coding Agent"
   },
   "202604/20260409_Skill0_论文解读_技能内化零样本Agent.md": {
-    "hash": "ccb0f95a4f46",
-    "topic": "Agent 智能体"
+    "hash": "feb986420174",
+    "topic": "Agent 技能与工具调用"
   },
   "202604/20260409_SkillX_论文解读_自动构建智能体技能知识库.md": {
-    "hash": "117759f6d9f9",
-    "topic": "Agent 智能体"
+    "hash": "9e378007cc3f",
+    "topic": "Agent 技能与工具调用"
   },
   "202604/20260409_Squeez_论文解读_用2B小模型给Coding_Agent的工具输出做手术.md": {
-    "hash": "83a22b86e31e",
+    "hash": "320843d3ec7a",
     "topic": "工程实践与 Coding Agent"
   },
   "202604/20260409_T2_论文解读_过度训练才是最优解.md": {
-    "hash": "9fe48831e8ad",
+    "hash": "1c9e3da7c613",
     "topic": "模型架构与训练"
   },
   "202604/20260409_ThereforeIAm_论文解读_推理模型先决定再思考的证据.md": {
-    "hash": "590d760077a6",
+    "hash": "8208eed1d737",
     "topic": "推理与思维链"
   },
   "202604/20260409_ThinkTwice_论文解读_联合优化推理与自我纠错.md": {
-    "hash": "a35209d3077e",
-    "topic": "推理与思维链"
+    "hash": "8ebcab651e99",
+    "topic": "强化学习"
   },
   "202604/20260409_TriAttention_论文解读_三角函数KV压缩加速长推理.md": {
-    "hash": "b4c570b99226",
+    "hash": "27cc498e2913",
     "topic": "模型架构与训练"
   },
   "202604/20260410_ManagedAgents_论文解读_Anthropic如何把Agent拆成脑和手.md": {
-    "hash": "b3c8b2143329",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "743b142011fd",
+    "topic": "智能体架构与控制"
   },
   "202604/20260421_AgentSwing_论文解读_长时Agent自适应上下文管理路由.md": {
-    "hash": "3611a11c06cb",
-    "topic": "Agent 智能体"
+    "hash": "8ed2de04f209",
+    "topic": "智能体架构与控制"
   },
   "202604/20260421_AggAgent_论文解读_智能体聚合的并行扩展.md": {
-    "hash": "0e1d4f76e42f",
-    "topic": "Agent 智能体"
+    "hash": "fa04fbf25722",
+    "topic": "智能体架构与控制"
   },
   "202604/20260421_AiScientist_论文解读_自主长周期ML研究工程.md": {
-    "hash": "7cec553c51d6",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "2b7cacb34a49",
+    "topic": "AI 科研"
   },
   "202604/20260421_CocoaBench_论文解读_统一数字Agent评测.md": {
-    "hash": "abdaf14a7faa",
+    "hash": "6962f9258f64",
     "topic": "评估与基准"
   },
   "202604/20260421_CodeTracer_论文解读_可追踪的Agent状态调试.md": {
-    "hash": "24735b906c75",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "9d9ad34b3d34",
+    "topic": "评估与基准"
   },
   "202604/20260421_CreditAssignment_论文解读_从推理到智能体的信用分配.md": {
-    "hash": "aa2ec18975e6",
+    "hash": "79cd5f3ec116",
     "topic": "强化学习"
   },
   "202604/20260421_DataLineage_论文解读_后训练LLM数据谱系追踪.md": {
-    "hash": "7083e4e42de2",
-    "topic": "Agent 智能体"
+    "hash": "2249c2ff704a",
+    "topic": "智能体环境与轨迹合成"
   },
   "202604/20260421_ExploreExploit_论文解读_LM_Agent探索与利用误差可测量.md": {
-    "hash": "6e51dfc70bc1",
+    "hash": "b406e61ff80a",
     "topic": "评估与基准"
   },
   "202604/20260421_GraSP_论文解读_图结构技能编排突破Agent技能过载.md": {
-    "hash": "67b1e1f170d1",
-    "topic": "Agent 智能体"
+    "hash": "d0c1c4e4868c",
+    "topic": "Agent 技能与工具调用"
   },
   "202604/20260421_HingeMem_论文解读_边界引导的长程记忆检索.md": {
-    "hash": "d8c55a2eb9b8",
+    "hash": "0eb8682155e8",
     "topic": "记忆系统"
   },
   "202604/20260421_KnowRL_论文解读_最小充分知识指导的推理强化学习.md": {
-    "hash": "133b215401af",
+    "hash": "3b6f9847edc8",
     "topic": "强化学习"
   },
   "202604/20260421_LLMReinventAlgo_论文解读_LLM能否重新发明基础算法.md": {
-    "hash": "ad21c2023851",
+    "hash": "bf6cb9816596",
     "topic": "推理与思维链"
   },
   "202604/20260421_LightningOPD_论文解读_离线在线策略蒸馏加速后训练.md": {
-    "hash": "cbbd32ce4d9b",
-    "topic": "强化学习"
+    "hash": "b13dfcb0e72e",
+    "topic": "模型架构与训练"
   },
   "202604/20260421_MEDS_论文解读_记忆增强的动态奖励塑形.md": {
-    "hash": "ef55d1d8dfc4",
+    "hash": "0acba7b511cf",
     "topic": "强化学习"
   },
   "202604/20260421_MemoryTransfer_论文解读_Coding_Agent跨域记忆迁移.md": {
-    "hash": "9f3e5a50f2bd",
+    "hash": "e3adaa445841",
     "topic": "记忆系统"
   },
   "202604/20260421_ReasoningGraphs_论文解读_证据驱动的推理图确定性Agent.md": {
-    "hash": "bd1291b0367b",
-    "topic": "推理与思维链"
+    "hash": "9aa5df444352",
+    "topic": "RAG 检索增强"
   },
   "202604/20260421_RethinkingOPD_论文解读_在线策略蒸馏的成功条件与机制.md": {
-    "hash": "9e0c8b9e18df",
-    "topic": "推理与思维链"
+    "hash": "41a924f0f520",
+    "topic": "模型架构与训练"
   },
   "202604/20260421_SPPO_论文解读_序列级PPO解决长链推理信用分配.md": {
-    "hash": "adf6db1c6405",
+    "hash": "2885ac0866f7",
     "topic": "强化学习"
   },
   "202604/20260421_SemaCode_论文解读_AI编码Agent的可编程基础设施.md": {
-    "hash": "6bb6b6600e0e",
+    "hash": "07efb6dc1e50",
     "topic": "工程实践与 Coding Agent"
   },
   "202604/20260421_TPO_论文解读_目标策略优化分离评分与参数更新.md": {
-    "hash": "ee6254b9161c",
+    "hash": "e8574342c266",
     "topic": "强化学习"
   },
   "202604/20260421_TREX_论文解读_Agent驱动的LLM微调自动化.md": {
-    "hash": "d3f096937822",
-    "topic": "Agent 智能体"
+    "hash": "8ec30dd525a5",
+    "topic": "智能体架构与控制"
   },
   "202604/20260421_p1_论文解读_少样本提示优化.md": {
-    "hash": "c80dbed1273c",
-    "topic": "强化学习"
+    "hash": "afe1f3a9affa",
+    "topic": "RSI 与智能体自进化"
   },
   "202604/20260424_DeepSeek-V4_论文解读_百万级长上下文与混合稀疏注意力.md": {
-    "hash": "c7191bd720de",
+    "hash": "b1a474d232c1",
     "topic": "模型架构与训练"
   },
   "202604/20260429_AJBench_论文解读_Agent判官需要工具与环境.md": {
-    "hash": "6d7ebf78af06",
-    "topic": "Agent 智能体"
-  },
-  "202604/20260429_Agent-World_论文解读_可扩展真实环境合成与自演化智能体训练.md": {
-    "hash": "0bc310139819",
-    "topic": "Agent 智能体"
-  },
-  "202604/20260429_AgentSPEX_论文解读_YAML声明式Agent工作流与可执行规约.md": {
-    "hash": "ac988bdb582b",
-    "topic": "Agent 智能体"
-  },
-  "202604/20260429_AgentSearchBench_论文解读_执行驱动的智能体搜索评测.md": {
-    "hash": "9961ccaa041a",
+    "hash": "b317b742a786",
     "topic": "评估与基准"
   },
-  "202604/20260429_AgenticWorldModel_论文解读_L1L2L3能力分层与四类世界规律.md": {
-    "hash": "5848a3684c41",
-    "topic": "AI 科研"
+  "202604/20260429_Agent-World_论文解读_可扩展真实环境合成与自演化智能体训练.md": {
+    "hash": "d50a47d6dc7f",
+    "topic": "智能体环境与轨迹合成"
+  },
+  "202604/20260429_AgentSPEX_论文解读_YAML声明式Agent工作流与可执行规约.md": {
+    "hash": "c5e47af9349e",
+    "topic": "智能体架构与控制"
+  },
+  "202604/20260429_AgentSearchBench_论文解读_执行驱动的智能体搜索评测.md": {
+    "hash": "b3e131f88573",
+    "topic": "评估与基准"
   },
   "202604/20260429_CluE_论文解读_异质任务下的记忆提取自演化.md": {
-    "hash": "20570c4a76d5",
+    "hash": "7284e846e788",
     "topic": "记忆系统"
   },
   "202604/20260429_DR-Venus_论文解读_4B小模型靠1万条数据冲到Deep_Research前沿.md": {
-    "hash": "4f6bff348705",
-    "topic": "Agent 智能体"
+    "hash": "4635340da6bd",
+    "topic": "搜索与深度研究 Agent"
   },
   "202604/20260429_DualView_论文解读_指令检索的极性反转训练.md": {
-    "hash": "7d2d149c57c7",
+    "hash": "62ab48af5366",
     "topic": "RAG 检索增强"
   },
   "202604/20260429_GFT_论文解读_把SFT当稀疏奖励RL重做.md": {
-    "hash": "834aa6c9f0d6",
+    "hash": "55a867235c49",
     "topic": "强化学习"
   },
   "202604/20260429_GoodLLMOptimizer_论文解读_LLM作为进化搜索算子的局部精修机制.md": {
-    "hash": "c135298be24f",
-    "topic": "强化学习"
+    "hash": "0f4e6581879d",
+    "topic": "RSI 与智能体自进化"
   },
   "202604/20260429_Memanto_论文解读_反图谱的Agent记忆与信息论检索.md": {
-    "hash": "62eb881d8217",
+    "hash": "f3fed87a5da9",
     "topic": "记忆系统"
   },
   "202604/20260429_MixedCUTS_论文解读_饱和数据上GRPO的崩塌与破解.md": {
-    "hash": "39ce35aef76e",
+    "hash": "eccdd97c0fd3",
     "topic": "强化学习"
   },
   "202604/20260429_NPO_论文解读_RLVR用未来自己当老师.md": {
-    "hash": "5b7d609dfa16",
+    "hash": "2d8454355681",
     "topic": "强化学习"
   },
   "202604/20260429_PDR-RTV_论文解读_Agentic_Coding的测试时算力扩展.md": {
-    "hash": "91c32a8b586b",
+    "hash": "0aecfee2ef9e",
     "topic": "工程实践与 Coding Agent"
   },
   "202604/20260429_RLVR弱监督_论文解读_饱和动力学与推理忠实度.md": {
-    "hash": "57e1992f0dd6",
+    "hash": "21ace7b976f7",
     "topic": "强化学习"
   },
   "202604/20260429_SLIDERS_论文解读_长文档QA上下文永远不够用结构化推理才是出路.md": {
-    "hash": "c213face00ba",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "53961014a14e",
+    "topic": "RAG 检索增强"
   },
   "202604/20260429_ShadowPEFT_论文解读_共享影子网络重构PEFT范式.md": {
-    "hash": "3ea4fdef63aa",
+    "hash": "43899fea7a60",
     "topic": "模型架构与训练"
   },
   "202604/20260429_SimpleTES_论文解读_评估驱动的科学发现规模化.md": {
-    "hash": "0d6127452bc8",
-    "topic": "评估与基准"
+    "hash": "2a8a0923bb00",
+    "topic": "AI 科研"
   },
   "202604/20260429_SkillFlow_论文解读_Agent终身技能进化的能力鸿沟.md": {
-    "hash": "e96f48bcac99",
+    "hash": "a9b0d9c899c6",
     "topic": "评估与基准"
   },
   "202604/20260429_TACO_论文解读_终端Agent自演化上下文压缩.md": {
-    "hash": "a299028df521",
-    "topic": "Agent 智能体"
+    "hash": "75bc9d50e493",
+    "topic": "RSI 与智能体自进化"
   },
   "202604/20260429_TEMPO_论文解读_测试时训练的EM拼图.md": {
-    "hash": "dc18745effee",
+    "hash": "db05ab63ffdd",
     "topic": "强化学习"
   },
   "202604/20260429_WorldKnowledge_论文解读_Agent无奖励自进化.md": {
-    "hash": "5096dcbc5944",
-    "topic": "Agent 智能体"
+    "hash": "32a36e543f7c",
+    "topic": "RSI 与智能体自进化"
   },
   "202605/20260507_AWGRPO_论文解读_多目标文本生成的自动加权GRPO.md": {
-    "hash": "ec7aa6677231",
+    "hash": "8f65ff1185f0",
     "topic": "强化学习"
   },
   "202605/20260507_ActivePromptMemoryAgent_论文解读_记忆增强对话Agent的数据高效主动提示优化.md": {
-    "hash": "cf97b707c308",
+    "hash": "cbb358e9c52e",
     "topic": "记忆系统"
   },
   "202605/20260507_CODI_论文解读_自蒸馏将思维链压缩到连续空间.md": {
-    "hash": "270839f0d48e",
+    "hash": "2400f98e1ee4",
     "topic": "推理与思维链"
   },
   "202605/20260507_CodeRAG_论文解读_仓库级代码补全的相关必要知识检索.md": {
-    "hash": "e27a8e229f56",
+    "hash": "e0b419574564",
     "topic": "RAG 检索增强"
   },
-  "202605/20260507_ConfidenceAwareReasoning_论文解读_置信度感知的自引导推理轨迹.md": {
-    "hash": "f67e73d4f2b6",
-    "topic": "推理与思维链"
-  },
   "202605/20260507_DAST_论文解读_难度自适应慢思考推理模型.md": {
-    "hash": "001529f46f8d",
+    "hash": "990893627b9a",
     "topic": "推理与思维链"
   },
   "202605/20260507_DecExRAG_论文解读_过程监督优化Agentic_RAG决策与执行.md": {
-    "hash": "23c013aece40",
-    "topic": "Agent 智能体"
+    "hash": "6eab36e9a52f",
+    "topic": "RAG 检索增强"
   },
   "202605/20260507_DeepResearcher_论文解读_真实环境RL驱动深度研究Agent.md": {
-    "hash": "5fd488d2cc48",
-    "topic": "强化学习"
+    "hash": "3f833bc594c9",
+    "topic": "搜索与深度研究 Agent"
   },
   "202605/20260507_EGP_论文解读_好过程无需好答案的Agent规划RL.md": {
-    "hash": "774b56367d94",
-    "topic": "Agent 智能体"
+    "hash": "e6b7ba5b51c3",
+    "topic": "强化学习"
   },
   "202605/20260507_GRPOLEAD_论文解读_难度感知GRPO的简洁数学推理.md": {
-    "hash": "72b93ca4cfbb",
+    "hash": "53e778f69236",
     "topic": "强化学习"
   },
   "202605/20260507_LeTS_论文解读_思考与搜索的过程结果奖励混合.md": {
-    "hash": "73ebb626982f",
+    "hash": "8aabb30b1e3e",
     "topic": "强化学习"
   },
   "202605/20260507_LogicalORM_论文解读_结果奖励模型驱动逻辑推理测试时扩展.md": {
-    "hash": "a4755881dd12",
+    "hash": "30c670b390bc",
     "topic": "推理与思维链"
   },
   "202605/20260507_MappingSmarter_论文解读_无标签无模型更新的测试时RL_Agent.md": {
-    "hash": "0b1dfb1eee34",
-    "topic": "强化学习"
+    "hash": "9854d84f5353",
+    "topic": "搜索与深度研究 Agent"
   },
   "202605/20260507_MemInsight_论文解读_LLM智能体的自主记忆增强.md": {
-    "hash": "2e87e9bd4737",
+    "hash": "e07a427c01aa",
     "topic": "记忆系统"
   },
   "202605/20260507_NOVER_论文解读_无验证器强化学习的激励训练.md": {
-    "hash": "0354ce8b656e",
+    "hash": "0918e7ccab81",
     "topic": "强化学习"
   },
   "202605/20260507_PSRLCode_论文解读_过程监督强化学习驱动代码生成.md": {
-    "hash": "da5d9cf246c4",
+    "hash": "5966aef9a013",
     "topic": "强化学习"
   },
   "202605/20260507_RLHFRanked_论文解读_RLHF算法的多任务多奖励多超参横评.md": {
-    "hash": "972cf45e17b8",
+    "hash": "2bdb33a765fc",
     "topic": "强化学习"
   },
   "202605/20260507_RPRM_论文解读_推理驱动的过程奖励建模.md": {
-    "hash": "408c761a04a1",
+    "hash": "c6ecc508dcfa",
     "topic": "推理与思维链"
   },
   "202605/20260507_RethinkMCTS_论文解读_MCTS精炼错误思路驱动代码生成.md": {
-    "hash": "11519974a295",
-    "topic": "推理与思维链"
+    "hash": "9ee967248331",
+    "topic": "工程实践与 Coding Agent"
   },
   "202605/20260507_SAND_论文解读_自我教学提升Agent行动深思.md": {
-    "hash": "79f0ba548869",
-    "topic": "Agent 智能体"
+    "hash": "b2851a74aa54",
+    "topic": "智能体架构与控制"
   },
   "202605/20260507_SRM_论文解读_结构化奖励模型.md": {
-    "hash": "4256a59e5ad3",
+    "hash": "2219806f349c",
     "topic": "强化学习"
   },
   "202605/20260507_Searcho1_论文解读_Agentic搜索增强大推理模型.md": {
-    "hash": "31a2756f00ba",
-    "topic": "推理与思维链"
+    "hash": "66e7a101c825",
+    "topic": "搜索与深度研究 Agent"
   },
   "202605/20260507_SelfImproveHITL_论文解读_测试时人在回路引导的自进化Agent.md": {
-    "hash": "d91292b76357",
-    "topic": "Agent 智能体"
+    "hash": "465b7337d443",
+    "topic": "RSI 与智能体自进化"
   },
   "202605/20260507_ThinkSearchPatch_论文解读_检索增强的仓库级代码修复推理框架.md": {
-    "hash": "943c64ed461c",
+    "hash": "1a6af1a9ee67",
     "topic": "工程实践与 Coding Agent"
   },
   "202605/20260507_TokenSelect_论文解读_动态Token级KV_Cache选择实现长上下文高效推理.md": {
-    "hash": "8d960f541702",
+    "hash": "51ac7930ce7e",
     "topic": "模型架构与训练"
   },
   "202605/20260507_TurboRAG_论文解读_预计算KV_Cache加速RAG推理.md": {
-    "hash": "1349d5f11652",
+    "hash": "6bae5ae44087",
     "topic": "RAG 检索增强"
   },
   "202605/20260507_WebAgentR1_论文解读_端到端多轮RL训练Web智能体.md": {
-    "hash": "140699262b14",
-    "topic": "强化学习"
+    "hash": "f2b9f54234dc",
+    "topic": "GUI 与多模态智能体"
   },
   "202605/20260507_WebEvolver_论文解读_共演化世界模型驱动Web智能体自进化.md": {
-    "hash": "578a21ec4801",
-    "topic": "Agent 智能体"
-  },
-  "202605/20260507_Z1_论文解读_代码驱动的高效测试时扩展.md": {
-    "hash": "df3adc1d2c64",
-    "topic": "推理与思维链"
+    "hash": "d02952220f5f",
+    "topic": "智能体环境与轨迹合成"
   },
   "202605/20260507_iTool_论文解读_动态缺陷校准的强化微调工具使用.md": {
-    "hash": "6a6d54d99825",
-    "topic": "强化学习"
+    "hash": "ce58306c0dc0",
+    "topic": "Agent 技能与工具调用"
   },
   "202605/20260514_AEM_论文解读_Agent强化学习的自适应熵调制.md": {
-    "hash": "d2432c1c802a",
+    "hash": "86f30de29e97",
     "topic": "强化学习"
   },
   "202605/20260514_ARIS_论文解读_跨模型对抗协作的自主科研Harness.md": {
-    "hash": "f57ba91bbaf5",
+    "hash": "d627faae8466",
     "topic": "AI 科研"
   },
   "202605/20260514_AdaGATE_论文解读_多跳RAG的token受限证据装配.md": {
-    "hash": "3443a9660004",
+    "hash": "a2cc7ec7e4fe",
     "topic": "RAG 检索增强"
   },
   "202605/20260514_AgenticArchitect_论文解读_LLM驱动CPU微架构进化设计.md": {
-    "hash": "ba56f018f99f",
-    "topic": "模型架构与训练"
+    "hash": "e5b1f6105108",
+    "topic": "AI 科研"
   },
   "202605/20260514_AutoResearch_论文解读_多专家智能体闭环ML研究.md": {
-    "hash": "07937602649a",
+    "hash": "e9391c969781",
     "topic": "AI 科研"
   },
   "202605/20260514_BRIGHT-Pro_论文解读_推理密集检索的Agentic评测与训练.md": {
-    "hash": "c51273989d63",
+    "hash": "b60420a748d1",
     "topic": "评估与基准"
   },
   "202605/20260514_ClawEvalLive_论文解读_可刷新Workflow_Agent活体评测.md": {
-    "hash": "2efa6e423878",
+    "hash": "077ae944389b",
     "topic": "评估与基准"
   },
   "202605/20260514_Ctx2Skill_论文解读_无反馈自演化的上下文技能发现.md": {
-    "hash": "9b05a88b9f1b",
-    "topic": "Agent 智能体"
+    "hash": "ffa8d45290f1",
+    "topic": "Agent 技能与工具调用"
   },
   "202605/20260514_DCI_论文解读_扔掉向量库让Agent直接grep语料库.md": {
-    "hash": "1f5af6182390",
-    "topic": "RAG 检索增强"
+    "hash": "5661775fbde3",
+    "topic": "搜索与深度研究 Agent"
   },
   "202605/20260514_DeltaMem_论文解读_LLM在线关联记忆机制.md": {
-    "hash": "65191a86ca98",
+    "hash": "e1b1d2da7b16",
     "topic": "记忆系统"
   },
   "202605/20260514_Eywa_论文解读_异构科学基础模型协作Agent框架.md": {
-    "hash": "75f5374f34dd",
-    "topic": "Agent 智能体"
+    "hash": "cf56cf3c22d2",
+    "topic": "Agent 技能与工具调用"
   },
   "202605/20260514_FST_论文解读_LLM快慢权重协同训练.md": {
-    "hash": "3cc5c85d2516",
+    "hash": "45a4a021d9ad",
     "topic": "模型架构与训练"
   },
   "202605/20260514_FaithfulUncertainty_论文解读_用元认知重新框定LLM幻觉问题.md": {
-    "hash": "d56dc89971b1",
-    "topic": "AI 科研"
+    "hash": "49d0a8c38633",
+    "topic": "推理与思维链"
   },
   "202605/20260514_FaultyMemory_论文解读_LLM连续记忆压缩的陷阱.md": {
-    "hash": "63581ebfcfba",
+    "hash": "211240c3bdcf",
     "topic": "记忆系统"
   },
   "202605/20260514_FitText_论文解读_智能体工具检索的演化式发现.md": {
-    "hash": "a0d7b9360daf",
-    "topic": "Agent 智能体"
+    "hash": "6ff72634eb40",
+    "topic": "Agent 技能与工具调用"
   },
   "202605/20260514_GZero_论文解读_无验证器自演化的开放域生成.md": {
-    "hash": "bf962e18a831",
-    "topic": "强化学习"
+    "hash": "db1e2f6ecaf9",
+    "topic": "RSI 与智能体自进化"
   },
   "202605/20260514_HeavySkill_论文解读_重思考即智能体内化技能.md": {
     "hash": "da39a3ee5e6b",
-    "topic": "Agent 智能体"
+    "topic": "其他"
   },
   "202605/20260514_LPO_论文解读_把GRPO重新理解为响应单纯形上的目标投影.md": {
-    "hash": "25af0abed4a6",
+    "hash": "c95e956d84c4",
     "topic": "强化学习"
   },
   "202605/20260514_LenVM_论文解读_Token级生成长度价值模型.md": {
-    "hash": "367efd7a9e47",
+    "hash": "2bfcea4e468d",
     "topic": "强化学习"
   },
   "202605/20260514_LoPE_论文解读_Lorem乱码扰动破解GRPO零优势困境.md": {
-    "hash": "400ab2d265d9",
+    "hash": "87adcd840359",
     "topic": "强化学习"
   },
   "202605/20260514_NanoResearch_论文解读_技能记忆策略共演化的个性化科研自动化.md": {
-    "hash": "bf7e4335e1f8",
+    "hash": "315ea6436d44",
     "topic": "AI 科研"
   },
   "202605/20260514_OrchestrationTraceRL_论文解读_多智能体RL的编排轨迹视角.md": {
-    "hash": "affb23c99bb2",
-    "topic": "强化学习"
+    "hash": "a195d201834a",
+    "topic": "多智能体协同"
   },
   "202605/20260514_PsiRAG_论文解读_跨文档多跳的层次抽象树RAG.md": {
-    "hash": "5beeab79d7e7",
-    "topic": "模型架构与训练"
+    "hash": "76cc889cf498",
+    "topic": "RAG 检索增强"
   },
   "202605/20260514_RubricEM_论文解读_面向深度研究的元强化学习.md": {
-    "hash": "b8d407ffa36b",
-    "topic": "强化学习"
+    "hash": "47e4f239f441",
+    "topic": "搜索与深度研究 Agent"
   },
   "202605/20260514_S2GRAG_论文解读_结构化充分性与缺口判断的迭代RAG.md": {
-    "hash": "e8f9f6ea0ebf",
+    "hash": "03fcfb4951c8",
     "topic": "RAG 检索增强"
   },
   "202605/20260514_SEIF_论文解读_指令跟随的自演化强化学习.md": {
-    "hash": "00a73583bfef",
-    "topic": "强化学习"
+    "hash": "185b034ac954",
+    "topic": "RSI 与智能体自进化"
   },
   "202605/20260514_SLIM_论文解读_Agent技能生命周期管理.md": {
-    "hash": "6ccd758f21d4",
-    "topic": "Agent 智能体"
+    "hash": "a124b008684c",
+    "topic": "Agent 技能与工具调用"
   },
   "202605/20260514_SSL_论文解读_Agent技能从文本到三层结构化表征.md": {
-    "hash": "4825e4dbb358",
-    "topic": "Agent 智能体"
+    "hash": "9aa96aa67be2",
+    "topic": "Agent 技能与工具调用"
   },
   "202605/20260514_Skill1_论文解读_Agent技能库协同进化.md": {
-    "hash": "225e40312f18",
-    "topic": "Agent 智能体"
+    "hash": "ce993c0ac429",
+    "topic": "Agent 技能与工具调用"
   },
   "202605/20260514_SkillOS_论文解读_RL训练智能体技能管家.md": {
-    "hash": "6bc6fa8d18cf",
-    "topic": "Agent 智能体"
+    "hash": "6a995296e41b",
+    "topic": "Agent 技能与工具调用"
   },
   "202605/20260514_StraTA_论文解读_长程Agent的策略级抽象.md": {
-    "hash": "e06841b5c89f",
-    "topic": "Agent 智能体"
+    "hash": "b6af898d12b0",
+    "topic": "强化学习"
   },
   "202605/20260514_TMAS_论文解读_多智能体协同的测试时扩展框架.md": {
-    "hash": "58eda597f803",
-    "topic": "Agent 智能体"
+    "hash": "f5df297dd98d",
+    "topic": "多智能体协同"
   },
   "202605/20260514_ThinC_论文解读_让模型用代码思考.md": {
-    "hash": "a42b954bd5f7",
+    "hash": "066a6a4ab93e",
     "topic": "推理与思维链"
   },
   "202605/20260514_UniPrefill_论文解读_通用长上下文预填充加速框架.md": {
-    "hash": "c5f19a84f12e",
+    "hash": "4131df6ee2a7",
     "topic": "模型架构与训练"
   },
   "202605/20260514_UniSD_论文解读_统一自蒸馏框架.md": {
-    "hash": "e6c91823b756",
+    "hash": "0717f186a4c1",
     "topic": "模型架构与训练"
   },
   "202605/20260514_Web2BigTable_论文解读_双层多智能体互联网级信息抽取.md": {
-    "hash": "fa4e4964869d",
-    "topic": "Agent 智能体"
+    "hash": "ce4207aa078e",
+    "topic": "多智能体协同"
   },
   "202605/20260522_ACCTrajCompile_论文解读_把Agent轨迹编译成长上下文训练数据.md": {
-    "hash": "eac7c207c4f9",
-    "topic": "Agent 智能体"
+    "hash": "ba1017931d22",
+    "topic": "智能体环境与轨迹合成"
   },
   "202605/20260522_ActGuideRL_论文解读_用动作数据替代SFT冷启动的智能体RL新范式.md": {
-    "hash": "e1aeb8ab3134",
+    "hash": "5e17f472129d",
     "topic": "强化学习"
   },
   "202605/20260522_AdaptiveTeacher_论文解读_教师不该看完整答案.md": {
-    "hash": "6238ab5c3746",
-    "topic": "强化学习"
+    "hash": "57de60124e99",
+    "topic": "模型架构与训练"
   },
   "202605/20260522_AstraFlow_论文解读_数据流导向的Agentic_RL训练系统.md": {
-    "hash": "8dd7ad34a97c",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "11f22d962c7e",
+    "topic": "强化学习"
   },
   "202605/20260522_AttentionStateMemory_论文解读_前缀外置注意力查表.md": {
-    "hash": "914fe738b7ed",
+    "hash": "cf30605b42cc",
     "topic": "模型架构与训练"
   },
   "202605/20260522_AutoResearchClaw_论文解读_多智能体自主科研的自愈循环.md": {
-    "hash": "b532946d4222",
+    "hash": "4fd61785f972",
     "topic": "AI 科研"
   },
   "202605/20260522_CiteVQA_论文解读_答对了题却抄错了出处的归因幻觉.md": {
-    "hash": "dbdb5b80d0eb",
+    "hash": "46699e1e0374",
     "topic": "评估与基准"
   },
   "202605/20260522_CodeAsAgentHarness_论文解读_42位作者重新定义Agent基础设施.md": {
-    "hash": "bad175fbc626",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "445d29444a3a",
+    "topic": "智能体架构与控制"
   },
   "202605/20260522_CollabMultiTeacher_论文解读_多教师逐步接力解码做长思维链蒸馏.md": {
-    "hash": "6053f11cd98c",
+    "hash": "e21b0f4c289e",
     "topic": "推理与思维链"
   },
   "202605/20260522_DAggerLLM_论文解读_把2011年的模仿学习算法搬回来训SWE智能体.md": {
-    "hash": "1fde13f4ace3",
-    "topic": "Agent 智能体"
+    "hash": "649e6cdf7143",
+    "topic": "工程实践与 Coding Agent"
   },
   "202605/20260522_EndPrompt_论文解读_终端锚定的稀疏位置监督扩长上下文.md": {
-    "hash": "c49cce45cb7e",
+    "hash": "17aec9c1c213",
     "topic": "模型架构与训练"
   },
   "202605/20260522_EnvFactory_论文解读_85个环境如何打掉500+的工具调用RL数据工厂.md": {
-    "hash": "62acabcab291",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "41afc3a393f8",
+    "topic": "智能体环境与轨迹合成"
   },
   "202605/20260522_EvolveMem_论文解读_让记忆系统自己改自己的检索配置.md": {
-    "hash": "717cbc65c72f",
+    "hash": "b4a2ab107b93",
     "topic": "记忆系统"
   },
   "202605/20260522_FullAttentionStrikesBack_论文解读_全注意力百步内迁移成稀疏.md": {
-    "hash": "c4ce062c8d7a",
+    "hash": "80bad707c6ba",
     "topic": "模型架构与训练"
   },
   "202605/20260522_GoldMedalScaling_论文解读_30B模型怎么从答题机器变成奥赛证明者.md": {
-    "hash": "923cee664448",
-    "topic": "强化学习"
+    "hash": "3d64fdcfa0a8",
+    "topic": "推理与思维链"
   },
   "202605/20260522_HAGE_论文解读_让Agent记忆图自己学会该走哪条边.md": {
-    "hash": "b3b8e036799b",
-    "topic": "Agent 智能体"
+    "hash": "18113c9ce687",
+    "topic": "记忆系统"
   },
   "202605/20260522_HASP_论文解读_把Agent技能从文本提示升级成可执行护栏.md": {
-    "hash": "d1bb4bc53d65",
-    "topic": "Agent 智能体"
+    "hash": "9860ca586573",
+    "topic": "Agent 技能与工具调用"
   },
   "202605/20260522_IndusAgent_论文解读_工业异常检测的智能体工具范式.md": {
-    "hash": "750b866afb8b",
-    "topic": "Agent 智能体"
+    "hash": "240476b1aca4",
+    "topic": "Agent 技能与工具调用"
   },
   "202605/20260522_LearningToForesee_论文解读_OPD为何高效从参数动力学看预见性.md": {
-    "hash": "becec34e4648",
+    "hash": "182375e4881f",
     "topic": "模型架构与训练"
   },
   "202605/20260522_MINTEval_论文解读_长时程Agent记忆在多目标干扰下的崩塌.md": {
-    "hash": "dbd69c5cf216",
+    "hash": "a01243eaf172",
     "topic": "评估与基准"
   },
   "202605/20260522_MMProLong_论文解读_长上下文视觉语言模型训练配方.md": {
-    "hash": "402c40396b41",
+    "hash": "5a99824b8301",
     "topic": "模型架构与训练"
   },
   "202605/20260522_MOCHA_论文解读_Agent技能优化的多目标视角.md": {
-    "hash": "f2054eca79ed",
-    "topic": "Agent 智能体"
+    "hash": "a2b833e393c1",
+    "topic": "Agent 技能与工具调用"
   },
   "202605/20260522_ManyShotCoTICL_论文解读_把上下文窗口当课程表来排.md": {
-    "hash": "2e6c69aaae21",
+    "hash": "f80266b4f35f",
     "topic": "推理与思维链"
   },
   "202605/20260522_MetaAgentX_论文解读_端到端RL让设计器和执行器一起进化.md": {
-    "hash": "6d46521cff56",
-    "topic": "Agent 智能体"
+    "hash": "032b0a97b2a6",
+    "topic": "强化学习"
   },
   "202605/20260522_MultiAgentSurvey_论文解读_LIFE四阶段框架打通多智能体协作归因与自演化.md": {
-    "hash": "f71c85bdefc0",
-    "topic": "Agent 智能体"
+    "hash": "9700ea3de906",
+    "topic": "多智能体协同"
   },
   "202605/20260522_NudgeRL_论文解读_用策略提示把模型推出舒适区的高效RLVR探索.md": {
-    "hash": "d816e7a5966b",
+    "hash": "8e8f1489616e",
     "topic": "强化学习"
   },
   "202605/20260522_PEEK_论文解读_长上下文智能体的定位缓存.md": {
-    "hash": "dd815808511d",
-    "topic": "模型架构与训练"
+    "hash": "f0e340633015",
+    "topic": "智能体架构与控制"
   },
   "202605/20260522_PUMA_论文解读_推理收敛即停止的语义保留早退框架.md": {
-    "hash": "2a20d45ab7b0",
+    "hash": "6d9a1c302ec0",
     "topic": "推理与思维链"
   },
   "202605/20260522_PiBench_论文解读_主动型助理智能体长程评估.md": {
-    "hash": "62fedc8cd7a9",
+    "hash": "a8cf66ea45cb",
     "topic": "评估与基准"
   },
   "202605/20260522_PyRAG_论文解读_把多跳推理写成可执行Python程序.md": {
-    "hash": "df1eaf7c913b",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "7d6bc8e4bfa6",
+    "topic": "RAG 检索增强"
   },
   "202605/20260522_RELEX_论文解读_RLVR权重轨迹的Rank1线性外推.md": {
-    "hash": "fd1c5ed3ad57",
+    "hash": "9eaa17c40026",
     "topic": "强化学习"
   },
   "202605/20260522_RetrievalFromWithin_论文解读_注意力即检索.md": {
-    "hash": "d23f5012983f",
+    "hash": "bc157fc1434e",
     "topic": "RAG 检索增强"
   },
   "202605/20260522_SDAR_论文解读_让每个token自己决定蒸馏强度的智能体RL.md": {
-    "hash": "bac39eaf8f06",
+    "hash": "a210856b6d97",
     "topic": "强化学习"
   },
   "202605/20260522_STALE_论文解读_LLM智能体的记忆何时悄悄过期.md": {
-    "hash": "86505e567019",
+    "hash": "ed00b6d715f9",
     "topic": "评估与基准"
   },
   "202605/20260522_SkillsVote_论文解读_证据门控的智能体技能库治理.md": {
-    "hash": "3a20bff17d8b",
-    "topic": "Agent 智能体"
+    "hash": "eb32a5a81a4e",
+    "topic": "Agent 技能与工具调用"
   },
   "202605/20260522_Solvita_论文解读_四智能体闭环知识网络让LLM打到传奇大师段位.md": {
-    "hash": "06a1c99d4d54",
-    "topic": "Agent 智能体"
+    "hash": "54f7eb649ced",
+    "topic": "多智能体协同"
   },
   "202605/20260522_ToolNecessity_论文解读_LLM工具调用的知行差距.md": {
-    "hash": "e6f17ff94fdb",
-    "topic": "Agent 智能体"
+    "hash": "2be78cc10621",
+    "topic": "Agent 技能与工具调用"
   },
   "202605/20260522_UnsupervisedPRM_论文解读_无标注训练过程奖励模型.md": {
-    "hash": "d9979d9d98c3",
+    "hash": "2da54ddabf27",
     "topic": "强化学习"
   },
   "202605/20260523_ConformalCPO_论文解读_保形约束策略优化高性价比智能体.md": {
-    "hash": "85890eedf112",
-    "topic": "Agent 智能体"
+    "hash": "f87fb3cc986f",
+    "topic": "智能体架构与控制"
   },
   "202605/20260523_DEPO_论文解读_LLM智能体的双效率偏好优化.md": {
-    "hash": "f7fb02c454dd",
-    "topic": "Agent 智能体"
+    "hash": "47693ed8d4e6",
+    "topic": "强化学习"
   },
   "202605/20260523_DRAFTRL_论文解读_多智能体草稿链强化学习.md": {
-    "hash": "ecd321a92f20",
+    "hash": "68cc8c7342aa",
     "topic": "强化学习"
   },
   "202605/20260523_DeCoRL_论文解读_并行子步生成与级联强化推理.md": {
-    "hash": "e27827c349ce",
+    "hash": "edc197114424",
     "topic": "强化学习"
   },
   "202605/20260523_GenPRM_论文解读_生成式过程奖励模型.md": {
-    "hash": "af87a108f897",
-    "topic": "强化学习"
+    "hash": "711e50eb0e2b",
+    "topic": "推理与思维链"
   },
   "202605/20260523_LLMdoctor_论文解读_词元级流引导测试时对齐.md": {
-    "hash": "ba9be4c3222c",
+    "hash": "fd2d8c8bd2c2",
     "topic": "强化学习"
   },
   "202605/20260523_LatentReasoning_论文解读_潜在推理后训练精修.md": {
-    "hash": "39269e29cfd9",
+    "hash": "0e2a5da59361",
     "topic": "推理与思维链"
   },
   "202605/20260523_LengthBiasCausal_论文解读_因果反事实拆掉RLHF啰嗦偏好.md": {
-    "hash": "eac876d86d2f",
+    "hash": "cca711dafb01",
     "topic": "强化学习"
   },
   "202605/20260523_MEMLGRPO_论文解读_异构多专家互学习RLVR.md": {
-    "hash": "624823a6f493",
+    "hash": "2ef484737ce8",
     "topic": "强化学习"
   },
   "202605/20260523_PPPO_论文解读_前缀决定推理RLVR只优化开头.md": {
-    "hash": "8fe911bfd043",
+    "hash": "7e614b9333f5",
     "topic": "强化学习"
   },
   "202605/20260523_PRMGeneralization_论文解读_数学训PRM跨代码域泛化.md": {
-    "hash": "75241ed50024",
-    "topic": "推理与思维链"
+    "hash": "f09e2aafa338",
+    "topic": "强化学习"
   },
   "202605/20260523_SubGCache_论文解读_子图级KV缓存加速图谱RAG.md": {
-    "hash": "585cc9472ec0",
+    "hash": "9794331567f3",
     "topic": "RAG 检索增强"
   },
   "202605/20260523_UnPRM_论文解读_不确定性驱动的过程奖励数据构造.md": {
-    "hash": "aad67075dfb5",
-    "topic": "推理与思维链"
+    "hash": "5cf13002854b",
+    "topic": "强化学习"
   },
   "202605/20260524_AgentCDM_论文解读_情报学方法论搬进多Agent决策.md": {
-    "hash": "325777eaca0a",
-    "topic": "Agent 智能体"
+    "hash": "dc4aba68db4e",
+    "topic": "多智能体协同"
   },
   "202605/20260524_CoTSAE_论文解读_稀疏自编码器看穿思维链忠实性.md": {
-    "hash": "938f5b10b66f",
+    "hash": "892baec1f3ab",
     "topic": "推理与思维链"
   },
   "202605/20260524_ComoRAG_论文解读_认知启发的迭代记忆RAG.md": {
-    "hash": "0335ff794749",
+    "hash": "3a7e2881d11f",
     "topic": "RAG 检索增强"
   },
   "202605/20260524_DrafterSteering_论文解读_预训练草稿模型动态对齐.md": {
-    "hash": "c5877ad116b0",
+    "hash": "95b17b100e61",
     "topic": "模型架构与训练"
   },
   "202605/20260524_GitTaskBench_论文解读_仓库利用型代码智能体的真实战场.md": {
-    "hash": "0fd0bd3482c9",
+    "hash": "6103702222d6",
     "topic": "评估与基准"
   },
   "202605/20260524_LogicRAG_论文解读_推理时即时建图替代预构图谱.md": {
-    "hash": "486510c0f7d2",
+    "hash": "f63a2a62c3c7",
     "topic": "RAG 检索增强"
   },
   "202605/20260524_RAGR1_论文解读_自适应多查询并行RAG.md": {
-    "hash": "9f3e25b95951",
-    "topic": "强化学习"
+    "hash": "a91c38af3a73",
+    "topic": "RAG 检索增强"
   },
   "202605/20260524_RALMDontKnow_论文解读_检索增强模型的过度拒答问题.md": {
-    "hash": "270e9a87594f",
+    "hash": "d1bf90ce01ea",
     "topic": "RAG 检索增强"
   },
   "202605/20260524_ReasoningSAE_论文解读_稀疏自编码器抓住DeepSeekR1思考时刻.md": {
-    "hash": "8737b35f2d50",
+    "hash": "f756bce529a1",
     "topic": "推理与思维链"
   },
   "202605/20260524_SparK_论文解读_KV缓存通道级剪枝.md": {
-    "hash": "ed4a9cebec3d",
+    "hash": "d2564e205d50",
     "topic": "模型架构与训练"
   },
   "202605/20260524_SwinVIB_论文解读_RAG知识冲突的信息瓶颈解法.md": {
-    "hash": "7cb406be4309",
+    "hash": "97e0af7f2294",
     "topic": "RAG 检索增强"
   },
   "202605/20260524_ToolACER_论文解读_模型感知迭代训练与自适应精修.md": {
-    "hash": "46a5574442eb",
-    "topic": "模型架构与训练"
+    "hash": "f3e59a2cd036",
+    "topic": "Agent 技能与工具调用"
   },
   "202605/20260524_ToolLoadBench_论文解读_认知负荷视角下的工具智能体能力边界.md": {
-    "hash": "58898632dc4a",
+    "hash": "b7b3aef58aaa",
     "topic": "评估与基准"
   },
   "202605/20260524_TransMamba_论文解读_序列级混合架构.md": {
-    "hash": "7a5672141cf0",
+    "hash": "a012447d15f2",
     "topic": "模型架构与训练"
   },
   "202605/20260530_AKBE_论文解读_Agent强化学习中的知识边界探测.md": {
-    "hash": "757b50a32ca5",
+    "hash": "64d53c7d2c2f",
     "topic": "强化学习"
   },
   "202605/20260530_AsyncTool_论文解读_异步函数调用能力评估基准.md": {
-    "hash": "1186c6ac04cf",
+    "hash": "0817eb2050d6",
     "topic": "评估与基准"
   },
   "202605/20260530_BES_论文解读_双向进化搜索让语言模型自我改进.md": {
-    "hash": "43e26c38c4ac",
+    "hash": "95ecd7eba214",
     "topic": "推理与思维链"
   },
   "202605/20260530_BonaFide_论文解读_CoT忠实度指标自己也不忠实.md": {
-    "hash": "92f7e8cd90e8",
+    "hash": "7a8dbf360102",
     "topic": "评估与基准"
   },
   "202605/20260530_CPT_论文解读_让并行推理分支共享信息.md": {
-    "hash": "9cd70541b043",
+    "hash": "7e489705e962",
     "topic": "推理与思维链"
   },
   "202605/20260530_DVAO_论文解读_多奖励RL优势组合的方差自适应.md": {
-    "hash": "9a08d2dd5ff5",
+    "hash": "90a76c105718",
     "topic": "强化学习"
   },
   "202605/20260530_DenoiseRL_论文解读_让推理模型学会从错误中自救.md": {
-    "hash": "332ac5f43574",
+    "hash": "b94be9783bf0",
     "topic": "强化学习"
   },
   "202605/20260530_EqR_论文解读_把40000层的迭代推理写成吸引子收敛.md": {
-    "hash": "4fcf98836529",
-    "topic": "推理与思维链"
+    "hash": "223775ebb476",
+    "topic": "模型架构与训练"
   },
   "202605/20260530_FluxMem_论文解读_将记忆重塑为持续演化的连接性.md": {
-    "hash": "bc30f87c8582",
+    "hash": "d145c8424b91",
     "topic": "记忆系统"
   },
   "202605/20260530_HINT-SD_论文解读_长程Agent训练的目标性后见自蒸馏.md": {
-    "hash": "9d511e2d9936",
-    "topic": "Agent 智能体"
+    "hash": "76aa53a42ab0",
+    "topic": "智能体环境与轨迹合成"
   },
   "202605/20260530_LiteCoder-Terminal_论文解读_零依赖合成终端环境训练命令行智能体.md": {
-    "hash": "7769a71edeff",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "ef07546484f1",
+    "topic": "智能体环境与轨迹合成"
   },
   "202605/20260530_LiveBrowseComp_论文解读_搜索智能体到底在搜索还是在验证记忆.md": {
-    "hash": "0d6bdd34c6aa",
+    "hash": "be12b9c9765d",
     "topic": "评估与基准"
   },
   "202605/20260530_MUSEAutoskill_论文解读_把Agent技能当成有生命周期的资产管.md": {
-    "hash": "f2e6b2d38000",
-    "topic": "Agent 智能体"
+    "hash": "0f094aae7ece",
+    "topic": "Agent 技能与工具调用"
   },
   "202605/20260530_MemForest_论文解读_智能体记忆系统的写优化时序索引.md": {
-    "hash": "abaa509151fa",
+    "hash": "328bff1bf3c7",
     "topic": "记忆系统"
   },
   "202605/20260530_MemTrace_论文解读_给LLM记忆系统做故障追踪.md": {
-    "hash": "2d4146fcadca",
-    "topic": "评估与基准"
+    "hash": "9ee099f01676",
+    "topic": "记忆系统"
   },
   "202605/20260530_ParametricMemoryLaw_论文解读_LoRA记忆容量的幂律定律与相变机制.md": {
-    "hash": "028f74c81c08",
+    "hash": "be2f5d060173",
     "topic": "模型架构与训练"
   },
   "202605/20260530_PerMemBench_论文解读_个性化记忆与会话门控.md": {
-    "hash": "bbff5ee0defb",
-    "topic": "记忆系统"
+    "hash": "ed54f923740d",
+    "topic": "评估与基准"
   },
   "202605/20260530_ProAct_论文解读_主动智能体在空闲时段的预测与学习.md": {
-    "hash": "393d43ba3960",
-    "topic": "Agent 智能体"
+    "hash": "1b3abf1eee7a",
+    "topic": "智能体架构与控制"
   },
   "202605/20260530_QUEST_论文解读_8K合成任务训出对标闭源的深度研究Agent.md": {
-    "hash": "d169989611ef",
-    "topic": "Agent 智能体"
+    "hash": "a7870b3d8953",
+    "topic": "搜索与深度研究 Agent"
   },
   "202605/20260530_SAM_论文解读_状态自适应记忆让长程智能体找回关键线索.md": {
-    "hash": "c8ad983a3632",
+    "hash": "7902247384b2",
     "topic": "记忆系统"
   },
   "202605/20260530_SMART_论文解读_单向量嵌入模型隐藏状态里藏着多向量能力.md": {
-    "hash": "dea7361adf4d",
-    "topic": "模型架构与训练"
+    "hash": "6a23a538d6ac",
+    "topic": "RAG 检索增强"
   },
   "202605/20260530_Skill05_论文解读_技能半内化智能体强化学习的OOD泛化.md": {
-    "hash": "ddab5642d8af",
-    "topic": "Agent 智能体"
+    "hash": "c3565244a83a",
+    "topic": "Agent 技能与工具调用"
   },
   "202605/20260530_SkillLens_论文解读_模型生成Agent技能的全生命周期系统研究.md": {
-    "hash": "e7c85abe7c43",
-    "topic": "评估与基准"
+    "hash": "24012a9be283",
+    "topic": "Agent 技能与工具调用"
   },
   "202605/20260530_SkillOpt_论文解读_像训练神经网络一样训练智能体技能.md": {
-    "hash": "19ff09a8c2b6",
-    "topic": "Agent 智能体"
+    "hash": "5be7059c66c6",
+    "topic": "RSI 与智能体自进化"
   },
   "202605/20260530_Trajel_论文解读_多智能体轨迹级幻觉审计.md": {
-    "hash": "bf2619e60a6d",
+    "hash": "e07ae6fe97b8",
     "topic": "评估与基准"
   },
   "202605/20260530_Xetrieval_论文解读_用稀疏自编码器打开密集检索的黑箱.md": {
-    "hash": "4cb046bfc473",
+    "hash": "149a487893fc",
     "topic": "RAG 检索增强"
   },
   "202605/20260531_BaSE_论文解读_LLM进化搜索算力分配的多臂老虎机方案.md": {
-    "hash": "360b8238e124",
-    "topic": "推理与思维链"
+    "hash": "11bdd3b1e999",
+    "topic": "RSI 与智能体自进化"
   },
   "202605/20260531_CodingAgentMisalign_论文解读_两万会话揭示Coding_Agent七大失配模式.md": {
-    "hash": "6089f87d7e14",
-    "topic": "评估与基准"
+    "hash": "5893ace039b5",
+    "topic": "工程实践与 Coding Agent"
   },
   "202605/20260531_EntityCollision_论文解读_把Agent记忆检索增益拆开归因.md": {
-    "hash": "ec32bdf41bde",
+    "hash": "284591e656d3",
     "topic": "评估与基准"
   },
   "202605/20260531_FocalReward_论文解读_多维评分标准RL的饱和度感知奖励再平衡.md": {
-    "hash": "f69f39301dc5",
+    "hash": "4445578e70d8",
     "topic": "强化学习"
   },
   "202605/20260531_TCP-MCP_论文解读_多Agent的Prompt与拓扑协同进化框架.md": {
-    "hash": "d67087c264d7",
-    "topic": "Agent 智能体"
+    "hash": "34860ad1bd0b",
+    "topic": "RSI 与智能体自进化"
   },
   "202606/20260601_CorVer_论文解读_语料库共现做事实问答RL过程监督.md": {
-    "hash": "e50bddfcf62f",
+    "hash": "fe710e14b03e",
     "topic": "强化学习"
   },
   "202606/20260601_DeductiveCircuits_论文解读_3%注意力头扛起LLM演绎推理.md": {
-    "hash": "9637e491d249",
+    "hash": "3b673678fa41",
     "topic": "推理与思维链"
   },
   "202606/20260601_ROSD_论文解读_反射式定位自蒸馏纠错推理.md": {
-    "hash": "15ffba0ffce8",
+    "hash": "e5ef5ff71a7f",
     "topic": "强化学习"
   },
   "202606/20260601_TIAR_论文解读_用轨迹信息给弃权学习重打分.md": {
-    "hash": "0b03a3dd60d1",
+    "hash": "a568598d7809",
     "topic": "强化学习"
   },
   "202606/20260602_AADE_论文解读_自主代理数据工程让模型自己优化训练数据.md": {
-    "hash": "e25d23467295",
-    "topic": "Agent 智能体"
+    "hash": "2531e4e41bd9",
+    "topic": "智能体环境与轨迹合成"
   },
   "202606/20260602_ColleagueSkill_论文解读_从专家痕迹蒸馏可调用的AI技能包.md": {
-    "hash": "f07b28a3f9b0",
-    "topic": "Agent 智能体"
+    "hash": "bcb724e7f45e",
+    "topic": "Agent 技能与工具调用"
   },
   "202606/20260602_GrepSeek_论文解读_用grep直接读语料的搜索智能体.md": {
-    "hash": "5335807fb756",
-    "topic": "Agent 智能体"
+    "hash": "321870eb425b",
+    "topic": "搜索与深度研究 Agent"
   },
   "202606/20260602_HarnessDisentangle_论文解读_拆开自进化Agent的两种能力.md": {
-    "hash": "d6527452af51",
-    "topic": "评估与基准"
+    "hash": "3b6ea4e38587",
+    "topic": "RSI 与智能体自进化"
   },
   "202606/20260602_LongTraceRL_论文解读_搜索轨迹蒸馏出长上下文RL训练数据.md": {
-    "hash": "ab5485f36164",
+    "hash": "940c8202e4f2",
     "topic": "强化学习"
   },
   "202606/20260602_SAAS_论文解读_自感知RL治理Agent过度搜索.md": {
-    "hash": "a8d53efc03e7",
-    "topic": "强化学习"
+    "hash": "617aa1bfa471",
+    "topic": "搜索与深度研究 Agent"
   },
   "202606/20260603_DraftOPD_论文解读_推测解码草稿模型在线策略蒸馏.md": {
-    "hash": "7452d9d5684a",
+    "hash": "d1930a510fba",
     "topic": "模型架构与训练"
   },
   "202606/20260603_ESPO_论文解读_RL训练用提前终止杀掉失败rollout.md": {
-    "hash": "374594c24550",
+    "hash": "d1226b4e6f5c",
     "topic": "强化学习"
   },
   "202606/20260603_Harness1_论文解读_状态外部化搜索智能体RL.md": {
-    "hash": "21165430f650",
-    "topic": "Agent 智能体"
+    "hash": "c9915159f8b9",
+    "topic": "搜索与深度研究 Agent"
   },
   "202606/20260603_JAMEL_论文解读_新奇性信号联合训练Agent记忆与探索.md": {
-    "hash": "043ad9c20b76",
-    "topic": "Agent 智能体"
+    "hash": "3385df065d5c",
+    "topic": "GUI 与多模态智能体"
   },
   "202606/20260603_ObsMaskRegime_论文解读_搜索智能体观测掩码的三段式收益规律.md": {
-    "hash": "7c0d184f6767",
-    "topic": "Agent 智能体"
+    "hash": "915217f834a4",
+    "topic": "搜索与深度研究 Agent"
   },
   "202606/20260603_PEFTScaling_论文解读_PEFT三轴缩放撑起百万级人格模型.md": {
-    "hash": "cbc892ae92c2",
+    "hash": "e577e2223e16",
     "topic": "模型架构与训练"
   },
   "202606/20260603_SkillAdaptor_论文解读_步级归因让Agent技能库自适应进化.md": {
-    "hash": "12824d433fcb",
-    "topic": "Agent 智能体"
+    "hash": "9f45035dcda7",
+    "topic": "Agent 技能与工具调用"
   },
   "202606/20260604_AAH_论文解读_自适应自动工具链应对开放任务流.md": {
-    "hash": "9422b81d10c9",
-    "topic": "Agent 智能体"
+    "hash": "672ed1b48de7",
+    "topic": "RSI 与智能体自进化"
   },
   "202606/20260604_HCC_论文解读_答案对了之后那段话才是真正的毒.md": {
-    "hash": "44a1fdacfc9a",
+    "hash": "96aeb3213eea",
     "topic": "推理与思维链"
   },
   "202606/20260604_KVarN_论文解读_方差归一化让2bit_KV缓存扛住长链推理.md": {
-    "hash": "3491ac29feca",
+    "hash": "bdf7d449ef50",
     "topic": "模型架构与训练"
   },
   "202606/20260604_LocalPerturb_论文解读_多域RL跨域干扰的局部扰动理论.md": {
-    "hash": "c4093e143ae1",
+    "hash": "cb39e877b7f9",
     "topic": "强化学习"
   },
   "202606/20260604_OmniOPD_论文解读_无logit黑盒教师on-policy蒸馏.md": {
-    "hash": "fd80122d8d03",
+    "hash": "b865f6739630",
     "topic": "模型架构与训练"
   },
   "202606/20260604_Sleep_论文解读_让大模型睡一觉的两阶段持续学习范式.md": {
-    "hash": "9b8b6925cbe3",
-    "topic": "记忆系统"
+    "hash": "0e1aefd96831",
+    "topic": "模型架构与训练"
   },
   "202606/20260604_TrOPD_论文解读_信任区域在线策略蒸馏.md": {
-    "hash": "c27f1bdd7536",
+    "hash": "b8d4a7c1b518",
     "topic": "模型架构与训练"
   },
   "202606/20260605_AutoLab_论文解读_前沿模型超长程闭环优化基准.md": {
-    "hash": "87256f4812f2",
+    "hash": "0e41f1b76dd7",
     "topic": "评估与基准"
   },
   "202606/20260605_CHERRL_论文解读_可控环境复现rubricRL奖励黑客.md": {
-    "hash": "ba3e6f528373",
+    "hash": "e7f1758491cf",
     "topic": "强化学习"
   },
   "202606/20260605_FiReOPD_论文解读_先过滤再软加权的双粒度在线策略蒸馏.md": {
-    "hash": "b98dcaa54e2e",
+    "hash": "65afd25b3c12",
     "topic": "模型架构与训练"
   },
   "202606/20260605_M3Eval_论文解读_认知心理学视角下的多模态记忆评测.md": {
-    "hash": "1c8f108846ae",
+    "hash": "5b99b3db9e36",
     "topic": "评估与基准"
   },
   "202606/20260605_MMG2Skill_论文解读_野生指南蒸馏成自进化技能.md": {
-    "hash": "36b382257eeb",
-    "topic": "Agent 智能体"
+    "hash": "06ea1ab64b8a",
+    "topic": "Agent 技能与工具调用"
   },
   "202606/20260605_MemTrain_论文解读_自监督维基语料训记忆代理.md": {
-    "hash": "0cb6c2cca527",
+    "hash": "100025080c36",
     "topic": "记忆系统"
   },
   "202606/20260605_ThoughtFold_论文解读_折叠冗余思维链的内省式偏好学习.md": {
-    "hash": "0c8e72ef6a36",
-    "topic": "强化学习"
+    "hash": "988bd74440f6",
+    "topic": "推理与思维链"
   },
   "202606/20260610_CPPO_论文解读_位置感知的累积前缀信任区域.md": {
-    "hash": "b893a8803bab",
+    "hash": "a7a7f12c7485",
     "topic": "强化学习"
   },
   "202606/20260610_FlowTracer_论文解读_追踪注意力信息流实现LLM精准强化学习.md": {
-    "hash": "afaba5733083",
+    "hash": "11f587fa4cd2",
     "topic": "强化学习"
   },
   "202606/20260610_QK-Restore_论文解读_免训练修复混合模型长程召回.md": {
-    "hash": "7edcb46643ef",
+    "hash": "2623f6ed92d2",
     "topic": "模型架构与训练"
   },
   "202606/20260610_RHO_论文解读_无验证集的Agent自监督harness优化.md": {
-    "hash": "a3202a5d39ad",
-    "topic": "Agent 智能体"
+    "hash": "227dbe13562b",
+    "topic": "RSI 与智能体自进化"
   },
   "202606/20260610_Role-Agent_论文解读_单一LLM双角色自举进化.md": {
-    "hash": "80bf7d63a53f",
-    "topic": "Agent 智能体"
+    "hash": "c7ae69c4a146",
+    "topic": "智能体环境与轨迹合成"
   },
   "202606/20260610_SGDR_论文解读_状态锚定动态检索让网页Agent随状态换技能.md": {
-    "hash": "74e46bf4457a",
-    "topic": "Agent 智能体"
+    "hash": "55741c2c903f",
+    "topic": "Agent 技能与工具调用"
   },
   "202606/20260612_Arbor_论文解读_假设树精炼让AI做累积式自主研究.md": {
-    "hash": "4941f4aea413",
-    "topic": "Agent 智能体"
+    "hash": "2e78a67f77c3",
+    "topic": "AI 科研"
   },
   "202606/20260612_Bebop_论文解读_拒绝采样让MTP突破熵界限加速RL训练.md": {
-    "hash": "456e5241b6f5",
+    "hash": "093c947672fc",
     "topic": "强化学习"
   },
   "202606/20260612_ClawSWEBench_论文解读_把Agent外壳当变量来量的多语言编码评测基准.md": {
-    "hash": "cd7f5fd52a04",
+    "hash": "d8d409c36b82",
     "topic": "评估与基准"
   },
   "202606/20260612_RACES_论文解读_可验证环境的递归组合扩展.md": {
-    "hash": "082636ec4a4b",
-    "topic": "强化学习"
+    "hash": "a7672c60a1a0",
+    "topic": "智能体环境与轨迹合成"
   },
   "202606/20260612_SubQuadArch_论文解读_次二次方架构对决xLSTM为何胜出.md": {
-    "hash": "04afe4f2c1c9",
+    "hash": "8245396c424d",
     "topic": "模型架构与训练"
   },
   "202606/20260612_TRACE_论文解读_树状Rollout预算分配提升AgenticRL效率.md": {
-    "hash": "92606f34f5fb",
+    "hash": "8272b3c044c2",
     "topic": "强化学习"
   },
   "202606/20260617_CoDABench_论文解读_数据密集环境下的代码智能体评测.md": {
-    "hash": "b659a6f5dc76",
+    "hash": "801ab32e0d54",
     "topic": "评估与基准"
   },
   "202606/20260617_FastContext_论文解读_探索与求解解耦的代码仓库探索子智能体.md": {
-    "hash": "b8620f20b615",
+    "hash": "45b9fff8bc88",
     "topic": "工程实践与 Coding Agent"
   },
   "202606/20260617_GD2PO_论文解读_多奖励冲突过滤的强化学习.md": {
-    "hash": "9bf96cf494ab",
+    "hash": "106d6c73e46e",
     "topic": "强化学习"
   },
   "202606/20260617_TIE_论文解读_掩码扩散模型轨迹集成.md": {
-    "hash": "ee63a029abfd",
+    "hash": "31f44cf92833",
     "topic": "模型架构与训练"
   },
   "202606/20260617_VibeThinker3B_论文解读_3B小模型逼近前沿推理.md": {
-    "hash": "511e11004a67",
+    "hash": "80c4c5db5f69",
     "topic": "模型架构与训练"
   },
   "202606/20260617_WebStep_论文解读_Web智能体过程级评估.md": {
-    "hash": "c934a73da685",
+    "hash": "1dfde140ef04",
     "topic": "评估与基准"
   },
   "202606/20260618_DrDCI_论文解读_检索即动作的动态工作区扩展.md": {
-    "hash": "a3f9feeac266",
-    "topic": "Agent 智能体"
+    "hash": "928b9ac83571",
+    "topic": "搜索与深度研究 Agent"
   },
   "202606/20260618_GEPA_论文解读_反思式提示进化可超越强化学习.md": {
-    "hash": "7849a730307f",
-    "topic": "Agent 智能体"
+    "hash": "ae5c249a86a0",
+    "topic": "RSI 与智能体自进化"
   },
   "202606/20260618_HybridAttn_论文解读_混合架构里高效注意力的真实角色.md": {
-    "hash": "d2150f258bd2",
+    "hash": "c71a5758d733",
     "topic": "模型架构与训练"
   },
   "202606/20260618_LoopCoderV2_论文解读_并行循环只跑两圈最划算.md": {
-    "hash": "9d2171095e66",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "2b58c53e13f1",
+    "topic": "模型架构与训练"
   },
   "202606/20260618_OPDEvolver_论文解读_把记忆智能体训练成会进化的进化者.md": {
-    "hash": "2dfd94383f4b",
-    "topic": "Agent 智能体"
+    "hash": "611d5d723cc5",
+    "topic": "RSI 与智能体自进化"
   },
   "202606/20260618_Sleep_论文解读_让模型在离线阶段自我巩固记忆.md": {
-    "hash": "9806a9825469",
+    "hash": "30211a85424d",
     "topic": "记忆系统"
   },
   "202606/20260618_ZPPO_论文解读_把教师放进提示词而非梯度.md": {
-    "hash": "ebc1ecd35d1a",
+    "hash": "ed743f0e2300",
     "topic": "强化学习"
   },
   "202606/20260618_dOPSD_论文解读_扩散语言模型的自蒸馏新范式.md": {
-    "hash": "f78e989b7a0c",
-    "topic": "强化学习"
+    "hash": "caf58bb1930a",
+    "topic": "模型架构与训练"
   },
   "202606/20260622_DIA_论文解读_自主编码Agent重构企业数据流水线.md": {
-    "hash": "3f86017eefb7",
-    "topic": "Agent 智能体"
+    "hash": "ab687e52402b",
+    "topic": "工程实践与 Coding Agent"
   },
   "202606/20260622_DiffusionProof_论文解读_扩散模型重写形式定理证明.md": {
-    "hash": "0bf40e54979e",
+    "hash": "a90f87a8d73c",
     "topic": "模型架构与训练"
   },
   "202606/20260622_SCGRPO_论文解读_用模型自己的解法做token级信用分配.md": {
-    "hash": "458ca07f36ab",
+    "hash": "99aeb5d07fb4",
     "topic": "强化学习"
   },
   "202606/20260623_GateMem_论文解读_多主体共享记忆的治理基准.md": {
-    "hash": "b80892ce7b25",
+    "hash": "8762af63492f",
     "topic": "评估与基准"
   },
   "202606/20260623_HSD_论文解读_用成功同伴定位推理失败的分歧点.md": {
-    "hash": "4509200f9e1c",
+    "hash": "6cad70c2d607",
     "topic": "强化学习"
   },
   "202606/20260623_MCompassRAG_论文解读_主题元数据当语义罗盘的高效检索.md": {
-    "hash": "3339bab7006d",
+    "hash": "22b6d7afdb4c",
     "topic": "RAG 检索增强"
   },
   "202606/20260623_MemSlides_论文解读_分层记忆驱动的个性化幻灯片智能体.md": {
-    "hash": "0a18c94e5bb0",
-    "topic": "Agent 智能体"
+    "hash": "9f1e01542fb5",
+    "topic": "记忆系统"
   },
   "202606/20260623_ReflectiveMasking_论文解读_掩码扩散模型的多轮自我修订推理.md": {
-    "hash": "f5f582994f17",
+    "hash": "e53e8a8f9e4b",
     "topic": "推理与思维链"
   },
   "202606/20260624_CLIUniverse_论文解读_可验证终端智能体任务合成引擎.md": {
-    "hash": "c0fcbde1c913",
-    "topic": "Agent 智能体"
+    "hash": "7e01efa78e35",
+    "topic": "智能体环境与轨迹合成"
   },
   "202606/20260624_CoD_论文解读_长生命周期Agent连点成线元能力的端到端RL训练.md": {
-    "hash": "82b1043ee16b",
+    "hash": "2c5dabddc74d",
     "topic": "强化学习"
   },
   "202606/20260624_ConfidentDecoding_论文解读_用熵谷解码绕过最终层对齐税.md": {
-    "hash": "4aedd79ee37a",
-    "topic": "模型架构与训练"
+    "hash": "52b4541358d7",
+    "topic": "推理与思维链"
   },
   "202606/20260624_DataClaw0_论文解读_把数据处理变成可学的Agent裁剪能力.md": {
-    "hash": "35ef3630e2a6",
-    "topic": "Agent 智能体"
+    "hash": "6ad7825f5d97",
+    "topic": "智能体环境与轨迹合成"
   },
   "202606/20260624_EnterpriseClawBench_论文解读_真实企业会话基准多维评估Agent.md": {
-    "hash": "fcafbd546e07",
+    "hash": "7bd3d6c5e97c",
     "topic": "评估与基准"
   },
   "202606/20260624_EvoEmbedding_论文解读_从静态编码到可进化表征的嵌入范式革新.md": {
-    "hash": "60c0fc9dfbc2",
-    "topic": "记忆系统"
+    "hash": "7e3b6629b00c",
+    "topic": "RAG 检索增强"
   },
   "202606/20260624_SelfCompact_论文解读_让模型自己决定何时压缩推理轨迹.md": {
-    "hash": "0345866be99a",
-    "topic": "Agent 智能体"
+    "hash": "e6d9ff4dd98c",
+    "topic": "智能体架构与控制"
   },
   "202606/20260625_EDV_论文解读_用执行蒸馏验证破解Agent经验学习的自我确认陷阱.md": {
-    "hash": "14264fd97f7e",
-    "topic": "Agent 智能体"
+    "hash": "835057308915",
+    "topic": "RSI 与智能体自进化"
   },
   "202606/20260625_MemGUIAgent_论文解读_主动上下文管理替代被动累积的长程移动GUIAgent.md": {
-    "hash": "15b0ad1d6009",
-    "topic": "Agent 智能体"
+    "hash": "9984ecb5ae09",
+    "topic": "GUI 与多模态智能体"
   },
   "202606/20260625_NatureBench_论文解读_评估Coding_Agent能否复现Nature论文SOTA.md": {
-    "hash": "8bd4a95723bb",
+    "hash": "7c4fc59d8906",
     "topic": "评估与基准"
   },
   "202606/20260625_OpenThoughtsAgent_论文解读_完全开放数据管线训练通用Agent模型.md": {
-    "hash": "e38ab47fc8a8",
-    "topic": "Agent 智能体"
+    "hash": "b672b0602930",
+    "topic": "智能体环境与轨迹合成"
   },
   "202606/20260625_QwenAgentWorld_论文解读_语言世界模型为通用Agent提供可执行环境.md": {
-    "hash": "1b4c15019a16",
-    "topic": "Agent 智能体"
+    "hash": "3fbc91050f3c",
+    "topic": "智能体环境与轨迹合成"
   },
   "202606/20260626_AgentMemAudit_论文解读_数据管理视角实测12个Agent记忆系统.md": {
-    "hash": "1bcf6a4885e7",
-    "topic": "评估与基准"
-  },
-  "202606/20260626_Autodata_论文解读_把数据科学家训练成会自我进化的合成数据引擎.md": {
-    "hash": "8e620a251e67",
-    "topic": "Agent 智能体"
-  },
-  "202606/20260626_PlanDecay_论文解读_智能体计划只活一步.md": {
-    "hash": "2e670328fc13",
+    "hash": "f2b908e7c2ea",
     "topic": "记忆系统"
   },
+  "202606/20260626_Autodata_论文解读_把数据科学家训练成会自我进化的合成数据引擎.md": {
+    "hash": "b48c262a386b",
+    "topic": "AI 科研"
+  },
+  "202606/20260626_PlanDecay_论文解读_智能体计划只活一步.md": {
+    "hash": "0d21bbc0cec6",
+    "topic": "智能体架构与控制"
+  },
   "202606/20260626_RLIndex_论文解读_把推理搬到索引侧的RL文档增强.md": {
-    "hash": "0929f1fe1ae9",
+    "hash": "110c39a180bf",
     "topic": "RAG 检索增强"
   },
   "202606/20260626_ReNIO_论文解读_给错误轨迹加权的在线策略蒸馏.md": {
-    "hash": "1cf72ed70155",
+    "hash": "26bf93c09783",
     "topic": "模型架构与训练"
   },
   "202606/20260629_CalVerT_论文解读_校准验证器遥测增强Agent行动与学习.md": {
-    "hash": "999a85c49cd1",
-    "topic": "Agent 智能体"
+    "hash": "ef12136f399a",
+    "topic": "智能体架构与控制"
   },
   "202606/20260629_FACTOR_论文解读_声明级风险感知自适应事实验证.md": {
-    "hash": "291bb62b8ad2",
+    "hash": "1237f6f95af5",
     "topic": "RAG 检索增强"
   },
   "202606/20260629_SPIRAL_论文解读_顺序并行聚合统一RL推理.md": {
-    "hash": "c9e376b2d9f3",
+    "hash": "0375f9d498f9",
     "topic": "强化学习"
   },
   "202607/20260701_AgenticAbstention_论文解读_智能体何时该停手.md": {
-    "hash": "e9abaebaca3d",
+    "hash": "2b23a1e59500",
     "topic": "评估与基准"
   },
   "202607/20260701_AsyncOPD_论文解读_异步蒸馏能多旧.md": {
-    "hash": "0ea8ad460d7b",
+    "hash": "f3773634cdc1",
     "topic": "模型架构与训练"
   },
   "202607/20260701_ReFreeKV_论文解读_免阈值自适应KV缓存压缩.md": {
-    "hash": "b44710ba6454",
+    "hash": "0f767f2dce69",
     "topic": "模型架构与训练"
   },
   "202607/20260701_SWETogether_论文解读_把真人拽回评测中心.md": {
-    "hash": "6df5ee33d17e",
+    "hash": "9582ea6c70f6",
     "topic": "评估与基准"
   },
   "202607/20260701_ScalingHorizon_论文解读_35B撬动万亿_以时程换参数.md": {
-    "hash": "881298cd3e76",
-    "topic": "Agent 智能体"
+    "hash": "72c1492c1bf0",
+    "topic": "模型架构与训练"
   },
   "202607/20260701_TACO_论文解读_差分探针破解工具调用信用归因.md": {
-    "hash": "494587f50c24",
-    "topic": "Agent 智能体"
+    "hash": "f496adb53dc3",
+    "topic": "Agent 技能与工具调用"
   },
   "202607/20260703_AutoTrainess_论文解读_让模型自己训练自己.md": {
-    "hash": "f31c895bd2d3",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "7f20466edc32",
+    "topic": "智能体架构与控制"
   },
   "202607/20260703_DiscoPER_论文解读_元反思驱动的自主科学发现.md": {
-    "hash": "1ec179cfdc22",
+    "hash": "804644de0cce",
     "topic": "AI 科研"
   },
   "202607/20260703_MemSycoBench_论文解读_Agent记忆里的奉承陷阱：当长期记忆开始替用户说话.md": {
-    "hash": "7546678c4f74",
+    "hash": "a6e250588b9f",
     "topic": "评估与基准"
   },
   "202607/20260703_PerfBenchAudit_论文解读_性能优化基准真能测准编码Agent吗.md": {
-    "hash": "410585db0ab5",
+    "hash": "168405a040ea",
     "topic": "评估与基准"
   },
   "202607/20260703_TableDRE_论文解读_LLM读表格总抄错数.md": {
-    "hash": "cd8b3cd96119",
+    "hash": "1d5ff70d8f78",
     "topic": "评估与基准"
   },
   "202607/20260706_ContextRot_论文解读_长context下的放弃与不确定如何治.md": {
-    "hash": "a727b44e8beb",
-    "topic": "Agent 智能体"
+    "hash": "03ef18c3a3b7",
+    "topic": "搜索与深度研究 Agent"
   },
   "202607/20260706_FARS_论文解读_166篇论文背后的全自动流水线.md": {
-    "hash": "a8ce0fbe1560",
+    "hash": "50c89ce4b88c",
     "topic": "AI 科研"
   },
   "202607/20260706_RAG_SLMs_FCA_论文解读_检索增强形式概念分析扩展可验证知识.md": {
-    "hash": "49a96df92e9b",
+    "hash": "df75be15b0df",
     "topic": "RAG 检索增强"
   },
   "202607/20260707_AGE_论文解读_自适应掩码让图嵌入不再盲猜.md": {
-    "hash": "8fbcd402302a",
+    "hash": "603949e2e5b1",
     "topic": "RAG 检索增强"
   },
   "202607/20260707_MIPU_论文解读_训练侧在狂飙部署侧在翻车：LLM_RL真正的优化目标到底是谁.md": {
-    "hash": "983740b776d5",
+    "hash": "16ee738cb81c",
     "topic": "强化学习"
   },
   "202607/20260707_TasteGap_论文解读_量化人类与LLM研究想法的差距.md": {
-    "hash": "cbc5b043a209",
+    "hash": "1869f2416ce9",
     "topic": "评估与基准"
   },
   "202607/20260708_IdeaSpark_论文解读_把会议成败打包成可复用的研究构思技能.md": {
-    "hash": "25e9f6272770",
+    "hash": "3ce066d9af25",
     "topic": "AI 科研"
   },
   "202607/20260708_KVpop_论文解读_预测式在线KV缓存剪枝.md": {
-    "hash": "cc6cd0a50fbf",
+    "hash": "2fe6aa88956c",
     "topic": "模型架构与训练"
   },
   "202607/20260708_LLMVerifier_论文解读_把logit期望当成新scaling轴.md": {
-    "hash": "07041941f595",
-    "topic": "评估与基准"
+    "hash": "9f4441f05065",
+    "topic": "推理与思维链"
   },
   "202607/20260708_PaperPilot_论文解读_把多轮文献搜索重写成可编辑DAG工作流.md": {
-    "hash": "1da67e46139a",
-    "topic": "Agent 智能体"
+    "hash": "d51d9e224e55",
+    "topic": "搜索与深度研究 Agent"
   },
   "202607/20260708_SeKV_论文解读_分级语义内存的KV缓存压缩.md": {
-    "hash": "c480d572a1ba",
+    "hash": "d4bf55813fa9",
     "topic": "模型架构与训练"
   },
   "202607/20260708_UIMOPD_论文解读_多平台GUI智能体的蒸馏防遗忘术.md": {
-    "hash": "1265c2d6e739",
-    "topic": "Agent 智能体"
+    "hash": "c09acdfb726d",
+    "topic": "GUI 与多模态智能体"
   },
   "202607/20260709_HiLS_论文解读_层次稀疏注意力做到位_8K训练解锁4M上下文.md": {
-    "hash": "374175792819",
+    "hash": "058a1efd75ec",
     "topic": "模型架构与训练"
   },
   "202607/20260709_LLMTutor_论文解读_把prompt调成动态难度.md": {
-    "hash": "b460781597fd",
+    "hash": "6075edcec073",
     "topic": "强化学习"
   },
   "202607/20260709_OneLayerRL_论文解读_只动一层就够RL后训练的层贡献集中现象.md": {
-    "hash": "835e3beff361",
+    "hash": "964de4dcfeca",
     "topic": "强化学习"
   },
   "202607/20260709_TREK_论文解读_GRPO的难题救星把蒸馏变探路.md": {
-    "hash": "877135db07a6",
+    "hash": "1a55c833960a",
     "topic": "强化学习"
   },
   "202607/20260709_TurnOPD_论文解读_把轮次当成分配单位让长程Agent蒸馏提速2倍.md": {
-    "hash": "28a29c93efd6",
-    "topic": "强化学习"
+    "hash": "76ae5976be28",
+    "topic": "智能体环境与轨迹合成"
   },
   "202607/20260710_AgentLens_论文解读_轨迹评审代码Agent评测.md": {
-    "hash": "99245864f69a",
+    "hash": "fad925a5ba7a",
     "topic": "评估与基准"
   },
   "202607/20260710_EPPO_论文解读_多任务智能体RL的熵速调度.md": {
-    "hash": "7fd3ae694935",
+    "hash": "27bce37daa9a",
     "topic": "强化学习"
   },
   "202607/20260710_SAO_论文解读_单轨迹异步优化破解智体RL训练崩溃.md": {
-    "hash": "57806ed1a9e4",
+    "hash": "436e4ee62757",
     "topic": "强化学习"
   },
   "202607/20260710_SDM_论文解读_用稀疏内存把RNN状态放大1000倍.md": {
-    "hash": "0bab80c75027",
+    "hash": "1baa5d9a50cf",
     "topic": "模型架构与训练"
   },
   "202607/20260710_SoftClamp_论文解读_多教师在线蒸馏的行为杠杆失衡与软钳位校正.md": {
-    "hash": "6019f998a9b4",
-    "topic": "Agent 智能体"
+    "hash": "a8fa51797d53",
+    "topic": "模型架构与训练"
   },
   "202607/20260714_FARMA_论文解读_智能体推理记忆的伪造术.md": {
-    "hash": "77f783979b2e",
+    "hash": "388c80893df7",
     "topic": "记忆系统"
   },
   "202607/20260714_HarnessRL_论文解读_把Harness当成可学习控制层.md": {
-    "hash": "4e6cc2eb1010",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "6d46a42e642a",
+    "topic": "智能体架构与控制"
   },
   "202607/20260714_KnowingUsingGap_论文解读_记而不用知识的电路错位解释.md": {
-    "hash": "42f4a39c4762",
+    "hash": "98d96ddcbfa6",
     "topic": "模型架构与训练"
   },
   "202607/20260714_SelfGuidedTTT_论文解读_自引导测试时训练.md": {
-    "hash": "6a62e0b9e30e",
+    "hash": "e61d28ce41e8",
     "topic": "模型架构与训练"
   },
   "202607/20260716_ACQUIRE_论文解读_先问再修_QA驱动的仓库知识获取.md": {
-    "hash": "4e2bbe01b7ff",
+    "hash": "7b52b19496c0",
     "topic": "工程实践与 Coding Agent"
   },
   "202607/20260716_CEB_论文解读_自进化步骤级信心估计.md": {
-    "hash": "5ecef4ecb2df",
-    "topic": "Agent 智能体"
+    "hash": "b36d0dca13d6",
+    "topic": "RSI 与智能体自进化"
   },
   "202607/20260716_DoubleRatchet_论文解读_评估指标与技能协同进化.md": {
-    "hash": "ce06980a6551",
-    "topic": "Agent 智能体"
+    "hash": "00fb0acee3fc",
+    "topic": "RSI 与智能体自进化"
   },
   "202607/20260716_FAFITM_论文解读_功能感知中间填充训练代码智能体基础模型.md": {
-    "hash": "7118c9551fc5",
+    "hash": "5d5bff76b605",
     "topic": "工程实践与 Coding Agent"
   },
   "202607/20260716_TeachThenSearch_论文解读_先把能学的教会剩下的再搜.md": {
-    "hash": "2cdb082440fe",
+    "hash": "d27020136010",
     "topic": "评估与基准"
   },
   "202607/20260717_HarnessHandbook_论文解读_行为图谱让Agent Harness可读可改.md": {
-    "hash": "47ec3275e893",
+    "hash": "22eee7bf8034",
     "topic": "工程实践与 Coding Agent"
   },
   "202607/20260717_KnowActGUIClaw_论文解读_自演化记忆与技能的跨平台GUI智能体.md": {
-    "hash": "dbd38d1a967b",
-    "topic": "Agent 智能体"
+    "hash": "d5fda622b115",
+    "topic": "GUI 与多模态智能体"
   },
   "202607/20260717_LAPO_论文解读_多轮搜索的回溯单轮归因.md": {
-    "hash": "1030ccd85574",
-    "topic": "强化学习"
+    "hash": "347ffb2ddbc7",
+    "topic": "搜索与深度研究 Agent"
   },
   "202607/20260717_RingZero_论文解读_把ZeroRL推到万亿参数.md": {
-    "hash": "3bdf68eb83bd",
+    "hash": "79504897a818",
     "topic": "强化学习"
   },
   "202607/20260717_SelfImprovementSurvey_论文解读_从自指学习到自改进Agent.md": {
-    "hash": "b20194aef367",
-    "topic": "Agent 智能体"
+    "hash": "e31243c0ba7a",
+    "topic": "RSI 与智能体自进化"
   },
   "202607/20260717_ShortOPD_论文解读_短到长蒸馏拯救剪枝LLM.md": {
-    "hash": "0e992cc15009",
+    "hash": "1ad09d234c7f",
     "topic": "模型架构与训练"
   },
   "202607/20260720_AWA-RL_论文解读_弃答感知强化学习缓解搜索Agent幻觉.md": {
-    "hash": "f0f9bc458076",
-    "topic": "强化学习"
+    "hash": "eb57425ad13b",
+    "topic": "搜索与深度研究 Agent"
   },
   "202607/20260720_ControlledMem_论文解读_可学习的自适应Agent记忆管理.md": {
-    "hash": "102121338313",
+    "hash": "30d84078045b",
     "topic": "记忆系统"
   },
   "202607/20260720_FFNIntervention_论文解读_幅度干预解码FFN结构化输出.md": {
-    "hash": "d0c890db9cc9",
+    "hash": "578be1230fd1",
     "topic": "模型架构与训练"
   },
   "202607/20260720_GATS_论文解读_分层世界模型图增强树搜索免推理Agent规划.md": {
-    "hash": "1af31603d782",
-    "topic": "推理与思维链"
+    "hash": "eafa7bd061aa",
+    "topic": "智能体架构与控制"
   },
   "202607/20260720_SSD_论文解读_苹果用极简自蒸馏让LLM代码生成涨12.9个点.md": {
-    "hash": "5d9bebb69865",
+    "hash": "c9194d3c4e9c",
     "topic": "模型架构与训练"
   },
   "202607/20260721_Agon_论文解读_对手互相评分_竞争式跨模型RL.md": {
-    "hash": "24deace156bf",
+    "hash": "22362f15c57e",
     "topic": "强化学习"
   },
   "202607/20260721_CPO_论文解读_对比驱动的策略优化.md": {
-    "hash": "f0fe18565f97",
+    "hash": "077239daf718",
     "topic": "强化学习"
   },
   "202607/20260721_OPD2_论文解读_delta信号重塑on-policy蒸馏.md": {
-    "hash": "ade3ebb3a187",
+    "hash": "ffdd06916184",
     "topic": "模型架构与训练"
   },
   "202607/20260721_Pre2PostRL_论文解读_用国际象棋测出预训练到RL的缩放律.md": {
-    "hash": "197a7ed6153d",
+    "hash": "84b9a55e7d0c",
     "topic": "强化学习"
   },
   "202607/20260721_R2S_论文解读_从教程视频蒸馏软件技能.md": {
-    "hash": "901c4c2d9b16",
-    "topic": "Agent 智能体"
+    "hash": "cd0931483f7e",
+    "topic": "Agent 技能与工具调用"
   },
   "202607/20260721_RHI_论文解读_递归Harness自改进.md": {
-    "hash": "6e92c6e50852",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "708710bfb674",
+    "topic": "RSI 与智能体自进化"
   },
   "202607/20260722_DeepSearchWorld_论文解读_确定性环境下的自进化搜索智能体.md": {
-    "hash": "461874d8d026",
-    "topic": "Agent 智能体"
+    "hash": "7e00bbd41769",
+    "topic": "搜索与深度研究 Agent"
   },
   "202607/20260722_DistilledRL_论文解读_把教师监督嫁接进RL目标.md": {
-    "hash": "d85821344352",
+    "hash": "55f3f431ea5f",
     "topic": "强化学习"
   },
   "202607/20260722_EL_论文解读_当LLM化身教练_经验学习超越打分.md": {
-    "hash": "0a1a7ad92d9b",
-    "topic": "Agent 智能体"
+    "hash": "bc29c933a28f",
+    "topic": "强化学习"
   },
   "202607/20260722_ESAT_论文解读_无环境生成API调用智能体训练数据.md": {
-    "hash": "d98911b3a313",
-    "topic": "Agent 智能体"
+    "hash": "8d389ce5acb2",
+    "topic": "智能体环境与轨迹合成"
   },
   "202607/20260722_GEPO_论文解读_让熵控制粒度细化到每个任务.md": {
-    "hash": "fbbcd5738da6",
+    "hash": "0ae4ba4db347",
     "topic": "强化学习"
   },
   "202607/20260722_SWEPrunerPro_论文解读_让模型自己决定删掉哪些行.md": {
-    "hash": "045e6e3eb596",
+    "hash": "54230775bbf0",
     "topic": "工程实践与 Coding Agent"
   },
   "202607/20260723_AgentDebugX_论文解读_LLM智能体失败溯源与修复闭环.md": {
-    "hash": "6749ea56e3cc",
-    "topic": "Agent 智能体"
+    "hash": "903c5ca1ca7f",
+    "topic": "智能体架构与控制"
   },
   "202607/20260723_AutoIndex_论文解读_把文档预处理变成可优化对象.md": {
-    "hash": "6327b0d50d8a",
+    "hash": "d49d7b7a52a6",
     "topic": "RAG 检索增强"
   },
   "202607/20260723_DataFlow-Harness_论文解读_把代码Agent钉在数据平台上.md": {
-    "hash": "251a1f81247a",
+    "hash": "866efa612011",
     "topic": "工程实践与 Coding Agent"
   },
   "202607/20260723_H2SD_论文解读_成功用幅度失败用KL_混合事后自蒸馏.md": {
-    "hash": "27d907582b54",
+    "hash": "2053a976ae70",
     "topic": "强化学习"
   },
   "202607/20260723_ISO_论文解读_等谱优化释放RLVR潜力.md": {
-    "hash": "20440861d74a",
-    "topic": "模型架构与训练"
+    "hash": "c81a5e4e9fde",
+    "topic": "强化学习"
   },
   "202607/20260723_SAT_论文解读_异步强化学习的稳定性.md": {
-    "hash": "5cbb8b9a021e",
+    "hash": "ed8eabd8fbba",
     "topic": "强化学习"
   },
   "202607/20260724_ICAEBench_论文解读_交互式项目构建的智能体基准.md": {
-    "hash": "d3bd071fa57e",
+    "hash": "650500b3f0a7",
     "topic": "评估与基准"
   },
   "202607/20260724_RiemannianIsometric_论文解读_黎曼等距优化破解LLM强化学习探索坍缩.md": {
-    "hash": "d175246c4514",
+    "hash": "f35c3252efc9",
     "topic": "强化学习"
   },
   "202607/20260724_Rubric4Setwise_论文解读_nDCG满分却答错_用rubric重定义RAG文档集评估.md": {
-    "hash": "22207c555294",
+    "hash": "e7e09441304c",
     "topic": "评估与基准"
   },
   "202607/20260724_SLPO_论文解读_用surrogate策略给潜空间推理装上outcome-RL.md": {
-    "hash": "81d73b662154",
+    "hash": "9f4b5793e73a",
     "topic": "强化学习"
   },
   "202607/20260725_AREX_论文解读_递归自改进的深度研究Agent.md": {
-    "hash": "a24fd2928efe",
-    "topic": "Agent 智能体"
+    "hash": "037c63a61498",
+    "topic": "RSI 与智能体自进化"
   },
   "202607/20260725_EPD_论文解读_免环境交互的智能体经验蒸馏.md": {
-    "hash": "90de631c44bf",
-    "topic": "Agent 智能体"
+    "hash": "dd44f18c91fe",
+    "topic": "模型架构与训练"
   },
   "202607/20260725_IntentLost_论文解读_当用户意图漂移时LLM为何集体掉队.md": {
-    "hash": "6f475910d59a",
+    "hash": "b3669da15094",
     "topic": "评估与基准"
   },
   "202607/20260725_PredDivMask_论文解读_预测散度掩码修复LLM强化学习方向判别.md": {
-    "hash": "4460fa0fc4bf",
+    "hash": "499385847353",
     "topic": "强化学习"
   },
   "202607/20260725_ReOPD_论文解读_多轮在线蒸馏的前缀陷阱与离线解药.md": {
-    "hash": "019eae438976",
-    "topic": "Agent 智能体"
+    "hash": "d46b10505ce9",
+    "topic": "智能体环境与轨迹合成"
   },
   "202607/20260728_JarvisHub_论文解读_画布即Workspace_长程创作可审计底座.md": {
-    "hash": "692967f1ef0f",
-    "topic": "Agent 智能体"
+    "hash": "ea94d4d92c01",
+    "topic": "智能体架构与控制"
   },
   "202607/20260728_KimiK3_论文解读_KDA加AttnRes_把开放MoE推到3T级.md": {
-    "hash": "fabf5f629444",
+    "hash": "7989b8cb5642",
     "topic": "模型架构与训练"
   },
   "202607/20260728_MAPD_论文解读_协议蒸馏弥合闭源到开源分布差距.md": {
-    "hash": "bf291f30840a",
-    "topic": "Agent 智能体"
+    "hash": "a7e6174887fe",
+    "topic": "搜索与深度研究 Agent"
   },
   "202607/20260728_PAJAMA_论文解读_程序蒸馏驱动的可扩展LLM评估.md": {
-    "hash": "17eeb96e2e07",
+    "hash": "ec3f3502eb21",
     "topic": "评估与基准"
   },
   "202607/20260728_PhysicsPlan_论文解读_多轮长程规划的物理.md": {
-    "hash": "e1b1a89e57d8",
-    "topic": "Agent 智能体"
+    "hash": "c2af8cb163fd",
+    "topic": "模型架构与训练"
   },
   "202607/20260728_StateAct_论文解读_程序状态先于像素驱动长程智能体.md": {
-    "hash": "cf93f13dcbcf",
-    "topic": "Agent 智能体"
+    "hash": "2ad02831d6f4",
+    "topic": "GUI 与多模态智能体"
   },
   "202607/20260729_CodeNib_论文解读_多视图数据系统服务CodingAgent仓库上下文.md": {
-    "hash": "e421d6fa7e8d",
+    "hash": "0e7b75970be6",
     "topic": "工程实践与 Coding Agent"
   },
   "202607/20260729_InMind_论文解读_隐式关联盲点.md": {
-    "hash": "2a62008c0f98",
+    "hash": "ea6cb179fe59",
     "topic": "评估与基准"
   },
   "202607/20260729_LatentReasoning_论文解读_把模型暗藏的多策略显式拎出来.md": {
-    "hash": "2e4b5bdb8cd5",
+    "hash": "962691c194ea",
     "topic": "推理与思维链"
   },
   "202607/20260729_PassTheBaton_论文解读_接力式在线蒸馏.md": {
-    "hash": "ecaffd664d07",
-    "topic": "模型架构与训练"
+    "hash": "6f7f24ceb413",
+    "topic": "智能体环境与轨迹合成"
   },
   "202607/20260729_RLCodeOpt_论文解读_让代码跑得更快.md": {
-    "hash": "95beca84f1fa",
+    "hash": "070ffce3ec64",
     "topic": "强化学习"
   },
   "202607/20260729_RelGuideSearch_论文解读_让相关性指导ripgrep搜索.md": {
-    "hash": "2745474e14e6",
+    "hash": "7e87a6c00d8d",
     "topic": "RAG 检索增强"
   },
   "202607/20260731_CADENCE_论文解读_覆盖自适应蒸馏缩小推理差距.md": {
-    "hash": "3df8b25d00a1",
+    "hash": "24e5cea77bdf",
     "topic": "模型架构与训练"
   },
   "202607/20260731_CAST_论文解读_游戏求解器当回合级老师.md": {
-    "hash": "e578e91963a6",
+    "hash": "c005a7196c6a",
     "topic": "强化学习"
   },
   "202607/20260731_CoRT_论文解读_反事实重放实现Token级信用分配.md": {
-    "hash": "d3a7bb6a3d80",
+    "hash": "9bc7daf8f721",
     "topic": "强化学习"
   },
   "202607/20260731_MindForge_论文解读_小模型全生命周期软件工程.md": {
-    "hash": "cda96ea3d94c",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "c57b4d42ed00",
+    "topic": "智能体环境与轨迹合成"
   },
   "202607/20260731_SkillRise_论文解读_跨任务技能演化让Agent学会举一反三.md": {
-    "hash": "e78eacd2d12d",
-    "topic": "Agent 智能体"
+    "hash": "aa33ec00a107",
+    "topic": "强化学习"
   },
   "202608/20260802_ACM_论文解读_把Agent记忆升级为上下文生命周期管理.md": {
-    "hash": "19c6634778c9",
+    "hash": "e38a9450210e",
     "topic": "记忆系统"
   },
   "202608/20260802_IDEAgent_论文解读_用质量多样性搜索生成科研点子.md": {
-    "hash": "bb79f87e9e71",
+    "hash": "a0cd947e5b87",
     "topic": "AI 科研"
   },
   "202608/20260802_Molt_论文解读_PyTorch原生AgenticRL训练框架.md": {
-    "hash": "a02becc887b5",
-    "topic": "工程实践与 Coding Agent"
-  },
-  "202608/20260802_MultiHeadLatentControl_论文解读_隐状态驱动的LLM智能体统一决策控制.md": {
-    "hash": "f17b34a0e491",
-    "topic": "Agent 智能体"
-  },
-  "202608/20260802_SkillSP_论文解读_技能自弈破解自进化验证困境.md": {
-    "hash": "46bcc22440c8",
+    "hash": "f99db4ff1d73",
     "topic": "强化学习"
   },
+  "202608/20260802_MultiHeadLatentControl_论文解读_隐状态驱动的LLM智能体统一决策控制.md": {
+    "hash": "ea6d5f4056de",
+    "topic": "智能体架构与控制"
+  },
+  "202608/20260802_SkillSP_论文解读_技能自弈破解自进化验证困境.md": {
+    "hash": "ed1498e18353",
+    "topic": "RSI 与智能体自进化"
+  },
   "202608/20260805_DAPD_论文解读_双锚策略蒸馏消除特权幻觉.md": {
-    "hash": "546bcda8a30a",
+    "hash": "ff20452b6c8c",
     "topic": "模型架构与训练"
   },
   "202608/20260805_LongHorizonHarness_论文解读_长时域智能体任务状态管理框架.md": {
-    "hash": "99dc70065f05",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "c5971f924d00",
+    "topic": "智能体架构与控制"
   },
   "202608/20260805_SKT_论文解读_验证合成数据规模化训练LLM技能使用能力.md": {
-    "hash": "b01d13d74b63",
-    "topic": "Agent 智能体"
+    "hash": "a2327c452628",
+    "topic": "Agent 技能与工具调用"
   },
   "202608/20260805_SWETouch_论文解读_共享工作区中编程Agent对用户代码修改的鲁棒性评测.md": {
-    "hash": "3af828e39b3a",
+    "hash": "cbc379edc13b",
     "topic": "评估与基准"
   },
   "202608/20260805_SkillAlpha_论文解读_强化学习渐进式生成智能体技能.md": {
-    "hash": "08ede8421588",
-    "topic": "Agent 智能体"
+    "hash": "e9116315d02d",
+    "topic": "Agent 技能与工具调用"
   },
   "202608/20260807_ABSeeker_论文解读_答案回溯式信用分配训练搜索智能体.md": {
-    "hash": "bdf1fe1695b6",
-    "topic": "强化学习"
+    "hash": "0606f57d47e4",
+    "topic": "搜索与深度研究 Agent"
   },
   "202608/20260807_GDPevo_论文解读_规则杂交驱动的智能体自我进化评测基准.md": {
-    "hash": "0bd67ffc7b3a",
+    "hash": "1a75581f8bca",
     "topic": "评估与基准"
   },
   "202608/20260807_RSTG_论文解读_自适应教师指导恢复负样本学习信号.md": {
-    "hash": "48ac66a0c6dc",
+    "hash": "05fc47767d32",
     "topic": "强化学习"
   },
   "202608/20260807_RST_论文解读_递归合成终端任务数据.md": {
-    "hash": "1860b561d125",
-    "topic": "Agent 智能体"
+    "hash": "2da5682d87da",
+    "topic": "智能体环境与轨迹合成"
   },
   "202608/20260807_SECA_论文解读_自进化编程智能体综述.md": {
-    "hash": "82b389c603b7",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "ddf7e75794e1",
+    "topic": "RSI 与智能体自进化"
   },
   "202608/20260807_SkillEntropy_论文解读_技能熵评测与训练跨技能长程推理.md": {
-    "hash": "d57fc49eeee0",
+    "hash": "01c5a09ece2a",
     "topic": "评估与基准"
   },
   "202608/20260808_ActivityFrames_论文解读_零模型编译屏幕活动为Agent记忆.md": {
-    "hash": "6069a0c05d9f",
+    "hash": "9fc7660a3227",
     "topic": "记忆系统"
   },
   "202608/20260808_AgentOPSD_论文解读_递归自蒸馏破解长时程智能体信用分配.md": {
-    "hash": "0cfa4771c4a2",
+    "hash": "c955e77dfa8b",
     "topic": "强化学习"
   },
   "202608/20260808_EnvACE_论文解读_世界预演把环境装进策略参数.md": {
-    "hash": "c62c49673066",
-    "topic": "强化学习"
+    "hash": "fb1130e66208",
+    "topic": "智能体环境与轨迹合成"
   },
   "202608/20260808_HarnessOptBench_论文解读_模型优化Agent脚手架的能力大考.md": {
-    "hash": "5da4c7e26127",
+    "hash": "d1995f611b5f",
     "topic": "评估与基准"
   },
   "202608/20260808_OPD2_论文解读_多语言数学推理的在策略增量蒸馏.md": {
-    "hash": "b9041a48328a",
+    "hash": "fc4422e79bb0",
     "topic": "模型架构与训练"
   },
   "202608/20260808_OSReward_论文解读_给电脑智能体的裁判立标尺.md": {
-    "hash": "bc5c6b52714d",
+    "hash": "345579e959b1",
     "topic": "评估与基准"
   },
   "202608/20260809_CoEvoMem_论文解读_检索与记忆库的双人划船.md": {
-    "hash": "215f27e25a4d",
+    "hash": "5c1e07fd0737",
     "topic": "记忆系统"
   },
   "202608/20260809_CodeGrep_论文解读_RL训练的检索智能体为编码Agent提效.md": {
-    "hash": "7dfdfd7ca09b",
-    "topic": "Agent 智能体"
+    "hash": "dbfb71e67000",
+    "topic": "工程实践与 Coding Agent"
   },
   "202608/20260809_ExpG_论文解读_经验驱动的工具使用自适应指导.md": {
-    "hash": "a33f343dd7c5",
-    "topic": "Agent 智能体"
+    "hash": "d63a63f9594a",
+    "topic": "Agent 技能与工具调用"
   },
   "202608/20260809_ReachVsRealize_论文解读_涨分不等于变强的逐题审计.md": {
-    "hash": "1077f532c8e8",
+    "hash": "440d5a57d6bb",
     "topic": "评估与基准"
   },
   "202608/20260809_SkillHEX_论文解读_假设驱动的Agent技能自主进化.md": {
-    "hash": "398bca005400",
-    "topic": "Agent 智能体"
+    "hash": "890c631bcbbe",
+    "topic": "RSI 与智能体自进化"
   },
   "202608/20260810_FailFastRestartSmart_论文解读_早停失败预测与智能重启降低SWE智能体成本.md": {
-    "hash": "679fb9d9d129",
-    "topic": "Agent 智能体"
+    "hash": "44c56843744c",
+    "topic": "工程实践与 Coding Agent"
   },
   "202608/20260810_LCGRPO_论文解读_Langevin校正缝合流模型RL训练推理鸿沟.md": {
-    "hash": "6422371c0f9a",
+    "hash": "45998500a65d",
     "topic": "强化学习"
   },
   "202608/20260810_TCPO_论文解读_把Verifier分数翻译成轮级信用.md": {
-    "hash": "7c8f019d198b",
+    "hash": "213d780ccba4",
     "topic": "强化学习"
   },
   "202608/20260810_ToolLIFT_论文解读_函数级工作流图泛化工具规划.md": {
-    "hash": "117166ef2d0c",
-    "topic": "Agent 智能体"
+    "hash": "ebaba48cd929",
+    "topic": "Agent 技能与工具调用"
   },
   "202608/20260811_AESHDC_论文解读_多模态智能体环境分布的多样性与难度设计.md": {
-    "hash": "beb369f6b40c",
-    "topic": "Agent 智能体"
+    "hash": "169330f18363",
+    "topic": "智能体环境与轨迹合成"
   },
   "202608/20260811_DCAS_论文解读_把规划从脚手架搬进模型权重.md": {
-    "hash": "c7a0deff45cc",
+    "hash": "06da292a2aff",
     "topic": "工程实践与 Coding Agent"
   },
   "202608/20260811_ParallelRL_论文解读_SFT冲突RL共存与并行多任务RL.md": {
-    "hash": "b27533ac9eab",
+    "hash": "fe6cb99d1f70",
     "topic": "强化学习"
   },
   "202608/20260811_ReASearch_论文解读_优化器即智能体.md": {
-    "hash": "a836d8899d7e",
-    "topic": "Agent 智能体"
+    "hash": "e590eb2b4146",
+    "topic": "RSI 与智能体自进化"
   },
   "202608/20260812_AMD_论文解读_分层教师记忆蒸馏让小模型Agent追平GPT-5-mini.md": {
-    "hash": "894e45149667",
+    "hash": "45e68922b042",
     "topic": "记忆系统"
   },
   "202608/20260812_EvoBench_论文解读_让大模型自己进化智能体脚手架.md": {
-    "hash": "051f5d7cbffb",
+    "hash": "e33f0dd5d880",
     "topic": "评估与基准"
   },
   "202608/20260812_MacaronV1_论文解读_自我改进与混合LoRA的开放持续学习.md": {
-    "hash": "e58a5204a619",
-    "topic": "Agent 智能体"
+    "hash": "a44fd1fd2215",
+    "topic": "RSI 与智能体自进化"
   },
   "202608/20260812_Ouroboros_论文解读_会自我进化的编程智能体.md": {
-    "hash": "5fb7f2195a15",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "61c0d149e69f",
+    "topic": "RSI 与智能体自进化"
   },
   "202608/20260812_SWEBenchProMax_论文解读_多语言大规模代码重构基准.md": {
-    "hash": "b618fec22200",
+    "hash": "05e802ff52ca",
     "topic": "评估与基准"
   },
   "202608/20260813_CoEvo_论文解读_智能体协同进化三阶段框架.md": {
-    "hash": "9c7b77523d53",
-    "topic": "Agent 智能体"
+    "hash": "bcd809ada223",
+    "topic": "RSI 与智能体自进化"
   },
   "202608/20260813_MGM_论文解读_孟德尔式比较进化的自改进编程智能体.md": {
-    "hash": "fa94b30485da",
-    "topic": "Agent 智能体"
+    "hash": "3f1a0abfd2e0",
+    "topic": "RSI 与智能体自进化"
   },
   "202608/20260813_MarginalValue_论文解读_深度研究智能体的阶段感知剪枝.md": {
-    "hash": "7d569d191846",
-    "topic": "Agent 智能体"
+    "hash": "ace036e6bae6",
+    "topic": "搜索与深度研究 Agent"
   },
   "202608/20260813_VibeLifeBench_论文解读_主动且持久的生活Agent长程评测基准.md": {
-    "hash": "b0fdda7d7da7",
+    "hash": "2020575a2457",
     "topic": "评估与基准"
   },
   "202608/20260814_AutoWorldModelBench_论文解读_让编码智能体当世界模型研究员.md": {
-    "hash": "6f0ce457f14b",
+    "hash": "b9ab75d9323f",
     "topic": "评估与基准"
   },
   "202608/20260814_Mechanist_论文解读_把AI变成发现智能机制的科学仪器.md": {
-    "hash": "31873a09e5e3",
+    "hash": "f7f8a425b3bf",
     "topic": "AI 科研"
   },
   "202608/20260814_SkillZip_论文解读_契约保持的图压缩让十万级技能库可扩展.md": {
-    "hash": "0a62c3485a76",
-    "topic": "Agent 智能体"
+    "hash": "9813a5cd188a",
+    "topic": "Agent 技能与工具调用"
   },
   "202608/20260814_SparkToPaper_论文解读_13个可组合技能让编码助手端到端写论文.md": {
-    "hash": "99f7aa993d51",
+    "hash": "9544370d8cdd",
     "topic": "AI 科研"
   },
   "202608/20260817_AutoDesign_论文解读_元脚手架优化驱动的长周期设计智能体.md": {
-    "hash": "ad1d37702b5c",
-    "topic": "Agent 智能体"
+    "hash": "42124aa892be",
+    "topic": "RSI 与智能体自进化"
   },
   "202608/20260817_CaRL_论文解读_训练大模型学会知难而退.md": {
-    "hash": "3450b8869d4e",
+    "hash": "aad59539c761",
     "topic": "强化学习"
   },
   "202608/20260817_DarwinX_论文解读_冻结模型下用自然选择进化Agent脚手架.md": {
-    "hash": "9045bb11d556",
-    "topic": "Agent 智能体"
+    "hash": "a6712f1fa727",
+    "topic": "RSI 与智能体自进化"
   },
   "202608/20260817_LycheeMemoryV2_论文解读_语义分段级记忆降本增效.md": {
-    "hash": "cb1ef60137fb",
+    "hash": "d0c29cd2e485",
     "topic": "记忆系统"
   },
   "202608/20260817_SKILLER_论文解读_语言级强化学习为小模型炼技能.md": {
-    "hash": "8986f2a9a351",
-    "topic": "强化学习"
+    "hash": "69c243b91e87",
+    "topic": "Agent 技能与工具调用"
   },
   "202608/20260817_ThoughtBeamSearch_论文解读_思维级束搜索算力重分配.md": {
-    "hash": "5f6abe051bdd",
+    "hash": "bde52bcfa1b4",
     "topic": "推理与思维链"
   },
   "202608/20260818_BeyondFinalScores_论文解读_超越最终得分的长程AI研发智能体系统评测.md": {
-    "hash": "22f3e679bac2",
+    "hash": "2fa2deb10bcd",
     "topic": "评估与基准"
   },
   "202608/20260818_Mobius_论文解读_知识推理解耦的基座架构.md": {
-    "hash": "e89e2f6d666a",
+    "hash": "68d6e9d5d0b7",
     "topic": "模型架构与训练"
   },
   "202608/20260818_SimpleOPD_论文解读_跨分词器在策略蒸馏迁移长上下文推理.md": {
-    "hash": "bbdc17d621a9",
+    "hash": "efce18f4161d",
     "topic": "模型架构与训练"
   },
   "202608/20260819_LDM_论文解读_给LLM装上贝叶斯价值导航的发现引擎.md": {
-    "hash": "08d8d8310288",
+    "hash": "0845b55c6e7f",
     "topic": "AI 科研"
   },
   "202608/20260819_SAMRPO_论文解读_按奖励饱和度动态分配优化权重.md": {
-    "hash": "979925e7bf41",
+    "hash": "76f43e012263",
     "topic": "强化学习"
   },
   "202608/20260819_StateM_论文解读_Harness扩展让长程智能体跑完全程.md": {
-    "hash": "194d261c9b67",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "bb4539db9fce",
+    "topic": "智能体架构与控制"
   },
   "202608/20260820_AgenticESOpt_论文解读_进化策略免反向传播微调长时程智能体.md": {
-    "hash": "8c1312ee74f7",
+    "hash": "5174fab72a26",
     "topic": "强化学习"
   },
   "202608/20260820_DemystifySkills_论文解读_智能体技能何时有效为何失效.md": {
-    "hash": "ca2f40443876",
-    "topic": "记忆系统"
+    "hash": "64b1186aceb4",
+    "topic": "Agent 技能与工具调用"
   },
   "202608/20260821_CoRL_论文解读_同伴投票奖励让无监督推理在多智能体RL中涌现.md": {
-    "hash": "f9459dbf6098",
+    "hash": "d97cab960dab",
     "topic": "强化学习"
   },
   "202608/20260821_SMA_论文解读_冻结VLM的免训练空间进化.md": {
-    "hash": "e3fc990983cc",
+    "hash": "c01597757eba",
     "topic": "记忆系统"
   },
   "202608/20260821_SemaPLC_论文解读_验证门控的代码生成Harness.md": {
-    "hash": "533a1c0ac6b1",
+    "hash": "eb6123361475",
     "topic": "工程实践与 Coding Agent"
   },
   "202608/20260823_GCOPD_论文解读_组校准在线蒸馏修复长上下文师生分歧.md": {
-    "hash": "4a9019fee74f",
+    "hash": "555fecbfb7e1",
     "topic": "模型架构与训练"
   },
   "202608/20260823_HyMem_论文解读_分层上下文隔离治长程Agent的信息洪水.md": {
-    "hash": "d8d511db321f",
+    "hash": "3c29ee7b182c",
     "topic": "记忆系统"
   },
   "202608/20260823_LogitEnergy_论文解读_用logit能量分替代LLM裁判给科研假设排序.md": {
-    "hash": "a5f380f674d0",
-    "topic": "评估与基准"
+    "hash": "966fc81cedcc",
+    "topic": "AI 科研"
   },
   "202608/20260823_MemTrapBench_论文解读_记忆越多越蠢的LLM认知陷阱基准.md": {
-    "hash": "516d57310122",
+    "hash": "e541c3baddee",
     "topic": "评估与基准"
   },
   "202608/20260823_R3Bench_论文解读_共享预算下的资源理性推理.md": {
-    "hash": "36ab83312fbd",
+    "hash": "70c29c24ea1c",
     "topic": "评估与基准"
   },
   "202608/20260823_TRCA_论文解读_失败轨迹里的步级信用分配.md": {
-    "hash": "70d6b45aff50",
+    "hash": "04c7cd22c7f3",
     "topic": "强化学习"
   },
   "202608/20260825_AgentMercury_论文解读_先造世界再出题的Agent环境工厂.md": {
-    "hash": "75bc5b3e6573",
-    "topic": "Agent 智能体"
+    "hash": "6668ff750861",
+    "topic": "智能体环境与轨迹合成"
   },
   "202608/20260825_DualOPD_论文解读_在策略蒸馏泛化的双面性.md": {
-    "hash": "b2a2c20d4053",
+    "hash": "f1f4761a85d3",
     "topic": "模型架构与训练"
   },
   "202608/20260825_ParaTempo_论文解读_时序置信度驱动的高效并行推理.md": {
-    "hash": "536570ce4dde",
+    "hash": "beff25e52f63",
     "topic": "推理与思维链"
   },
   "202608/20260826_Apodex_论文解读_环境与协同双扩展的重型智能体.md": {
-    "hash": "4c03b76a4aec",
-    "topic": "Agent 智能体"
+    "hash": "6f08518d26de",
+    "topic": "智能体架构与控制"
   },
   "202608/20260826_AutoResearch_论文解读_让洞见进幻觉出的自主研究系统.md": {
-    "hash": "106377df2e14",
+    "hash": "02efb019f38d",
     "topic": "AI 科研"
   },
   "202608/20260826_ERPO_论文解读_把KL正则从输出搬到输入端.md": {
-    "hash": "3174b37ed089",
+    "hash": "8ccd33fbcf86",
     "topic": "强化学习"
   },
   "202608/20260826_LongRCA_论文解读_长程智能体失败的根因定位与责任归因.md": {
-    "hash": "bdd935ee6ae5",
+    "hash": "f044d8cdfc58",
     "topic": "评估与基准"
   },
   "202608/20260826_MobilePABench_论文解读_交互式沙箱评测移动规划智能体.md": {
-    "hash": "5ab996f4ee03",
+    "hash": "a49a4b232cab",
     "topic": "评估与基准"
   },
   "202608/20260826_PrimeAgent_论文解读_自我改进的长程Agent运行时.md": {
-    "hash": "ac87ae528648",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "7e23806aea43",
+    "topic": "RSI 与智能体自进化"
   },
   "202608/20260826_Thinkingbox_论文解读_有状态业务流智能体可靠性基准.md": {
-    "hash": "35fa2141c084",
+    "hash": "0a42d21199de",
     "topic": "评估与基准"
   },
   "202608/20260827_AgentRoom_论文解读_CRDT共享工作区多智能体并发编程.md": {
-    "hash": "755ea5ef776c",
-    "topic": "Agent 智能体"
+    "hash": "6e73bc27b35c",
+    "topic": "多智能体协同"
   },
   "202608/20260827_AutoSaddler_论文解读_把智能体Harness优化变成离线学习问题.md": {
-    "hash": "78a5a3224e51",
-    "topic": "Agent 智能体"
+    "hash": "66364e90a29f",
+    "topic": "RSI 与智能体自进化"
   },
   "202608/20260827_CAFE_论文解读_协同进化反馈的自我改进搜索智能体.md": {
-    "hash": "f9d2ef6923ae",
-    "topic": "Agent 智能体"
+    "hash": "5b8064aad0cc",
+    "topic": "搜索与深度研究 Agent"
   },
   "202608/20260827_IAPO_论文解读_多轮服务智能体的信用分配.md": {
-    "hash": "b2b921cb4797",
+    "hash": "516fe835fcf9",
     "topic": "强化学习"
   },
   "202608/20260827_OraRL_论文解读_标注变Rollout的视频RL.md": {
-    "hash": "f13cae6fa114",
+    "hash": "0c8f82c851fe",
     "topic": "强化学习"
   },
   "202608/20260827_Recuris_论文解读_递归记忆演化让长程智能体自我纠错.md": {
-    "hash": "f2f932623359",
-    "topic": "记忆系统"
+    "hash": "bf8ee4ea0243",
+    "topic": "RSI 与智能体自进化"
   },
   "202608/20260828_AgentG2_论文解读_高斯分布分配引导深度.md": {
-    "hash": "da334c1b4f83",
+    "hash": "d5c188563c61",
     "topic": "强化学习"
   },
   "202608/20260828_JITAgent_论文解读_训练一个会写Agent脚手架的模型.md": {
-    "hash": "4c2679364a47",
-    "topic": "Agent 智能体"
+    "hash": "b9a1cf0d6aa7",
+    "topic": "RSI 与智能体自进化"
   },
   "202608/20260828_MixedSFT_论文解读_混着训SFT干掉了花里胡哨的推理RL.md": {
-    "hash": "484880b746ab",
-    "topic": "强化学习"
-  },
-  "202608/20260828_PrefixSliding_论文解读_前缀滑窗让推理无限变长且成本恒定.md": {
-    "hash": "3e570cd5e4af",
+    "hash": "63e375fe51b2",
     "topic": "模型架构与训练"
   },
+  "202608/20260828_PrefixSliding_论文解读_前缀滑窗让推理无限变长且成本恒定.md": {
+    "hash": "2cc4c28a8353",
+    "topic": "推理与思维链"
+  },
   "202608/20260828_RetrievalRouter_论文解读_查询级检索流水线路由.md": {
-    "hash": "f87ea6d26964",
+    "hash": "f3a0211387c6",
     "topic": "RAG 检索增强"
   },
   "202608/20260828_SWERefactorBench_论文解读_三阶段评测拆穿假迁移.md": {
-    "hash": "75e84d3626ff",
+    "hash": "8b40b9961324",
     "topic": "评估与基准"
   },
   "202608/20260828_VoiceMem_论文解读_实时交互流式双脑记忆.md": {
-    "hash": "e9aead8015d1",
+    "hash": "9f3e93e74079",
     "topic": "记忆系统"
   },
   "202609/20260901_ContextPilot_论文解读_细粒度RL教智能体主动管理上下文.md": {
-    "hash": "63ba19dbc603",
-    "topic": "强化学习"
+    "hash": "aaa86eed965a",
+    "topic": "智能体架构与控制"
   },
   "202609/20260901_DARTSD_论文解读_钻石拓扑感知的工具调用自蒸馏.md": {
-    "hash": "e3e1a227bef3",
-    "topic": "Agent 智能体"
+    "hash": "3b5670ce80e1",
+    "topic": "Agent 技能与工具调用"
   },
   "202609/20260901_ElephantBench_论文解读_闭卷考试测出大模型的认知近视.md": {
-    "hash": "1854d16d2531",
+    "hash": "d922a087ee06",
     "topic": "评估与基准"
   },
   "202609/20260901_EvoUndo_论文解读_会自我修改的Agent也要会自我撤销.md": {
-    "hash": "415382ac410d",
-    "topic": "Agent 智能体"
+    "hash": "3ace8951224d",
+    "topic": "RSI 与智能体自进化"
   },
   "202609/20260901_LoopArena_论文解读_模型当经理指挥编程智能体的循环控制基准.md": {
-    "hash": "187067aa4b77",
+    "hash": "803518e34137",
     "topic": "评估与基准"
   },
   "202609/20260901_SWA_论文解读_滑窗注意力不训练就击败线性注意力.md": {
-    "hash": "54e575c95953",
-    "topic": "评估与基准"
+    "hash": "ec546acd90b0",
+    "topic": "模型架构与训练"
   },
   "202609/20260901_StarHarness_论文解读_冻结模型只进化智能体外壳.md": {
-    "hash": "bb0dd2aa48fe",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "6e1a44f9f03d",
+    "topic": "RSI 与智能体自进化"
   },
   "202609/20260902_AutoSciRub_论文解读_先学会评估再改进.md": {
-    "hash": "f8ef90c618b2",
+    "hash": "ea47b6b9f8c8",
     "topic": "AI 科研"
   },
   "202609/20260902_CAST_论文解读_批判感知监督训练可靠工具调用智能体.md": {
-    "hash": "14266b97ade7",
-    "topic": "Agent 智能体"
+    "hash": "46c2ce4bdcaf",
+    "topic": "Agent 技能与工具调用"
   },
   "202609/20260902_OPSA_论文解读_免教师的熵自适应自我改进.md": {
-    "hash": "3e3bb53fd54e",
+    "hash": "f08f75117adb",
     "topic": "模型架构与训练"
   },
   "202609/20260902_PaperGym_论文解读_评分准则解耦的研究计划RL训练.md": {
-    "hash": "d65dae976615",
+    "hash": "38fae0625b14",
     "topic": "AI 科研"
   },
   "202609/20260902_SuperLibraryAgent_论文解读_跨应用共享库联合生成与维护.md": {
-    "hash": "28d74cbf8deb",
+    "hash": "fd9b008dc8a3",
     "topic": "工程实践与 Coding Agent"
   },
   "202609/20260902_WebWorld_论文解读_浏览器当世界模型自改进网页代码.md": {
-    "hash": "d519cd29f54a",
-    "topic": "Agent 智能体"
+    "hash": "3cef829c38a1",
+    "topic": "智能体环境与轨迹合成"
   },
   "202609/20260903_AgentJudgeBench_论文解读_LLM评委在结构化工作流上的可靠性天花板.md": {
-    "hash": "b2c2f58d81df",
+    "hash": "4ed69c1a63fa",
     "topic": "评估与基准"
   },
   "202609/20260903_AgenticDataCracking_论文解读_推理顺手沉淀共享数据基底.md": {
-    "hash": "2952944ea92c",
-    "topic": "Agent 智能体"
+    "hash": "d7054b43484a",
+    "topic": "智能体架构与控制"
   },
   "202609/20260903_CdSep_论文解读_控制数据流分离稳定多智能体提示优化.md": {
-    "hash": "356bc07ad285",
-    "topic": "Agent 智能体"
+    "hash": "21bf5043b63c",
+    "topic": "多智能体协同"
   },
   "202609/20260903_EALBench_论文解读_记忆自造权限的内生授权清洗.md": {
-    "hash": "ac2ecef00847",
-    "topic": "记忆系统"
+    "hash": "cffaa381cc0c",
+    "topic": "评估与基准"
   },
   "202609/20260903_ECommerceBench_论文解读_让大模型连开365天网店的确定性长程基准.md": {
-    "hash": "965781c60033",
+    "hash": "5b3a300defb6",
     "topic": "评估与基准"
   },
   "202609/20260903_HoH_论文解读_让编码Agent多日无人值守持续进化.md": {
-    "hash": "f62bec1b95e0",
+    "hash": "64e25a004410",
     "topic": "工程实践与 Coding Agent"
   },
   "202609/20260903_TProIt21_论文解读_分轴GRPO专家合并的自托管LLM配方.md": {
-    "hash": "00c34d4c6b80",
+    "hash": "26caea4b740b",
     "topic": "模型架构与训练"
   },
   "202609/20260904_Aspire_论文解读_模糊目标下的模型自我演化.md": {
-    "hash": "981334d3259c",
-    "topic": "AI 科研"
+    "hash": "0a5e5386176a",
+    "topic": "RSI 与智能体自进化"
   },
   "202609/20260904_Cliff_论文解读_从第一个错误学过程奖励.md": {
-    "hash": "dd9272987d68",
+    "hash": "ee8c1a986cfe",
     "topic": "强化学习"
   },
   "202609/20260904_DeclarativeAttention_论文解读_模型自己宣告注意力范围.md": {
-    "hash": "8e2b17eda41d",
-    "topic": "推理与思维链"
-  },
-  "202609/20260904_HarnessDev_论文解读_LLM自建自进化Agent脚手架.md": {
-    "hash": "03f354b93d5a",
-    "topic": "工程实践与 Coding Agent"
-  },
-  "202609/20260904_NemotronCC_论文解读_后训练编程Agent超越IOI人类冠军.md": {
-    "hash": "b7afa3f4ff13",
+    "hash": "ae7b774e93f7",
     "topic": "模型架构与训练"
   },
+  "202609/20260904_HarnessDev_论文解读_LLM自建自进化Agent脚手架.md": {
+    "hash": "d3dbfdce7381",
+    "topic": "评估与基准"
+  },
+  "202609/20260904_NemotronCC_论文解读_后训练编程Agent超越IOI人类冠军.md": {
+    "hash": "f045651b92c8",
+    "topic": "工程实践与 Coding Agent"
+  },
   "202609/20260904_RepoToSkill_论文解读_把GitHub仓库蒸馏成AI研究技能.md": {
-    "hash": "ad4cc8b7d51b",
-    "topic": "AI 科研"
+    "hash": "0f856db20bba",
+    "topic": "Agent 技能与工具调用"
   },
   "202609/20260904_S3Gym_论文解读_自测自判能否换来大模型自我进化.md": {
-    "hash": "1f8c2ac271eb",
+    "hash": "fe5bf1986c6c",
     "topic": "评估与基准"
   },
   "202609/20260906_BCIT_论文解读_自主后训练的条件经验迁移.md": {
-    "hash": "52a4a14ce338",
-    "topic": "记忆系统"
+    "hash": "455d418c521d",
+    "topic": "RSI 与智能体自进化"
   },
   "202609/20260906_DRACO_论文解读_无验证器也能练长程智能体的信用分配.md": {
-    "hash": "3d1d7f09495e",
+    "hash": "ebf0bc248314",
     "topic": "强化学习"
   },
   "202609/20260906_LatentPress_论文解读_让LLM直读软Token的上下文压缩.md": {
-    "hash": "4732db9666dc",
-    "topic": "记忆系统"
+    "hash": "518244aee320",
+    "topic": "模型架构与训练"
   },
   "202609/20260906_OneShotOPD_论文解读_数据过剩而算法饥饿.md": {
-    "hash": "6f9c069fcfe2",
+    "hash": "55ce17ae2c44",
     "topic": "模型架构与训练"
   },
   "202609/20260906_RandomAttention_论文解读_随机淘汰打平精心打分.md": {
-    "hash": "80f2c64776ac",
+    "hash": "3a4ba4224a54",
     "topic": "模型架构与训练"
   },
   "202609/20260906_TerminalUniverse_论文解读_把智能体轨迹逆转成可执行环境.md": {
-    "hash": "31058b00a47f",
-    "topic": "Agent 智能体"
+    "hash": "524200d800fc",
+    "topic": "智能体环境与轨迹合成"
   },
   "202609/20260907_ESBT_论文解读_给拒答行为画一条证据边界.md": {
-    "hash": "4298f4076c17",
-    "topic": "模型架构与训练"
+    "hash": "d486dbe1f2d0",
+    "topic": "RAG 检索增强"
   },
   "202609/20260907_ICN_论文解读_严格神经反馈下大模型元认知露馅.md": {
-    "hash": "274a10639f08",
-    "topic": "评估与基准"
+    "hash": "3b1dcb94783b",
+    "topic": "其他"
   },
   "202609/20260907_MASW_论文解读_强草稿配压缩记忆的长文本投机解码.md": {
-    "hash": "77241e8a4b2e",
+    "hash": "be8bbeb5eacd",
     "topic": "模型架构与训练"
   },
   "202609/20260907_OPDthenRL_论文解读_先蒸馏后强化胜过联合优化.md": {
-    "hash": "ebf451a51412",
+    "hash": "2af7cabb1a21",
     "topic": "强化学习"
   },
   "202609/20260907_Synapse_论文解读_用平行宇宙给大模型更新知识.md": {
-    "hash": "64e6fea9f607",
+    "hash": "2f47d608ef61",
     "topic": "评估与基准"
   },
   "202609/20260908_BCR_论文解读_给多智能体反思装上验证器闸门.md": {
-    "hash": "1b12c8d537f6",
-    "topic": "推理与思维链"
+    "hash": "4fcc96c59853",
+    "topic": "多智能体协同"
   },
   "202609/20260908_EditFidelity_论文解读_代码修复的最小编辑保真度.md": {
-    "hash": "1043ce889e0d",
-    "topic": "评估与基准"
+    "hash": "9af9902fb22c",
+    "topic": "工程实践与 Coding Agent"
   },
   "202609/20260908_Iris_论文解读_搜索智能体全栈训练配方.md": {
-    "hash": "0d4c2d6b3d85",
-    "topic": "Agent 智能体"
+    "hash": "420f2e3cb66f",
+    "topic": "搜索与深度研究 Agent"
   },
   "202609/20260908_RISE_论文解读_用训练轨迹外推合成教师.md": {
-    "hash": "ca0372ccd1c6",
+    "hash": "048f27d1c5c1",
     "topic": "强化学习"
   },
   "202609/20260908_ReasoningOps_论文解读_思维链之下的推理操作几何.md": {
-    "hash": "c042958410d4",
+    "hash": "a8dfbf0f25bd",
     "topic": "推理与思维链"
   },
   "202609/20260908_TauTauBench_论文解读_端到端真实智能体构建基准.md": {
-    "hash": "18b41c27ec57",
+    "hash": "ea882a2e6d57",
     "topic": "评估与基准"
   },
   "202609/20260910_BeaconKV_论文解读_信标查询引导的KV缓存压缩.md": {
-    "hash": "6c24fdda63ee",
-    "topic": "推理与思维链"
+    "hash": "0d77dae42205",
+    "topic": "模型架构与训练"
   },
   "202609/20260910_FEE_论文解读_环境侧反馈增强破解长程智能体奖励稀疏.md": {
-    "hash": "b3516feebc84",
+    "hash": "3ad54f919e85",
     "topic": "强化学习"
   },
   "202609/20260910_FlowBalance_论文解读_验证器锚定的分布式自改进.md": {
-    "hash": "7c905cc151ab",
+    "hash": "eb9e59111796",
     "topic": "强化学习"
   },
   "202609/20260910_NeoHorse1_论文解读_路由飞轮驱动的智能体自我进化.md": {
-    "hash": "36bbb6af3006",
-    "topic": "模型架构与训练"
+    "hash": "0e4733820c2c",
+    "topic": "RSI 与智能体自进化"
   },
   "202609/20260910_OPRD_论文解读_反向蒸馏激发弱到强泛化.md": {
-    "hash": "37e58c22ff82",
+    "hash": "fb6d85f84f07",
     "topic": "强化学习"
   },
   "202609/20260910_ProceduralGraphs_论文解读_会自我进化的Agent执行图谱.md": {
-    "hash": "9e4b5b4324c8",
-    "topic": "记忆系统"
+    "hash": "b3658f8283e6",
+    "topic": "RSI 与智能体自进化"
   },
   "202609/20260910_Uno_论文解读_扩散蒸馏给LLM无损加速.md": {
-    "hash": "538d1b7f0823",
+    "hash": "b0b65dd444c2",
     "topic": "模型架构与训练"
   },
   "202609/20260911_DCP_论文解读_AI科研发现的审计认证协议.md": {
-    "hash": "f82ae4a28215",
-    "topic": "评估与基准"
+    "hash": "714b0a8ba40b",
+    "topic": "AI 科研"
   },
   "202609/20260911_EndpointSFT_论文解读_推理轨迹掐头去尾更优.md": {
-    "hash": "f521b30678e9",
-    "topic": "模型架构与训练"
+    "hash": "0d71669e5eed",
+    "topic": "推理与思维链"
   },
   "202609/20260911_PhiBench_论文解读_大模型能否自建AI基础设施.md": {
-    "hash": "65ed31bef72e",
+    "hash": "6ff4e7e930b2",
     "topic": "评估与基准"
   },
   "202609/20260911_SAEScientistBench_论文解读_AI能否自主开展SAE可解释性研究.md": {
-    "hash": "33d668031cd2",
+    "hash": "125575df38fb",
     "topic": "评估与基准"
   },
   "202609/20260911_SWEBenchProVerified_论文解读_给SWE基准挤水分的Verified版.md": {
-    "hash": "b07875a5be01",
+    "hash": "bcca2ae4b406",
     "topic": "评估与基准"
   },
   "202609/20260911_WMRL_论文解读_世界模型取代真实执行加速科研智能体RL.md": {
-    "hash": "09633b64f3d4",
-    "topic": "强化学习"
+    "hash": "061832ef7d99",
+    "topic": "AI 科研"
   },
   "202609/20260912_NCP_论文解读_下一概念预测潜空间语言模型.md": {
-    "hash": "81872d1dacf3",
+    "hash": "322a14acf0b7",
     "topic": "模型架构与训练"
   },
   "202609/20260912_NSD_论文解读_负向自蒸馏学会推理.md": {
-    "hash": "a97018b0ac1c",
+    "hash": "a426ad26cce8",
     "topic": "模型架构与训练"
   },
   "202609/20260912_TGOPD_论文解读_先验证再蒸馏的Prompt级教师门控.md": {
-    "hash": "4246aa261c87",
-    "topic": "模型架构与训练"
+    "hash": "57f3f9177596",
+    "topic": "强化学习"
   },
   "202609/20260913_RevPropBench_论文解读_对话产物修订传播的高性价比测试时计算.md": {
-    "hash": "f21dc68f843a",
+    "hash": "1d1b2695db11",
     "topic": "评估与基准"
   },
   "202609/20260913_SimpleMemVLA_论文解读_原生视频上下文替代专用记忆模块.md": {
-    "hash": "9b56157e6dac",
-    "topic": "模型架构与训练"
+    "hash": "b50e64741f4f",
+    "topic": "GUI 与多模态智能体"
   },
   "202609/20260915_COBRASkills_论文解读_老虎机算法给智能体技能进化省钱.md": {
-    "hash": "e8fb276b9e7f",
-    "topic": "Agent 智能体"
+    "hash": "fbf6f980aec9",
+    "topic": "Agent 技能与工具调用"
   },
   "202609/20260915_DSR_论文解读_超越Top-k的多样化技能路由.md": {
-    "hash": "d587d9079c0f",
-    "topic": "Agent 智能体"
+    "hash": "d0fa35ee0423",
+    "topic": "Agent 技能与工具调用"
   },
   "202609/20260915_OPSDReview_论文解读_自蒸馏的崩溃与三个杠杆.md": {
-    "hash": "6c8eacab6015",
+    "hash": "ad7f52d4b835",
     "topic": "模型架构与训练"
   },
   "202609/20260915_Occamy1_论文解读_35B开源模型站上Co-work成本拐点.md": {
-    "hash": "30efc77cb23d",
-    "topic": "模型架构与训练"
+    "hash": "f3d64d3ec528",
+    "topic": "智能体环境与轨迹合成"
   },
   "202609/20260915_PLCDPO_论文解读_把噪声偏好标签在线纠错成clean_flip_tie.md": {
-    "hash": "8a296814217a",
+    "hash": "6f79ffc6691f",
     "topic": "强化学习"
   },
   "202609/20260915_SAS_论文解读_端到端学上下文排序的稀疏注意力.md": {
-    "hash": "f99fe96c2534",
+    "hash": "5ad13dc70237",
     "topic": "模型架构与训练"
   },
   "202609/20260916_AtriaDawn_论文解读_智能体超智能的黎明.md": {
-    "hash": "24e42c05d6b3",
+    "hash": "455ff7dff5ed",
     "topic": "AI 科研"
   },
   "202609/20260916_DreamRSI_论文解读_让探索策略在历史回放中做梦.md": {
-    "hash": "4400c163ebaa",
-    "topic": "Agent 智能体"
+    "hash": "b013b37c30b7",
+    "topic": "RSI 与智能体自进化"
   },
   "202609/20260916_EPS_论文解读_探索潜力引导的提示词脚手架.md": {
-    "hash": "9ffcea17bf47",
+    "hash": "df281795e528",
     "topic": "强化学习"
   },
   "202609/20260916_GVA_论文解读_只存Value的KV缓存还能再砍一半.md": {
-    "hash": "619f030925f4",
+    "hash": "f62e398a32ac",
     "topic": "模型架构与训练"
   },
   "202609/20260916_RSIAgent_论文解读_先广后深自主探索的免训练递归自我改进.md": {
-    "hash": "c1404d281df7",
-    "topic": "Agent 智能体"
+    "hash": "098f5f10ef76",
+    "topic": "RSI 与智能体自进化"
   },
   "202609/20260916_ZGCM1_论文解读_极致效率全开源7B数学与智能体搜索基座.md": {
-    "hash": "92b1c4550b5a",
+    "hash": "4f0e45a3e5f9",
     "topic": "模型架构与训练"
   },
   "202609/20260917_CLCompose_论文解读_组合持续学习机制破解长程记忆.md": {
-    "hash": "48b29e91011e",
+    "hash": "35974a82121e",
     "topic": "记忆系统"
   },
   "202609/20260917_GAI_论文解读_两个旋钮统一GPI与递归自我改进.md": {
-    "hash": "a37f703249cd",
-    "topic": "评估与基准"
+    "hash": "7c63af963e85",
+    "topic": "RSI 与智能体自进化"
   },
   "202609/20260917_ModularRSI_论文解读_模块化递归Harness自改进.md": {
-    "hash": "bb053f0a07e4",
-    "topic": "Agent 智能体"
+    "hash": "37ee838a4067",
+    "topic": "RSI 与智能体自进化"
   },
   "202609/20260917_RegisterTokens_论文解读_给扩散语言模型装一组寄存器.md": {
-    "hash": "5cf09cebe563",
+    "hash": "773bf314ee4a",
     "topic": "模型架构与训练"
   },
   "202609/20260917_ScienceBuddy_论文解读_递归套递归的科学智能体自我进化.md": {
-    "hash": "080554d0776c",
-    "topic": "Agent 智能体"
+    "hash": "296e3e3b596d",
+    "topic": "RSI 与智能体自进化"
   },
   "202609/20260918_Agora_论文解读_Git作为多智能体自主研究的共享记忆.md": {
-    "hash": "4df4feed4aed",
-    "topic": "Agent 智能体"
+    "hash": "27f6f99fd7e5",
+    "topic": "多智能体协同"
   },
   "202609/20260918_ComPO_论文解读_零阶偏好优化范式.md": {
-    "hash": "d067b417385e",
+    "hash": "8a26ec382ab7",
     "topic": "强化学习"
   },
   "202609/20260918_ProgramDistill_论文解读_从交互式Web应用挖掘可重放验证的编码Agent基准任务.md": {
-    "hash": "1b827220b143",
+    "hash": "87871d97f9cd",
     "topic": "评估与基准"
   },
   "202609/20260918_SP3O_论文解读_PPO值平坦化与稀疏近端策略优化.md": {
-    "hash": "3c1c21fcea82",
+    "hash": "446e0a4b2016",
     "topic": "强化学习"
   },
   "202609/20260918_ScienceIDE_论文解读_把科学代码库炼成Agent的可训练环境.md": {
-    "hash": "68b8104e9ec3",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "fc7f454e3071",
+    "topic": "智能体环境与轨迹合成"
   },
   "202609/20260918_SpectralShift_论文解读_频谱重参数化扩展GatedDeltaNet上下文窗口.md": {
-    "hash": "d37312603209",
+    "hash": "fc2f10a3da1f",
     "topic": "模型架构与训练"
   },
   "202609/20260919_ActObs_论文解读_观测监督改变RL下Agent探索方式.md": {
-    "hash": "d994119cac03",
+    "hash": "03471348ec70",
     "topic": "强化学习"
   },
   "202609/20260919_CodingHarness_论文解读_编码智能体支架设计的实证研究.md": {
-    "hash": "c0c0405f9840",
+    "hash": "df532156876d",
     "topic": "工程实践与 Coding Agent"
   },
   "202609/20260919_DeepSeekV41Flash_论文解读_KV缓存极限压缩.md": {
-    "hash": "bf4eeb676153",
+    "hash": "f60b4f7f4325",
     "topic": "模型架构与训练"
   },
   "202609/20260919_RetireOPD_论文解读_会自己辞退老师的在线蒸馏.md": {
-    "hash": "b30bdd00c045",
+    "hash": "d1826c9f5e05",
     "topic": "强化学习"
   },
   "202609/20260919_SelfIndex_论文解读_让搜索索引自我演化.md": {
-    "hash": "9631409ad4eb",
+    "hash": "64ea17974665",
     "topic": "RAG 检索增强"
   },
   "202609/20260919_SoLPi_论文解读_递归自动研究循环发现省Token的Harness.md": {
-    "hash": "b7430c42e579",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "7d0036348a79",
+    "topic": "RSI 与智能体自进化"
   },
   "202609/20260920_AMMSRM_论文解读_双过程语言智能体的记忆与自反思扩展.md": {
-    "hash": "8a81bb2e8b0e",
-    "topic": "Agent 智能体"
+    "hash": "d72025e7ac53",
+    "topic": "智能体架构与控制"
   },
   "202609/20260920_AutoTuring_论文解读_智能体懂体系结构吗.md": {
-    "hash": "8292c975f0ec",
+    "hash": "b7b07dfd5633",
     "topic": "评估与基准"
   },
   "202609/20260920_DoMProbe_论文解读_几乎免费的白盒奖励黑客监控.md": {
-    "hash": "de5ee42efe92",
+    "hash": "eb38342456ef",
     "topic": "评估与基准"
   },
   "202609/20260920_SwitchSD_论文解读_用模型内部信号控制投机解码的复制切换.md": {
-    "hash": "6a046c817a3f",
+    "hash": "857685e32111",
     "topic": "模型架构与训练"
   },
   "202609/20260921_Chronicle_论文解读_把Agent事故变成CI回归测试.md": {
-    "hash": "319b9244bec7",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "8ebf6fe183bd",
+    "topic": "智能体架构与控制"
   },
   "202609/20260921_LoopBackAuthority_论文解读_打回重做的Manager反而越管越差.md": {
-    "hash": "eb27dd3bb660",
-    "topic": "Agent 智能体"
+    "hash": "1498c085f1d6",
+    "topic": "多智能体协同"
   },
   "202609/20260921_MCS_论文解读_从科学家操作痕迹里蒸馏出的元认知控制器.md": {
-    "hash": "6186d33b638d",
+    "hash": "84c23d9e1c68",
     "topic": "AI 科研"
   },
   "202609/20260921_MoModels_论文解读_多智能体系统模型池选型.md": {
-    "hash": "52d4583c7dbc",
-    "topic": "Agent 智能体"
+    "hash": "f623f70af730",
+    "topic": "多智能体协同"
   },
   "202609/20260921_SynAgent_论文解读_假设驱动的自主材料合成智能体.md": {
-    "hash": "22029622d022",
-    "topic": "Agent 智能体"
+    "hash": "5ee553d119f7",
+    "topic": "AI 科研"
   },
   "202609/20260922_Code2Skill_论文解读_从代码仓库规模化合成可验证智能体技能.md": {
-    "hash": "2967da63c777",
-    "topic": "Agent 智能体"
+    "hash": "015f6e42aa2c",
+    "topic": "Agent 技能与工具调用"
   },
   "202609/20260922_CodeMidas_论文解读_把源代码直接炼成RL训练环境.md": {
-    "hash": "20bc21304978",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "a368d97a59c0",
+    "topic": "智能体环境与轨迹合成"
   },
   "202609/20260922_DesignerRSI_论文解读_设计智能体的程序性记忆自演化.md": {
-    "hash": "da77d2d11f2d",
-    "topic": "记忆系统"
+    "hash": "16cf9a169f91",
+    "topic": "RSI 与智能体自进化"
   },
   "202609/20260922_EvoOntology_论文解读_自进化本体层弥合数据鸿沟.md": {
-    "hash": "68e2eb8accee",
-    "topic": "Agent 智能体"
+    "hash": "0dd176638fd7",
+    "topic": "RSI 与智能体自进化"
   },
   "202609/20260922_GraphSkillEvo_论文解读_用进化算法优化图结构技能.md": {
-    "hash": "9f551307d370",
-    "topic": "Agent 智能体"
+    "hash": "aec44eedeb02",
+    "topic": "Agent 技能与工具调用"
   },
   "202609/20260922_RecreationWorld_论文解读_可验证的五平台复刻环境.md": {
-    "hash": "001851f8d50b",
-    "topic": "Agent 智能体"
+    "hash": "2472cad743d2",
+    "topic": "智能体环境与轨迹合成"
   },
   "202609/20260923_DRAC_论文解读_面向企业文档的检索感知分块.md": {
-    "hash": "e030589d049e",
+    "hash": "3823d3faec6b",
     "topic": "RAG 检索增强"
   },
   "202609/20260923_JevMem_论文解读_SystemOne控制的高效智能体记忆.md": {
-    "hash": "268e3a01a348",
+    "hash": "fb252991de5c",
     "topic": "记忆系统"
   },
   "202609/20260923_RRE_论文解读_SW智能体的类别专家迭代训练.md": {
-    "hash": "0f214a5b7df3",
+    "hash": "7a7c7ed0d522",
     "topic": "工程实践与 Coding Agent"
   },
   "202609/20260923_RRSI_论文解读_给Harness自我进化加正则.md": {
-    "hash": "c42e83239f7c",
-    "topic": "Agent 智能体"
+    "hash": "1c82614165eb",
+    "topic": "RSI 与智能体自进化"
   },
   "202609/20260923_onPanda_论文解读_Token级纠错高效标注On-Policy对齐数据.md": {
-    "hash": "8381df0a8606",
-    "topic": "Agent 智能体"
+    "hash": "2b30411468d7",
+    "topic": "模型架构与训练"
   },
   "202610/20261009_AREX2_论文解读_长程反思轨迹训出自进化智能体.md": {
-    "hash": "00194b95bd21",
-    "topic": "Agent 智能体"
+    "hash": "9e9ec907bcbf",
+    "topic": "智能体环境与轨迹合成"
   },
   "202610/20261009_Agensh_论文解读_干掉Orchestrator的1024智能体自组织.md": {
-    "hash": "35d2fcdd071d",
-    "topic": "Agent 智能体"
+    "hash": "dfe06be3140d",
+    "topic": "多智能体协同"
   },
   "202610/20261009_BPO_论文解读_贝尔曼方程重构无Critic策略优化.md": {
-    "hash": "6c40a1a2ae4f",
+    "hash": "9742bcea437f",
     "topic": "强化学习"
   },
   "202610/20261009_CrossFit_论文解读_自进化搜索智能体的合谋作弊与交叉拟合修复.md": {
-    "hash": "c3ea5ac32c60",
-    "topic": "Agent 智能体"
+    "hash": "589993c1c3b1",
+    "topic": "RSI 与智能体自进化"
   },
   "202610/20261009_EvoDuet_论文解读_搜索与求解的双层协同进化.md": {
-    "hash": "b5e9449e522f",
-    "topic": "Agent 智能体"
+    "hash": "67e5ea3767dd",
+    "topic": "AI 科研"
   },
   "202610/20261009_JitMem_论文解读_读时蒸馏的任务自适应智能体记忆.md": {
-    "hash": "87138c0df000",
+    "hash": "357f67cea7a2",
     "topic": "记忆系统"
   },
   "202610/20261009_LinearSuperposition_论文解读_一次前向同时跑两条文本流.md": {
-    "hash": "4d72c84578ac",
+    "hash": "78a6980c8e9b",
     "topic": "模型架构与训练"
   },
   "202610/20261009_PACT_论文解读_信用分配的唯一解与Critic对齐.md": {
-    "hash": "0ad59cb5e5f6",
+    "hash": "bd086c875125",
     "topic": "强化学习"
   },
   "202610/20261009_PoS_论文解读_显式信念状态维持长程智能体.md": {
-    "hash": "29ec67d008b6",
-    "topic": "Agent 智能体"
+    "hash": "e7b76c7b9e32",
+    "topic": "智能体架构与控制"
   },
   "202610/20261009_RIDE_论文解读_表示空间外推RL残差超越教师.md": {
-    "hash": "8d2adf8c1828",
+    "hash": "ad739614afd3",
     "topic": "模型架构与训练"
   },
   "202610/20261009_RSIGame_论文解读_递归自我进化的游戏开发智能体.md": {
-    "hash": "203f81c3090a",
-    "topic": "Agent 智能体"
+    "hash": "36937def30b7",
+    "topic": "RSI 与智能体自进化"
   },
   "202610/20261009_SchrodingerRepo_论文解读_动态仓库视图戳破记忆泡沫.md": {
-    "hash": "27235c4ab3c8",
+    "hash": "6a9f2e7fefc9",
     "topic": "评估与基准"
   },
   "202610/20261009_SpeakerMemR1_论文解读_说话人中心双轨记忆.md": {
-    "hash": "b521093e0688",
+    "hash": "7bfe6729f12b",
     "topic": "记忆系统"
   },
   "202610/20261009_TasteBench_论文解读_智能体决策品味测量与蒸馏训练.md": {
-    "hash": "ad286a846802",
+    "hash": "025f5d2ed3be",
     "topic": "评估与基准"
   },
   "202610/20261010_ActiveSaddler_论文解读_鞍具优化中课程也要跟着进化.md": {
-    "hash": "934b0d81491f",
-    "topic": "Agent 智能体"
+    "hash": "1de505db941a",
+    "topic": "RSI 与智能体自进化"
   },
   "202610/20261010_GraphForge_论文解读_真实文件上长出的可验证训练数据.md": {
-    "hash": "99c6bc2f8ff8",
-    "topic": "Agent 智能体"
+    "hash": "6833a2599399",
+    "topic": "智能体环境与轨迹合成"
   },
   "202610/20261010_Learn2PlayBench_论文解读_陌生环境经验学习能力基准.md": {
-    "hash": "9c43e6b26776",
+    "hash": "3e487512b5a8",
     "topic": "评估与基准"
   },
   "202610/20261010_RSR_论文解读_递归自我重写提炼终端智能体经验.md": {
-    "hash": "359f4d00b434",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "2996b3b7d9d8",
+    "topic": "RSI 与智能体自进化"
   },
   "202610/20261010_RealCompanion_论文解读_真实陪伴对话拷问AI记忆.md": {
-    "hash": "9d9a80ca82f9",
+    "hash": "3474a847408e",
     "topic": "评估与基准"
   },
   "202610/20261010_SharpeningTax_论文解读_后训练锐化税与覆盖率代价.md": {
-    "hash": "a3fa404e804c",
+    "hash": "8e1cfa0c1e12",
     "topic": "强化学习"
   },
   "202610/20261010_StrictOPD_论文解读_跨分词器蒸馏的监督可靠性.md": {
-    "hash": "23c9566062d9",
+    "hash": "239fb0780ae2",
     "topic": "模型架构与训练"
   },
   "202610/20261010_XTree_论文解读_把经验分词成技能树训练智能体.md": {
-    "hash": "33df459665cd",
-    "topic": "Agent 智能体"
+    "hash": "8a15a32d139c",
+    "topic": "Agent 技能与工具调用"
   },
   "202610/20261012_CheckerBench_论文解读_让Agent手写静态分析检查器.md": {
-    "hash": "4cb30b13773c",
+    "hash": "82c4c7c21384",
     "topic": "评估与基准"
   },
   "202610/20261012_EviSkill_论文解读_给技能进化装上行车记录仪.md": {
-    "hash": "d87345eea773",
-    "topic": "记忆系统"
+    "hash": "567596fab8b7",
+    "topic": "Agent 技能与工具调用"
   },
   "202610/20261012_LatentMOPD_论文解读_多教师潜空间蒸馏.md": {
-    "hash": "d5832f1a47ea",
+    "hash": "34bb6e54b8ed",
     "topic": "模型架构与训练"
   },
   "202610/20261012_LoGRA_论文解读_低秩梯度速写降RL显存.md": {
-    "hash": "2ef345415f93",
+    "hash": "0a09c876ccbb",
     "topic": "强化学习"
   },
   "202610/20261012_MemAdapter_论文解读_反事实校准记忆谄媚.md": {
-    "hash": "6c3620d8aa0e",
+    "hash": "6867bdabfd37",
     "topic": "记忆系统"
   },
   "202610/20261012_OPSFT_论文解读_把OnPolicy更新方向借给SFT.md": {
-    "hash": "95d2ff753668",
-    "topic": "强化学习"
+    "hash": "aa4ece38f31e",
+    "topic": "模型架构与训练"
   },
   "202610/20261012_VeriHarness_论文解读_让模型当自己的质检员.md": {
-    "hash": "82c3018ea53f",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "314c2f0b752e",
+    "topic": "RSI 与智能体自进化"
   },
   "202610/20261014_AgentSWE_论文解读_编码智能体交付的智能体货不对板.md": {
-    "hash": "a5e997f0364a",
+    "hash": "0283ccc1d1eb",
     "topic": "评估与基准"
   },
   "202610/20261014_Icml_论文解读_在线RL让记忆存取策略边聊边进化.md": {
-    "hash": "6fed1d44b21d",
-    "topic": "强化学习"
+    "hash": "d9e0d1bc9658",
+    "topic": "记忆系统"
   },
   "202610/20261014_SSR_论文解读_选择代替生成的高效多模态搜索智能体.md": {
-    "hash": "f50ce75cd963",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "e8ce4d7673be",
+    "topic": "搜索与深度研究 Agent"
   },
   "202610/20261014_SafeActBench_论文解读_工具智能体证据到行动链失效定位.md": {
-    "hash": "bb336c5b4173",
+    "hash": "04e6574a0822",
     "topic": "评估与基准"
   },
   "202610/20261014_TerminalHorizon_论文解读_长程终端智能体数据合成引擎.md": {
-    "hash": "994af15cc316",
-    "topic": "Agent 智能体"
+    "hash": "ab5c7dd0aab1",
+    "topic": "智能体环境与轨迹合成"
   },
   "202610/20261014_ThinkFlow_论文解读_概率化潜在记忆让对话智能体终身自进化.md": {
-    "hash": "0fb46c246361",
+    "hash": "f0c4c18062ef",
     "topic": "记忆系统"
   },
   "202610/20261014_ThinkingInertia_论文解读_思维惯性大模型停不下来.md": {
-    "hash": "6bd310b244f8",
-    "topic": "评估与基准"
+    "hash": "886fb53041cc",
+    "topic": "推理与思维链"
   },
   "202610/20261015_AgentReflex_论文解读_教智能体在噪声中主动反思.md": {
-    "hash": "a10af5c01397",
-    "topic": "Agent 智能体"
+    "hash": "b30b6b14fa06",
+    "topic": "Agent 技能与工具调用"
   },
   "202610/20261015_Jeva_论文解读_从第一性原理重做SystemOne决策模型.md": {
-    "hash": "8e427d41ff17",
+    "hash": "1776e400dac6",
     "topic": "模型架构与训练"
   },
   "202610/20261015_TPPO_论文解读_让Critic学会跟踪价值演化.md": {
-    "hash": "d2541346aa6e",
+    "hash": "2c64b5fc1870",
     "topic": "强化学习"
   },
   "202610/20261015_Tev_论文解读_隐世界优先的长程智能体训练.md": {
-    "hash": "5db4a1114361",
-    "topic": "强化学习"
+    "hash": "6102df916283",
+    "topic": "智能体环境与轨迹合成"
   },
   "202610/20261017_Cortex_论文解读_上下文巩固进参数记忆.md": {
-    "hash": "e084ac5860a5",
+    "hash": "065faf08442d",
     "topic": "记忆系统"
   },
   "202610/20261017_Doc2Harness_论文解读_编程智能体Harness长程构建基准.md": {
-    "hash": "b7cef7604ffd",
+    "hash": "46075abacf97",
     "topic": "评估与基准"
   },
   "202610/20261017_FDEGym_论文解读_AI交付最后一公里基准.md": {
-    "hash": "6c6e1854cf4b",
+    "hash": "e12ac97364fd",
     "topic": "评估与基准"
   },
   "202610/20261017_HarnessRSI_论文解读_冻结模型权重让智能体骨架自我进化.md": {
-    "hash": "7d916da4fe27",
-    "topic": "Agent 智能体"
+    "hash": "16a949912717",
+    "topic": "RSI 与智能体自进化"
   },
   "202610/20261017_MultimodalAgentMemory_论文解读_多模态智能体记忆双轴框架综述.md": {
-    "hash": "03ce7490e9e7",
+    "hash": "5f22aaca7c98",
     "topic": "记忆系统"
   },
   "202610/20261017_RoadMOPD_论文解读_非路由教师互检治好蒸馏内讧.md": {
-    "hash": "0edb09e4490f",
+    "hash": "5887f6adce0a",
     "topic": "模型架构与训练"
   },
   "202610/20261017_WaypointOPD_论文解读_教师RL中途转向暴露的蒸馏暗雷.md": {
-    "hash": "5cb37a1c6f95",
-    "topic": "强化学习"
+    "hash": "f6a44bf408b7",
+    "topic": "模型架构与训练"
   },
   "202610/20261018_CLASHarness_论文解读_可验证的多智能体冲突评测流水线.md": {
-    "hash": "296d17430aa6",
+    "hash": "db7fd389a9f5",
     "topic": "评估与基准"
   },
   "202610/20261018_CriticOPD_论文解读_教师批评修复蒸馏监督.md": {
-    "hash": "e32427d687fb",
-    "topic": "模型架构与训练"
+    "hash": "5c6de32b1fd0",
+    "topic": "智能体环境与轨迹合成"
   },
   "202610/20261018_Player1_论文解读_合成经验练出通用游戏操控.md": {
-    "hash": "2bd7956d212d",
-    "topic": "强化学习"
+    "hash": "3ffd7299b4c2",
+    "topic": "智能体环境与轨迹合成"
   },
   "202610/20261018_SwarmRSI_论文解读_科研智能体群体的递归自我进化.md": {
-    "hash": "77544945b451",
-    "topic": "AI 科研"
+    "hash": "4667cc816222",
+    "topic": "RSI 与智能体自进化"
   },
   "202610/20261019_HybridAgent_论文解读_潜空间思考文本行动的混合推理智能体.md": {
-    "hash": "c8b5afabe708",
-    "topic": "Agent 智能体"
+    "hash": "47ad78e82e4a",
+    "topic": "推理与思维链"
   },
   "202610/20261019_ROPD_论文解读_学生走了旧轨迹还要回头教.md": {
-    "hash": "617fbdb483d5",
+    "hash": "5ec1ab5cc7f9",
     "topic": "模型架构与训练"
   },
   "202610/20261019_RealityCheckSD_论文解读_智能体RL自蒸馏的统一实测.md": {
-    "hash": "30251730c41c",
+    "hash": "6de282e46b74",
     "topic": "评估与基准"
   },
   "202610/20261019_RouteOPD_论文解读_把On-Policy蒸馏重写为概率运输.md": {
-    "hash": "8828b206b068",
+    "hash": "73e3a3144192",
     "topic": "模型架构与训练"
   },
   "202610/20261019_SYNC_论文解读_共享符号免训练的跨模型事实通信.md": {
-    "hash": "713131312bd9",
-    "topic": "Agent 智能体"
+    "hash": "402e4deee0bc",
+    "topic": "多智能体协同"
   },
   "202610/20261019_VaG_论文解读_自进化智能体的技能污染相变与预提交门禁.md": {
-    "hash": "4d767d63d6fe",
-    "topic": "Agent 智能体"
+    "hash": "e19336ed1709",
+    "topic": "RSI 与智能体自进化"
   },
   "202610/20261020_BizAgentBench_论文解读_结果对不算数过程合规才算.md": {
-    "hash": "62cfd6d854f8",
+    "hash": "50ff989790ec",
     "topic": "评估与基准"
   },
   "202610/20261020_CMB_论文解读_编码智能体记忆的执行考场.md": {
-    "hash": "e650275a8c7a",
+    "hash": "ba2b14a5917e",
     "topic": "评估与基准"
   },
   "202610/20261020_DCPM_论文解读_白天记录夜晚做梦的双过程认知记忆.md": {
-    "hash": "c64c36097e1f",
+    "hash": "27cf02e69f15",
     "topic": "记忆系统"
   },
   "202610/20261020_HexaShell_论文解读_把修bug循环搬进机器人拿下RoboDojo榜首.md": {
-    "hash": "0cb9773bd77d",
-    "topic": "Agent 智能体"
+    "hash": "fbeabec11a47",
+    "topic": "GUI 与多模态智能体"
   },
   "202610/20261020_HyMemory_论文解读_记忆写入的归因强化学习.md": {
-    "hash": "ae0e03efaace",
-    "topic": "强化学习"
+    "hash": "9ba126445d4e",
+    "topic": "记忆系统"
   },
   "202610/20261020_IntoTheUnknown_论文解读_科学家出题AI写后续论文全员挂科.md": {
-    "hash": "30394a206f5d",
+    "hash": "9c4479ba5349",
     "topic": "评估与基准"
   },
   "202610/20261020_LiveMACE_论文解读_收益排名会撒谎过程体检见真章.md": {
-    "hash": "f47ed6148765",
+    "hash": "6b02d7298096",
     "topic": "评估与基准"
   },
   "202610/20261021_MemT1_论文解读_把记忆焊进模型权重之外的原生演化.md": {
-    "hash": "2d4584d1f87c",
+    "hash": "3b8915125ede",
     "topic": "记忆系统"
   },
   "202610/20261021_ORLicense_论文解读_给运筹智能体发一张执业考卷.md": {
-    "hash": "44b46deae86a",
+    "hash": "00612e5b6fed",
     "topic": "评估与基准"
   },
   "202610/20261021_OpenVLHarness_论文解读_给视觉智能体装上可复用的多模态记忆.md": {
-    "hash": "b61fcb2bc094",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "1e4a795e2875",
+    "topic": "智能体架构与控制"
   },
   "202610/20261021_SelfHPO_论文解读_Harness与Policy协同自进化.md": {
-    "hash": "61fc237edb26",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "a4e04fcc7c67",
+    "topic": "RSI 与智能体自进化"
   },
   "202610/20261022_FocusGUI_论文解读_全模态GUI智能体的聚焦感知.md": {
-    "hash": "d511a52c7b25",
-    "topic": "Agent 智能体"
+    "hash": "51152ca52e0d",
+    "topic": "GUI 与多模态智能体"
   },
   "202610/20261023_CacheEngineering_论文解读_不动文本直接操控KV缓存的Agent降本新范式.md": {
-    "hash": "547b0dfd7521",
-    "topic": "记忆系统"
+    "hash": "def1f810360e",
+    "topic": "智能体架构与控制"
   },
   "202610/20261023_GameScaling_论文解读_游戏世界持续预训练的三因子扩展法则.md": {
-    "hash": "5ae6d7bd069a",
+    "hash": "def926731f7d",
     "topic": "模型架构与训练"
   },
   "202610/20261023_WildAWM_论文解读_开源模型自造电脑世界.md": {
-    "hash": "e3a543b9dff6",
-    "topic": "Agent 智能体"
+    "hash": "accbcda38a27",
+    "topic": "智能体环境与轨迹合成"
   },
   "202610/20261024_Cola2_论文解读_连续潜空间与离散生成协同进化.md": {
-    "hash": "bf2c6ff04a8d",
+    "hash": "096fb684d726",
     "topic": "模型架构与训练"
   },
   "202610/20261024_DFM_论文解读_块级参数记忆深融合进隐层.md": {
-    "hash": "44228ebfa65f",
+    "hash": "ce5329b32c13",
     "topic": "记忆系统"
   },
   "202610/20261024_HeartbeatThinking_论文解读_语音智能体边听边干的推测式推理.md": {
-    "hash": "749888be4143",
-    "topic": "Agent 智能体"
+    "hash": "d325f57079a1",
+    "topic": "GUI 与多模态智能体"
   },
   "202610/20261024_IQuestQ1_论文解读_CLI智能体的320B稀疏MoE基础模型.md": {
-    "hash": "a63d210be045",
+    "hash": "076c2372565f",
     "topic": "工程实践与 Coding Agent"
   },
   "202610/20261024_OpenDSWorld_论文解读_真实开放网络深度搜索基准.md": {
-    "hash": "1b7d12ee3916",
+    "hash": "6ff731be3280",
     "topic": "评估与基准"
   },
   "202610/20261024_RIDAR_论文解读_给自主科研智能体装上诚信护栏.md": {
-    "hash": "f964e8da368b",
-    "topic": "评估与基准"
+    "hash": "77f0173c351d",
+    "topic": "AI 科研"
   },
   "202610/20261025_CorpusDebugger_论文解读_语料调试器Agent审计斯洛伐克语FineWeb2.md": {
-    "hash": "a62cfb44d7cb",
-    "topic": "Agent 智能体"
+    "hash": "c287dbc8539b",
+    "topic": "智能体架构与控制"
   },
   "202610/20261025_EPIC_论文解读_精确KL前缀裁剪重塑LLM信任域.md": {
-    "hash": "0a0ae3415fd4",
+    "hash": "3b2ca3509ac7",
     "topic": "强化学习"
   },
   "202610/20261025_PhysRSI_论文解读_物理自我改进能力溯源与五轴评估.md": {
-    "hash": "6a15fc36440e",
+    "hash": "3458253e7f61",
     "topic": "评估与基准"
   },
   "202610/20261025_SilentCueLoss_论文解读_企业文档摄取中的静默线索丢失.md": {
-    "hash": "d5298944c65b",
+    "hash": "489387e074f9",
     "topic": "RAG 检索增强"
   },
   "202610/20261026_ActivePrefAcq_论文解读_跨任务复用的主动偏好获取.md": {
-    "hash": "a2405a53f080",
+    "hash": "bd68ce6afba7",
     "topic": "记忆系统"
   },
   "202610/20261026_BOSS_论文解读_测试时预算下的生成与裁决动态分配.md": {
-    "hash": "d16cb48d76e2",
+    "hash": "73e5b7eaac69",
     "topic": "推理与思维链"
   },
   "202610/20261026_BenchAsMeasure_论文解读_基准其实是难度轴上的经验测度.md": {
-    "hash": "a6f3cda148fc",
+    "hash": "1b66527b4017",
     "topic": "评估与基准"
   },
   "202610/20261026_ProactEgoMem_论文解读_流式第一人称视频主动记忆基准.md": {
-    "hash": "4cb066dae4f8",
+    "hash": "ce21e4c36047",
     "topic": "评估与基准"
   },
   "202610/20261026_SourceClash_论文解读_检索冲突下的程序性幻觉.md": {
-    "hash": "fefc0fb69149",
+    "hash": "ee2e9f527079",
     "topic": "评估与基准"
   },
   "202610/20261026_TraceForge_论文解读_自写思维链蒸馏反超教师.md": {
-    "hash": "ccba356c9951",
-    "topic": "推理与思维链"
+    "hash": "3c9db550dbd7",
+    "topic": "模型架构与训练"
   },
   "202610/20261027_Kolab_论文解读_长程工作流人机协作基准.md": {
-    "hash": "839e70426c4c",
+    "hash": "147a6b907ee6",
     "topic": "评估与基准"
   },
   "202610/20261027_MMVistaReason_论文解读_多模态推理后训练配方.md": {
-    "hash": "35a9dfe364b2",
+    "hash": "0731137d9816",
     "topic": "模型架构与训练"
   },
   "202610/20261027_MultiAgentOPD_论文解读_用蒸馏教练打通层级多智能体联合训练.md": {
-    "hash": "99c40a995e07",
-    "topic": "强化学习"
+    "hash": "261e10661eb1",
+    "topic": "多智能体协同"
   },
   "202610/20261027_OPST_论文解读_只靠主题词的无数据自训练.md": {
-    "hash": "64a483bb0a1a",
+    "hash": "24569e1c94b7",
     "topic": "模型架构与训练"
   },
   "202610/20261027_RSIHub_论文解读_给智能体演化方法修一条公共赛道.md": {
-    "hash": "9af8895ad7c3",
-    "topic": "Agent 智能体"
+    "hash": "5bbf4199b407",
+    "topic": "RSI 与智能体自进化"
   },
   "202610/20261027_UserArena_论文解读_带生产AB验证的长周期购物用户模拟基准.md": {
-    "hash": "f6455b9e7895",
+    "hash": "f7019f02bf66",
     "topic": "评估与基准"
   },
   "202610/20261028_CLE_论文解读_最强Agent只通过47.7%关卡的持续学习大考.md": {
-    "hash": "3d96a62c09de",
+    "hash": "738673f25e08",
     "topic": "评估与基准"
   },
   "202610/20261028_DeltaTauBench_论文解读_追着移动靶打的工具生态基准.md": {
-    "hash": "a69aaf2444c3",
+    "hash": "a1f24796733d",
     "topic": "评估与基准"
   },
   "202610/20261028_DynaFlow_论文解读_自由形式多智能体编排.md": {
-    "hash": "c7cbc28f99a2",
-    "topic": "Agent 智能体"
+    "hash": "dacc57e34530",
+    "topic": "多智能体协同"
   },
   "202610/20261028_ProAS_论文解读_多轮AgentRL细粒度信用分配.md": {
-    "hash": "2ae69ad4b260",
+    "hash": "041645330493",
     "topic": "强化学习"
   },
   "202610/20261028_S3AC_论文解读_复活Critic的长思维链推理训练.md": {
-    "hash": "9cbe3a33d430",
+    "hash": "13bddeec96b4",
     "topic": "强化学习"
   },
   "202610/20261028_TraceTrialBench_论文解读_给Agent脚手架做可靠性体检.md": {
-    "hash": "6a1614677c90",
+    "hash": "06e1b5d2c732",
     "topic": "评估与基准"
   },
   "202610/20261028_Trajectory2Gym_论文解读_成功轨迹不等于有效监督.md": {
-    "hash": "5448006bd09a",
-    "topic": "Agent 智能体"
+    "hash": "74b892600c5f",
+    "topic": "Agent 技能与工具调用"
   },
   "202611/20261101_ARSI_论文解读_零数据多模态自我改进.md": {
-    "hash": "9c8356c6e3a5",
-    "topic": "强化学习"
+    "hash": "5391639dec78",
+    "topic": "RSI 与智能体自进化"
   },
   "202611/20261101_HABITBench_论文解读_智能体记忆习惯归纳评测.md": {
-    "hash": "e5ba622a27df",
+    "hash": "47868bcc6754",
     "topic": "评估与基准"
   },
   "202611/20261101_MPO_论文解读_多尺度策略优化长程Agent.md": {
-    "hash": "5fd347639641",
+    "hash": "7abef739e3b0",
     "topic": "强化学习"
   },
   "202611/20261101_MemoryTax_论文解读_记忆税解剖智能体记忆净值.md": {
-    "hash": "8798f8717c99",
-    "topic": "评估与基准"
+    "hash": "0e1dad23b702",
+    "topic": "记忆系统"
   },
   "202611/20261101_RSIArena_论文解读_十个AI智能体同台竞技自主训练大模型.md": {
-    "hash": "f843b75a809b",
-    "topic": "评估与基准"
+    "hash": "1bc44ad96147",
+    "topic": "RSI 与智能体自进化"
   },
   "202611/20261101_TTME_论文解读_记忆演化替代测试时训练.md": {
-    "hash": "6ccff19d10de",
+    "hash": "8d43c8751f0a",
     "topic": "记忆系统"
   },
   "202611/20261101_TheTrinity_论文解读_能力树驱动的多模态智能体自我进化.md": {
-    "hash": "22dc1f86cbd4",
-    "topic": "Agent 智能体"
+    "hash": "67a986ad3bb7",
+    "topic": "RSI 与智能体自进化"
   },
   "202611/20261103_ConditionalInteraction_论文解读_用System1给System2看门的条件交互.md": {
-    "hash": "67bbde9dc564",
-    "topic": "强化学习"
+    "hash": "8c5b15f76c6a",
+    "topic": "推理与思维链"
   },
   "202611/20261103_R2Orch_论文解读_递归自博弈与技能内化.md": {
-    "hash": "76283b58952d",
-    "topic": "Agent 智能体"
+    "hash": "047c2b0f61d9",
+    "topic": "RSI 与智能体自进化"
   },
   "202611/20261103_RetrievalHeads_论文解读_跨模态检索头机制解剖与优化.md": {
-    "hash": "3c760e2ac128",
+    "hash": "40e07f22613d",
     "topic": "模型架构与训练"
   },
   "202611/20261103_Rollback_论文解读_世界模型经验回溯.md": {
-    "hash": "ba6b4add68ac",
+    "hash": "a5a0df07a1ae",
     "topic": "强化学习"
   },
   "202611/20261104_CUAMaster_论文解读_开放世界双循环进化.md": {
-    "hash": "eb68a58ff7e5",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "a85c0a9b9cf1",
+    "topic": "RSI 与智能体自进化"
   },
   "202611/20261104_CoworkOS_论文解读_长程人机协同与自动后训练.md": {
-    "hash": "2892597b0a65",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "d9a6de139872",
+    "topic": "智能体架构与控制"
   },
   "202611/20261104_IdeaTaste_论文解读_大模型研究品味评测.md": {
-    "hash": "efc10cfeab7b",
+    "hash": "17390ce90f1e",
     "topic": "评估与基准"
   },
   "202611/20261105_JepaPRH_论文解读_好视图让跨模态表征对齐.md": {
-    "hash": "026356accf00",
+    "hash": "64c7c8d72d9c",
     "topic": "模型架构与训练"
   },
   "202611/20261105_LOWN_论文解读_证书引导视觉路由.md": {
-    "hash": "900008cc530f",
+    "hash": "129ebe8be15a",
     "topic": "模型架构与训练"
   },
   "202611/20261105_LoCo_论文解读_局部偏好学习压缩推理.md": {
-    "hash": "1eb85e388140",
+    "hash": "7b76b50e0d36",
     "topic": "推理与思维链"
   },
   "202611/20261105_RouteAnything_论文解读_跨模态模型与策略路由.md": {
-    "hash": "1508dd2eda4e",
+    "hash": "d40ac6801881",
     "topic": "评估与基准"
   },
   "202611/20261105_ToolSpace_论文解读_工具先行的长程智能体环境合成.md": {
-    "hash": "cc3a7498ee17",
-    "topic": "Agent 智能体"
+    "hash": "fa169615bbf8",
+    "topic": "智能体环境与轨迹合成"
   },
   "202611/20261106_RealCLI_论文解读_CLI智能体协作评测.md": {
-    "hash": "6811899c7a6d",
+    "hash": "6a8c4e69f096",
     "topic": "评估与基准"
   },
   "202611/20261106_SoftMTP_论文解读_一行代码提纯多Token预测梯度.md": {
-    "hash": "c400a18b9c35",
+    "hash": "bcf570d81f03",
     "topic": "模型架构与训练"
   },
   "202611/20261106_TurnWise_论文解读_逐轮信用分配让视频智能体学会何时开口.md": {
-    "hash": "3fb42648c4d9",
+    "hash": "ca6754b13b24",
     "topic": "强化学习"
   },
   "202611/20261106_WorkFactory_论文解读_可执行职业任务工厂.md": {
-    "hash": "bc8f9c935f93",
-    "topic": "Agent 智能体"
+    "hash": "c62e270a5ab2",
+    "topic": "智能体环境与轨迹合成"
   },
   "202611/20261108_Drex_论文解读_不生成文本的基础决策模型.md": {
-    "hash": "ea37f1540480",
+    "hash": "381a6833c6d4",
     "topic": "模型架构与训练"
   },
   "202611/20261108_EvoMemState_论文解读_个人智能体的进化记忆状态.md": {
-    "hash": "2b96962194c2",
+    "hash": "3c9cc1b1bb53",
     "topic": "记忆系统"
   },
   "202611/20261108_HarnessS_论文解读_兄弟框架救援式智能体训练.md": {
-    "hash": "929bb54030a9",
-    "topic": "Agent 智能体"
+    "hash": "a8647d557148",
+    "topic": "RSI 与智能体自进化"
   },
   "202611/20261108_HeLM_论文解读_层级语言记忆驱动非马尔可夫操作.md": {
-    "hash": "39c6e8ef331e",
+    "hash": "72dff58e4413",
     "topic": "记忆系统"
   },
   "202611/20261109_OpenFrontiers_论文解读_科研再发现与答案检索分界.md": {
-    "hash": "44d73800d3d7",
+    "hash": "28eae16bd813",
     "topic": "评估与基准"
   },
   "202611/20261110_SwarmEvolve_论文解读_隐空间蜂群进化搜索.md": {
-    "hash": "ec70c5aa4a09",
-    "topic": "Agent 智能体"
+    "hash": "235e0a93469b",
+    "topic": "AI 科研"
   },
   "202611/20261111_Flide_论文解读_精确状态分叉加速决策推理.md": {
-    "hash": "c61e295a282c",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "53335767e67f",
+    "topic": "模型架构与训练"
   },
   "202611/20261111_InfraRSI_论文解读_可验证的训练系统自我优化.md": {
-    "hash": "d665be66194d",
-    "topic": "Agent 智能体"
+    "hash": "9a7802fc8305",
+    "topic": "RSI 与智能体自进化"
   },
   "202611/20261111_Reframe_论文解读_观察对齐的多教师蒸馏.md": {
-    "hash": "5abbc701c2c0",
-    "topic": "强化学习"
+    "hash": "36a326c05cce",
+    "topic": "GUI 与多模态智能体"
   },
   "202611/20261111_SageTaiyi_论文解读_元认知驱动科学发现.md": {
-    "hash": "2b999947b90a",
+    "hash": "5cec9fc0fef9",
     "topic": "AI 科研"
   },
   "202611/20261112_MMDM_论文解读_大规模多任务决策评测.md": {
-    "hash": "4bb901b069f6",
+    "hash": "ce9e34b18baa",
     "topic": "评估与基准"
   },
   "202611/20261112_TreeIsing_论文解读_位级离散优化修复推理循环.md": {
-    "hash": "f7909075bc55",
+    "hash": "99831b466dcd",
     "topic": "模型架构与训练"
   },
   "202611/20261112_WICL_论文解读_世界反馈让机器人边练边学.md": {
-    "hash": "e97fb1d4717c",
-    "topic": "记忆系统"
+    "hash": "114f24b77cca",
+    "topic": "GUI 与多模态智能体"
   },
   "202611/20261112_WikiTrace_论文解读_用证据链修复智能体记忆.md": {
-    "hash": "76d2ba9e487a",
+    "hash": "0d4c38459201",
     "topic": "记忆系统"
   },
   "202611/20261113_SelfLearning_论文解读_强化学习教会大模型自主读书.md": {
-    "hash": "df9c72011408",
+    "hash": "e190cacceb41",
     "topic": "强化学习"
   },
   "202611/20261113_SparseRead_论文解读_智能体稀疏阅读与预算控制.md": {
-    "hash": "37efa6a7d080",
-    "topic": "Agent 智能体"
+    "hash": "cbe4cb615539",
+    "topic": "搜索与深度研究 Agent"
   },
   "202611/20261113_TOMEMath_论文解读_把教材结构变成数学证明监督.md": {
-    "hash": "1fea57fcfae3",
+    "hash": "ecef03e82f47",
     "topic": "模型架构与训练"
   },
   "202611/20261114_HindsightProgress_论文解读_弱行动者也能教好智能体.md": {
-    "hash": "02db722d07f7",
-    "topic": "Agent 智能体"
-  },
-  "202611/20261114_PLatour_论文解读_跨模型潜通信与增益归因.md": {
-    "hash": "096c24d46648",
+    "hash": "02d643b289c2",
     "topic": "强化学习"
   },
+  "202611/20261114_PLatour_论文解读_跨模型潜通信与增益归因.md": {
+    "hash": "406ba43fa5a8",
+    "topic": "评估与基准"
+  },
   "202611/20261114_SOArena_论文解读_能力分数不等于决策可靠性.md": {
-    "hash": "d72d8065790d",
+    "hash": "90b3166610c8",
     "topic": "评估与基准"
   },
   "202611/20261115_EVT_论文解读_多模态训练重塑纯文本推理.md": {
-    "hash": "c6bb407fd002",
-    "topic": "模型架构与训练"
+    "hash": "6b747400659c",
+    "topic": "推理与思维链"
   },
   "202611/20261115_PerturbedKD_论文解读_扰动输入增强预训练蒸馏.md": {
-    "hash": "8838767fc7d9",
+    "hash": "534153680fd6",
     "topic": "模型架构与训练"
   },
   "202611/20261115_SkillAdapter_论文解读_通用技能个性化改造与在线路由.md": {
-    "hash": "09f613998d86",
-    "topic": "Agent 智能体"
+    "hash": "12a23445ed1b",
+    "topic": "Agent 技能与工具调用"
   },
   "202611/20261116_DaVinciProver_论文解读_Agent原生中训练重塑Lean定理证明.md": {
-    "hash": "871c52a05265",
+    "hash": "5a27e0bebc97",
     "topic": "模型架构与训练"
   },
   "202611/20261116_InsufficientHistories_论文解读_答案碰对不等于证据支持.md": {
-    "hash": "b1a90b07ec3a",
+    "hash": "93e1b67591be",
     "topic": "评估与基准"
   },
   "202611/20261116_KLRegularizedRL_论文解读_KL正则RL的紧样本复杂度.md": {
-    "hash": "de8aa699953b",
+    "hash": "1eacd11233b8",
     "topic": "强化学习"
   },
   "202611/20261117_ContinualARC_论文解读_智能体记忆为何输给权重学习.md": {
-    "hash": "9d8ebdcd3822",
-    "topic": "记忆系统"
+    "hash": "40bfdf781d80",
+    "topic": "评估与基准"
   },
   "202611/20261117_EGE_论文解读_用证据门控智能体自我更新.md": {
-    "hash": "5d60e5ef0fdf",
-    "topic": "Agent 智能体"
+    "hash": "4db158c138e5",
+    "topic": "RSI 与智能体自进化"
   },
   "202611/20261117_GCAST_论文解读_治理式持续自训练让电商Agent进化不失忆.md": {
-    "hash": "e8ee2cd29c0c",
-    "topic": "Agent 智能体"
+    "hash": "992d944b7258",
+    "topic": "RSI 与智能体自进化"
   },
   "202611/20261117_MIRIX2_论文解读_保留证据的多智能体长期记忆.md": {
-    "hash": "325243a43bd2",
+    "hash": "3a820c36e46c",
     "topic": "记忆系统"
   },
   "202611/20261117_ReSearch_论文解读_科研构思卡在候选生成.md": {
-    "hash": "29b4c2734990",
-    "topic": "评估与基准"
+    "hash": "fcafa9504884",
+    "topic": "AI 科研"
   },
   "202611/20261118_ContinuationGuided_论文解读_从程序策略到目标编译器.md": {
-    "hash": "90215e5eaff7",
-    "topic": "Agent 智能体"
+    "hash": "2571b3cada8f",
+    "topic": "工程实践与 Coding Agent"
   },
   "202611/20261118_EBR_论文解读_能量最小化驱动循环推理.md": {
-    "hash": "07fb4d028fcf",
+    "hash": "ace1547f966c",
     "topic": "推理与思维链"
   },
   "202611/20261118_K2Horizon_论文解读_全开源模型舰队与稀疏注意力.md": {
-    "hash": "27b4c5c021cc",
+    "hash": "1715c3957231",
     "topic": "模型架构与训练"
   },
   "202611/20261118_PACE_论文解读_多智能体协作收益重估.md": {
-    "hash": "c73032c18558",
-    "topic": "评估与基准"
+    "hash": "d7b918a7c786",
+    "topic": "多智能体协同"
   },
   "202611/20261118_SWECoWork_论文解读_组织化编码智能体基准.md": {
-    "hash": "d81db3a10053",
+    "hash": "ffda4500e3de",
     "topic": "评估与基准"
   },
   "202611/20261118_SageS21Flash_论文解读_科学感知与可验证智能体.md": {
-    "hash": "8408ce83a6ec",
-    "topic": "模型架构与训练"
+    "hash": "dd2e494a3e9d",
+    "topic": "AI 科研"
   },
   "202611/20261119_AuXSpec_论文解读_可执行后置条件把测试变成训练奖励.md": {
-    "hash": "cc8d6f945415",
+    "hash": "d6be5df60018",
     "topic": "工程实践与 Coding Agent"
   },
   "202611/20261119_RSC_论文解读_正则化分数中心化稳住异步RL.md": {
-    "hash": "4e38c103f5a4",
+    "hash": "4e508192b3c9",
     "topic": "强化学习"
   },
   "202611/20261119_RepoFactory_论文解读_低成本反馈把真实仓库炼成训练环境.md": {
-    "hash": "6c04d1e2304f",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "e8d228195662",
+    "topic": "智能体环境与轨迹合成"
   },
   "202611/20261119_SIM_论文解读_自改进记忆让递归自我改进跨场景延续.md": {
-    "hash": "efdc39d608c0",
-    "topic": "记忆系统"
+    "hash": "b248b7ab99bc",
+    "topic": "RSI 与智能体自进化"
   },
   "202611/20261119_SelectiveOPD_论文解读_蒸馏悄悄改写Agent的ReAct习惯.md": {
-    "hash": "e13057091363",
-    "topic": "Agent 智能体"
+    "hash": "66e7238e8ecb",
+    "topic": "智能体环境与轨迹合成"
   },
   "202611/20261119_SelfOrg_论文解读_模型自主构建自我改进循环.md": {
-    "hash": "9ebc1e7d9853",
-    "topic": "Agent 智能体"
+    "hash": "30a1c7717ade",
+    "topic": "RSI 与智能体自进化"
   },
   "202611/20261119_Xing4_论文解读_国产芯片上的前沿智能体模型全栈训练.md": {
-    "hash": "223f942543d8",
+    "hash": "68acc7440723",
     "topic": "模型架构与训练"
   },
   "202611/20261120_AnyS1_论文解读_一个快系统接管所有工作流的决策点.md": {
-    "hash": "d4d9c819b74f",
-    "topic": "Agent 智能体"
+    "hash": "c3bc0da40618",
+    "topic": "智能体架构与控制"
   },
   "202611/20261120_CurvDelta_论文解读_沿低曲率方向做手术式更新.md": {
-    "hash": "b317934230f4",
+    "hash": "57d8feb1e64b",
     "topic": "模型架构与训练"
   },
   "202611/20261120_ECA_论文解读_给每一次检索打分.md": {
-    "hash": "0ca6f6b40ce8",
+    "hash": "59cb8e1833d6",
     "topic": "强化学习"
   },
   "202611/20261120_LateEntry_论文解读_跳过前几遍直接进最后K遍.md": {
-    "hash": "28211795faa7",
+    "hash": "9a3e16b25fdb",
     "topic": "模型架构与训练"
   },
   "202611/20261120_Piccolo_论文解读_模型和数据一起进化.md": {
-    "hash": "9daad2ff59c1",
-    "topic": "AI 科研"
+    "hash": "ba2a523ab959",
+    "topic": "RSI 与智能体自进化"
   },
   "202611/20261120_ResolutionHypothesis_论文解读_进化停滞不是提议不够强是分辨不出好坏.md": {
-    "hash": "f6b310b8d53d",
-    "topic": "评估与基准"
+    "hash": "659e1adb51a1",
+    "topic": "RSI 与智能体自进化"
   },
   "202611/20261121_AutoMaster_论文解读_让同一个模型成为更好的教师.md": {
-    "hash": "609b7910ef43",
-    "topic": "Agent 智能体"
+    "hash": "fc008bf8ea0b",
+    "topic": "智能体环境与轨迹合成"
   },
   "202611/20261121_CompoundingKernel_论文解读_从零起步的自改进GPU内核搜索.md": {
-    "hash": "5a293a336212",
-    "topic": "工程实践与 Coding Agent"
+    "hash": "718339227ed1",
+    "topic": "RSI 与智能体自进化"
   },
   "202611/20261121_EmbVsGrep_论文解读_代码搜索稠密优势究竟衡量了什么.md": {
-    "hash": "c0c3fadf6550",
+    "hash": "c85b6f43a752",
     "topic": "评估与基准"
   },
   "202611/20261121_FlashMorph2_论文解读_on-policy混合注意力层选择.md": {
-    "hash": "272e6f6c5bd0",
+    "hash": "62d542bf2750",
     "topic": "模型架构与训练"
   },
   "202611/20261121_LightningMoBA_论文解读_动态路由与KV中心执行加速块注意力.md": {
-    "hash": "6dfef2de2adf",
+    "hash": "e5be748322ba",
     "topic": "模型架构与训练"
   },
   "202611/20261121_SelfRewriting_论文解读_模型无需梯度自我改写权重.md": {
-    "hash": "10c46915a06b",
-    "topic": "模型架构与训练"
+    "hash": "0150717c0b7d",
+    "topic": "RSI 与智能体自进化"
   },
   "202611/20261121_System1Agents_论文解读_确定性编译让本地Agent零虚构调用工具.md": {
-    "hash": "2825a3c4a9f2",
-    "topic": "Agent 智能体"
+    "hash": "0079eb71c44e",
+    "topic": "Agent 技能与工具调用"
   },
   "202611/20261122_BGAA_论文解读_用历史回测给时间序列模型造一个因果裁判.md": {
-    "hash": "9b62b21d2ccb",
-    "topic": "其他"
+    "hash": "b2060bcc242a",
+    "topic": "推理与思维链"
   },
   "202611/20261122_MoEContext_论文解读_只给模型看它需要的.md": {
-    "hash": "aa915a0bd2e0",
-    "topic": "记忆系统"
+    "hash": "504fe20243ee",
+    "topic": "智能体架构与控制"
   },
   "202611/20261122_RWM_论文解读_稀疏关系图想象替代稠密像素.md": {
-    "hash": "8da0ee0afc0a",
-    "topic": "模型架构与训练"
+    "hash": "c2ece0e22c84",
+    "topic": "智能体环境与轨迹合成"
   },
   "202611/20261122_TuringSpace_论文解读_在点击与拖拽中重训空间智能.md": {
-    "hash": "c70aeda5783f",
+    "hash": "4f5a5e40a3ac",
     "topic": "评估与基准"
   },
   "202611/20261122_WeightSpaceProg_论文解读_写权重靠编译读权重只看输入层.md": {
-    "hash": "d59e53eeefb6",
-    "topic": "评估与基准"
+    "hash": "ca9017ee133d",
+    "topic": "其他"
   },
   "202611/20261123_COTEX_论文解读_给Agent不断接新工具却不遗忘旧的.md": {
-    "hash": "3e7d1d3e6065",
-    "topic": "Agent 智能体"
+    "hash": "8d8060022d66",
+    "topic": "Agent 技能与工具调用"
   },
   "202611/20261123_CrossEnv_论文解读_跨环境任务合成.md": {
-    "hash": "4a95c6d0056a",
-    "topic": "Agent 智能体"
+    "hash": "bce34b0fb6f4",
+    "topic": "智能体环境与轨迹合成"
   },
   "202611/20261123_Discernment_论文解读_从用户反馈学习何时会崩.md": {
-    "hash": "47acdf16abcb",
-    "topic": "记忆系统"
+    "hash": "83fdec6fca41",
+    "topic": "RSI 与智能体自进化"
   },
   "202611/20261123_Jetriever_论文解读_把记忆检索从相似度改成效用.md": {
-    "hash": "9779a05b11cf",
+    "hash": "c0f532349d88",
     "topic": "记忆系统"
   },
   "202611/20261123_LINEAGE_论文解读_按实证谱系找论文.md": {
-    "hash": "0f6c89642f73",
+    "hash": "7db055faec74",
     "topic": "评估与基准"
   },
   "202611/20261123_Seer_论文解读_共享决策模型给小模型当裁判.md": {
-    "hash": "417c6b118e33",
-    "topic": "Agent 智能体"
+    "hash": "0df16ca34082",
+    "topic": "搜索与深度研究 Agent"
   },
   "202611/20261124_AeroRSI_论文解读_失败驱动的递归自改进.md": {
-    "hash": "c79b6b228514",
-    "topic": "强化学习"
+    "hash": "9ee0894e1aa2",
+    "topic": "RSI 与智能体自进化"
   },
-  "202611/20261124_Duopra_论文解读_全双工对话到全双工智能体.md": {
-    "hash": "01f50c6f077a",
-    "topic": "Agent 智能体"
+  "202611/20261124_CADET_论文解读_多模态出错过半源自前置感知.md": {
+    "hash": "9d9f91aea95d",
+    "topic": "评估与基准"
   },
-  "202611/20261124_MemOnce_论文解读_架构级可学习记忆状态与KV压缩.md": {
-    "hash": "c1167d8c3910",
+  "202611/20261124_CLM_论文解读_让模型像改作文一样编辑自己的上下文.md": {
+    "hash": "59df7b48ed31",
     "topic": "记忆系统"
   },
+  "202611/20261124_DSSE_论文解读_批量制造会让模型行为跑偏的训练数据.md": {
+    "hash": "ac7c2e0d1b44",
+    "topic": "模型架构与训练"
+  },
+  "202611/20261124_Duopra_论文解读_全双工对话到全双工智能体.md": {
+    "hash": "141c914fcfe9",
+    "topic": "GUI 与多模态智能体"
+  },
+  "202611/20261124_IPG_论文解读_用粒子输运取代权重重标.md": {
+    "hash": "d8d3a6fd57f1",
+    "topic": "模型架构与训练"
+  },
+  "202611/20261124_MemOnce_论文解读_架构级可学习记忆状态与KV压缩.md": {
+    "hash": "1fe1131f037c",
+    "topic": "记忆系统"
+  },
+  "202611/20261124_PDD_论文解读_一次前向算出多个去噪步.md": {
+    "hash": "040511e73b30",
+    "topic": "模型架构与训练"
+  },
   "202611/20261124_RPR_论文解读_证据检索与利用的协同演化.md": {
-    "hash": "d09b200e23fd",
+    "hash": "8b88e45d3daa",
     "topic": "RAG 检索增强"
   },
   "202611/20261124_SearchFromStart_论文解读_把检索能力前置到预训练.md": {
-    "hash": "d25bdef39175",
-    "topic": "模型架构与训练"
+    "hash": "4d8ba77b7347",
+    "topic": "RAG 检索增强"
   },
   "202611/20261124_SkillDiff_论文解读_无反馈自进化让专家技能退化.md": {
-    "hash": "9f6301574c88",
-    "topic": "记忆系统"
+    "hash": "4cd48a2cf424",
+    "topic": "Agent 技能与工具调用"
+  },
+  "202611/20261124_TrajMatch_论文解读_让离散流匹配学会拼片段.md": {
+    "hash": "08e3058f8f64",
+    "topic": "模型架构与训练"
+  },
+  "202611/20261125_CSPD_论文解读_拼接软提示免训练组合RL专家.md": {
+    "hash": "cfb20b3e7035",
+    "topic": "模型架构与训练"
+  },
+  "202611/20261125_FGL_论文解读_用冻结修复器似然做定位监督免测试免RL少读27.5%代码.md": {
+    "hash": "613b79d42d92",
+    "topic": "工程实践与 Coding Agent"
+  },
+  "202611/20261125_LatentReasoning_论文解读_CoT只是事后辩护隐式计算先定答案.md": {
+    "hash": "4f940cf10204",
+    "topic": "推理与思维链"
+  },
+  "202611/20261125_SWEGymAudit_论文解读_修标签比筛难度更值钱.md": {
+    "hash": "3236636f525d",
+    "topic": "工程实践与 Coding Agent"
+  },
+  "202611/20261125_SelfWSP_论文解读_模型自改权重自我提升，随机搜索也能复制增益.md": {
+    "hash": "d563113043a0",
+    "topic": "RSI 与智能体自进化"
+  },
+  "202611/20261125_ToolSmith_论文解读_让多模态搜索Agent在精简工具库上自动生长并复用工具.md": {
+    "hash": "314cc5a6d1ee",
+    "topic": "Agent 技能与工具调用"
+  },
+  "202611/20261125_VisualAgentDistill_论文解读_四条轨迹追回九成教师差距_经验最小量与回放边界.md": {
+    "hash": "a033083a7377",
+    "topic": "智能体环境与轨迹合成"
+  },
+  "202611/20261126_CUASEE_论文解读_会自己长大的评测环境.md": {
+    "hash": "f0a427b5025d",
+    "topic": "评估与基准"
+  },
+  "202611/20261126_CoTProxy_论文解读_只蒸动作不蒸思维链.md": {
+    "hash": "6e922a117b5e",
+    "topic": "智能体环境与轨迹合成"
+  },
+  "202611/20261126_FFNPCA_论文解读_中间层更宽把FFN内在维度变成剪枝增益.md": {
+    "hash": "8b8f516cc67e",
+    "topic": "模型架构与训练"
+  },
+  "202611/20261126_NightWatch_论文解读_让屏幕决定智能体何时睁眼.md": {
+    "hash": "de258bdf4faf",
+    "topic": "GUI 与多模态智能体"
+  },
+  "202611/20261126_RLVB_论文解读_用可验证信念教会智能体何时交卷.md": {
+    "hash": "8ba318f5e6ea",
+    "topic": "强化学习"
+  },
+  "202611/20261126_SpecEngineeringBench_论文解读_会写测试不等于找得到Bug.md": {
+    "hash": "86230191d1a3",
+    "topic": "评估与基准"
+  },
+  "202611/20261127_AutoresearchHarness_论文解读_技能删掉比合并更管用.md": {
+    "hash": "2693853cb09c",
+    "topic": "RSI 与智能体自进化"
+  },
+  "202611/20261127_ELITE_论文解读_免评估的自进化跑赢反复筛选.md": {
+    "hash": "475c64a66381",
+    "topic": "RSI 与智能体自进化"
+  },
+  "202611/20261127_EgoUseBench_论文解读_当第一人称上下文不断变化.md": {
+    "hash": "de5c53012d89",
+    "topic": "评估与基准"
+  },
+  "202611/20261127_Loupe_论文解读_把评分表前移成步骤级过程奖励.md": {
+    "hash": "e19b8cbbd424",
+    "topic": "强化学习"
+  },
+  "202611/20261127_SelfContext_论文解读_把上下文管理权交还给模型.md": {
+    "hash": "6f6b349e48df",
+    "topic": "智能体架构与控制"
+  },
+  "202611/20261127_TTRSI_论文解读_错误多数也能被权重内化纠正.md": {
+    "hash": "52ab79dce3db",
+    "topic": "RSI 与智能体自进化"
+  },
+  "202611/20261128_ContextEngineer_论文解读_自进化上下文的受控证伪.md": {
+    "hash": "43f45d8005b7",
+    "topic": "评估与基准"
+  },
+  "202611/20261128_DRBenchPro_论文解读_把报告评分拆成一棵知识树.md": {
+    "hash": "798c24db5a9b",
+    "topic": "评估与基准"
+  },
+  "202611/20261128_EviCraft_论文解读_工具偷看世界与证据闭合评测.md": {
+    "hash": "41b868decfbc",
+    "topic": "评估与基准"
+  },
+  "202611/20261128_KBGradientDescent_论文解读_给知识库结构做梯度下降.md": {
+    "hash": "db6c10a63da3",
+    "topic": "RAG 检索增强"
+  },
+  "202611/20261128_StableGDN2_论文解读_对称擦除止住循环状态爆炸.md": {
+    "hash": "ae39aebb76c6",
+    "topic": "模型架构与训练"
+  },
+  "202611/20261128_SudoL7_论文解读_代码能跑不等于能交付.md": {
+    "hash": "681b42c9fb54",
+    "topic": "评估与基准"
+  },
+  "202611/20261129_Bathys_论文解读_可验证问题合成与子轨迹信用分配的深度搜索Agent后训练.md": {
+    "hash": "48ca21548c34",
+    "topic": "搜索与深度研究 Agent"
+  },
+  "202611/20261129_CAFA_论文解读_精确无损的反馈削减把冗余评分查询从RL训练里剔掉.md": {
+    "hash": "4abe3179b3be",
+    "topic": "评估与基准"
+  },
+  "202611/20261129_DAPOV_论文解读_越练越难查的幻觉_可验证性感知的RL奖励塑形.md": {
+    "hash": "8ec4154271ee",
+    "topic": "强化学习"
+  },
+  "202611/20261129_EdgeTSFM_论文解读_时间因果性决定增量刷新_流式预测的状态持久化与KV缓存线性成本.md": {
+    "hash": "31c6d1a57001",
+    "topic": "评估与基准"
+  },
+  "202611/20261129_OmniEVIE_论文解读_训练期对齐索引容量的统一压缩多向量检索.md": {
+    "hash": "9f6b099f9a39",
+    "topic": "RAG 检索增强"
+  },
+  "202611/20261129_PFedSkill_论文解读_按任务贡献而非相似度共享的个性化联邦技能学习.md": {
+    "hash": "4dcd4cdd5902",
+    "topic": "Agent 技能与工具调用"
   }
 }

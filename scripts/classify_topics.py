@@ -45,21 +45,27 @@ def discover_month_dirs(root: Path) -> list[str]:
     return sorted(d.name for d in root.iterdir() if d.is_dir() and MONTH_RE.fullmatch(d.name))
 
 TAXONOMY = [
-    "Agent 智能体",
-    "强化学习",
-    "RAG 检索增强",
-    "推理与思维链",
+    "RSI 与智能体自进化",
+    "Agent 技能与工具调用",
+    "多智能体协同",
+    "搜索与深度研究 Agent",
+    "智能体环境与轨迹合成",
+    "GUI 与多模态智能体",
+    "智能体架构与控制",
+    "工程实践与 Coding Agent",
     "记忆系统",
+    "强化学习",
+    "推理与思维链",
+    "RAG 检索增强",
     "评估与基准",
     "模型架构与训练",
     "AI 科研",
-    "工程实践与 Coding Agent", 
     "其他",
 ]
 
-HEAD_CHARS = 600
+HEAD_CHARS = 800
 CONCURRENCY = 3
-MODEL = "hy3"
+MODEL = "hy4"
 
 API_KEY = os.environ.get("HUNYUAN_API_KEY")
 if not API_KEY:
@@ -70,7 +76,7 @@ client = AsyncOpenAI(
     base_url="http://api.taiji.woa.com/openapi/v2",
 )
 
-SYSTEM_PROMPT = f"""你是一个论文分类助手。给定一篇 AI 论文中文解读的开头片段，从下面 10 个主题中**选且只选一个**最贴切的：
+SYSTEM_PROMPT = f"""你是一个论文分类助手。给定一篇 AI 论文中文解读的开头片段，从下面 {len(TAXONOMY)} 个主题中**选且只选一个**最贴切的：
 
 {chr(10).join(f"- {t}" for t in TAXONOMY)}
 
@@ -83,38 +89,51 @@ SYSTEM_PROMPT = f"""你是一个论文分类助手。给定一篇 AI 论文中�
 
 **反信号（即使含评估字样也不要分到评估与基准）**：
 - 论文核心是训练方法/RL/数据合成/Agent 框架，只是顺带做了 benchmark 实验 → 按其核心贡献分类
-  - 例：CoVe（数据合成训练工具调用 Agent）→ Agent 智能体
+  - 例：CoVe（约束引导验证训练工具使用智能体）→ Agent 技能与工具调用
   - 例：Composer2（编程 Agent 模型训练）→ 工程实践与 Coding Agent
-  - 例：TREX（Agent 驱动的微调自动化）→ Agent 智能体
-  - 例：GraSP（图结构技能编排）→ Agent 智能体
+  - 例：TREX（Agent 驱动的微调自动化）→ 智能体架构与控制
+  - 例：GraSP（图结构技能编排）→ Agent 技能与工具调用
 - 名称里仅出现 Eval/Evaluation 作动词（"用 X 评估 Y"）而项目本身不是评测套件 → 不分到评估与基准
 - 标题含"评估"但讲的是分析/局限性/理论 → 看它分析的是什么主题，按主题归类
 
-分类规则（在不触发上面优先级规则时使用）：
-1. "Agent 智能体"：单/多 Agent 架构、协作、Agent 框架、Agent 训练（非纯 RL）
-2. "强化学习"：核心贡献是 RL/RLHF/RLVR/DPO/PPO/GRPO 等训练方法
-3. "RAG 检索增强"：核心是检索、向量库、知识注入、search-augmented 生成
-4. "推理与思维链"：CoT、ReAct、self-reflection、reasoning model 推理能力本身
-5. "记忆系统"：长程记忆、memory bank、skill library、知识图谱记忆
-6. "评估与基准"：benchmark、评测方法、新数据集（也参考上面的优先级规则）
-7. "模型架构与训练"：新模型权重、新架构、注意力变体、PEFT、量化、预训练
-8. "AI 科研"：自动科研 Agent、Auto-Research、AI Scientist、自动文献综述/论文发现类
-9. "工程实践与 Coding Agent"：Claude Code、IDE Agent、源码精读、harness 工程
-10. "其他"：实在不属于上述任何一类
+【Agent 细类边界规则——非常重要】
+原「Agent 智能体」已拆分为以下 7 个细类，请按论文**最核心机制**精确落位：
+1. "RSI 与智能体自进化"：递归自我改进（RSI）、Harness/脚手架/工作流/Prompt 自主演化、测试时自进化闭环、自更新门禁与回滚治理、Agent 协同自进化（如 RSIAgent、ModularRSI、HarnessRSI、DarwinX、GEPA、MetaClaw、EGE、VaG、AeroRSI 等）
+2. "Agent 技能与工具调用"：Agent 技能（Skill）发现/抽取/生命周期/图谱编排/路由/内化、工具检索与工具协议调用（MCP/Tool Use）、工具调用防幻觉与增量接新工具（如 SkillOrchestra、Skill0、SLIM、ToolR0、System1Agents、COTEX、DemystifySkills 等）
+3. "多智能体协同"：多智能体系统（MAS）协作架构、编排拓扑与协议、共享工作区并发协作、博弈与集体智能（如 AgentScope、Agent_Teams、DynaFlow、Agensh、AgentRoom、Agora、CdSep、MoModels 等）
+4. "搜索与深度研究 Agent"：自主多跳网页/文献搜索、Deep Research 智能体、搜索轨迹优化/观测掩码/稀疏阅读与预算控制（如 Search-R1、REDSearcher、OpenSeeker、DR-Venus、Iris、SparseRead、Bathys 等）
+5. "智能体环境与轨迹合成"：智能体世界模型、可执行环境/终端沙箱自动构建、从轨迹或文件逆向合成任务、Agent 训练数据合成与轨迹蒸馏（OPD/DAgger/SFT 数据管线，如 Agent_World_Model、CLIUniverse、RST、TerminalUniverse、CrossEnv、ReOPD、SelectiveOPD 等）
+6. "GUI 与多模态智能体"：OS/桌面/手机 GUI 操作、浏览器交互智能体、全双工语音智能体、具身/机器人控制智能体（如 Voyager、CarePilot、FocusGUI、StateAct、Duopra、HeartbeatThinking、HexaShell 等；纯 GUI 评测基准归"评估与基准"）
+7. "智能体架构与控制"：通用单智能体规划与执行、工作流/Cron/子代理编排、上下文管理与压缩控制、显式信念状态、早停与失败归因调试（如 Plan-and-Act、OpenClaw、SelfCompact、AgentSwing、PoS、AnyS1、AgentDebugX 等）
 
-输出：**只输出主题名本身**（如 "Agent 智能体"），不要解释、不要加标点、不要输出别的。"""
+其他主题边界：
+8. "工程实践与 Coding Agent"：编程智能体（SWE/IDE/Claude Code 源码精读与工程实践、代码仓库级定位/修复/重构；注意：通用 Harness 自进化归"RSI 与智能体自进化"，非 Coding 专属）
+9. "记忆系统"：长程记忆架构、memory bank、知识图谱记忆、记忆写入/压缩/遗忘/检索（注：Skill 技能库相关已拆入"Agent 技能与工具调用"）
+10. "强化学习"：核心贡献是 RL/RLHF/RLVR/DPO/PPO/GRPO 等强化学习算法、奖励塑形、信用分配、策略优化本身（若核心是搜索 Agent/RSI/技能，优先归对应 Agent 细类）
+11. "推理与思维链"：CoT、隐空间推理、Test-time Compute/Scaling、Self-reflection、Reasoning Model 推理机制本身
+12. "RAG 检索增强"：检索器、向量/图谱/多向量检索、索引压缩、KV-cache RAG 加速、RAG 幻觉缓解与证据装配（多跳自主 Deep Research 归"搜索与深度研究 Agent"）
+13. "评估与基准"：新 benchmark、评测数据集、评测方法/Judge 框架本身（参考上面优先级规则）
+14. "模型架构与训练"：新模型权重、注意力/架构变体、流式/时序架构、PEFT、量化、预训练/SFT/知识蒸馏/推理系统优化
+15. "AI 科研"：自主科学发现、AI Scientist、自动科研/文献综述/实验发现闭环（面向科学研究场景）
+16. "其他"：实在不属于上述任何一类
+
+输出：**只输出主题名本身**（如 "RSI 与智能体自进化"），不要解释、不要加标点、不要输出别的。"""
 
 
 def read_head(md_path: Path, n_chars: int = HEAD_CHARS) -> str:
-    """读文件，跳过首个 H1 标题行，取后续 n_chars 字符。"""
+    """读文件，保留首个 H1 标题行与后续正文前 n_chars 字符。"""
     text = md_path.read_text(encoding="utf-8")
     lines = text.splitlines()
+    title = ""
     skip = 0
     for i, line in enumerate(lines):
         if line.strip().startswith("# "):
+            title = line.strip()
             skip = i + 1
             break
     body = "\n".join(lines[skip:]).strip()
+    if title:
+        return f"{title}\n\n{body[:n_chars]}"
     return body[:n_chars]
 
 
@@ -125,8 +144,8 @@ def head_hash(head: str) -> str:
 async def classify_one(relpath: str, head: str, sem: asyncio.Semaphore) -> tuple[str, str, bool]:
     """返回 (relpath, topic, ok)。ok=False 表示 LLM 调用失败（如 429），调用方应保留旧 cache。
     ok=True 时 topic 为最终分类（含 "其他" 当 LLM 返回未知标签的容错情形）。"""
-    max_retries = 4
-    backoff = 2.0
+    max_retries = 6
+    backoff = 4.0
     async with sem:
         for attempt in range(max_retries):
             try:
@@ -139,11 +158,13 @@ async def classify_one(relpath: str, head: str, sem: asyncio.Semaphore) -> tuple
                     stream=False,
                     temperature=0.0,
                     max_tokens=50,
-                    # hy3 已升级为默认开思考：答案走 reasoning_content，且 max_tokens 会把
-                    # 思考 token 一并截断导致 content 为空、全部落 "其他"。显式关闭思考。
+                    # 显式关闭思考模式（hy4/hy3 默认开思考时输出走 reasoning_content 会被 max_tokens 截断）
                     reasoning_effort="none",
                 )
-                raw = resp.choices[0].message.content.strip()
+                raw = (resp.choices[0].message.content or "").strip()
+                for t in TAXONOMY:
+                    if raw == t:
+                        return relpath, t, True
                 for t in TAXONOMY:
                     if t in raw:
                         return relpath, t, True
@@ -197,10 +218,19 @@ async def main_async(force: bool, since: str | None) -> None:
         return
 
     sem = asyncio.Semaphore(CONCURRENCY)
-    tasks = [classify_one(rp, head, sem) for rp, head, _ in todo]
-    results = await asyncio.gather(*tasks)
+    item_map = {rp: old for rp, _, old in todo}
+    tasks = [asyncio.create_task(classify_one(rp, head, sem)) for rp, head, _ in todo]
+    done = 0
+    results: list[tuple[str, str, bool]] = []
+    for fut in asyncio.as_completed(tasks):
+        res = await fut
+        results.append(res)
+        done += 1
+        if done % 100 == 0 or done == len(tasks):
+            print(f"[classify] 进度 {done}/{len(tasks)}", flush=True)
 
-    for (relpath, _, old), (_, topic, ok) in zip(todo, results):
+    for relpath, topic, ok in results:
+        old = item_map[relpath]
         if not ok:
             # LLM 调用失败：保留旧 topic 供展示，但清空 hash，下次增量运行会自动重试
             cache[relpath] = {"topic": old["topic"] if old else None, "hash": ""}
