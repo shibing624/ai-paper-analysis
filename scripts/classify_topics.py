@@ -67,9 +67,24 @@ HEAD_CHARS = 800
 CONCURRENCY = 3
 MODEL = "hy4"
 
-API_KEY = os.environ.get("HUNYUAN_API_KEY")
-if not API_KEY:
-    sys.exit("[classify] 缺少环境变量 HUNYUAN_API_KEY，请先 `export HUNYUAN_API_KEY=...` 再运行")
+def load_api_key() -> str:
+    """优先环境变量，缺失时回落到本机明文凭据文件 ~/.hunyuan_api_key。
+
+    自动化 shell 常为非交互 zsh（不加载 ~/.zshrc），仅靠环境变量会间歇性失败。
+    凭据文件只存本机 home，绝不写入本仓库源码——该仓库公开，会被 push。
+    """
+    key = os.environ.get("HUNYUAN_API_KEY", "").strip()
+    if key:
+        return key
+    key_file = Path.home() / ".hunyuan_api_key"
+    if key_file.exists():
+        key = key_file.read_text(encoding="utf-8").strip()
+        if key:
+            return key
+    sys.exit("[classify] 缺少 HUNYUAN_API_KEY，且 ~/.hunyuan_api_key 不存在")
+
+
+API_KEY = load_api_key()
 
 client = AsyncOpenAI(
     api_key=API_KEY,
